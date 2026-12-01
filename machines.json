@@ -11780,11 +11780,11 @@
     "brand": "Bernette",
     "url": "/products/bernette-b79",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/bernette-b79-sewing-and-embroidery-machine-sewing-serger-embroidery-machines-133195.jpg?v=1772574780",
-    "price": 2299.0,
+    "price": 1999.0,
     "compareAtPrice": 2999.0,
     "isOnSale": true,
     "isQuoteRequest": false,
-    "isPromo": false,
+    "isPromo": true,
     "isPreOwned": false,
     "types": [
       "Embroidery",
@@ -11920,11 +11920,11 @@
     "brand": "Bernette",
     "url": "/products/harry-potter-edition-bernette-b79-sewing-and-embroidery-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/bernette-b79-sewing-and-embroidery-machine-harry-potter-edition-sewing-serger-embroidery-machines-6288071.png?v=1773426317",
-    "price": 2497.0,
+    "price": 2197.0,
     "compareAtPrice": 2997.0,
     "isOnSale": true,
     "isQuoteRequest": false,
-    "isPromo": false,
+    "isPromo": true,
     "isPreOwned": false,
     "types": [
       "Quilting",
@@ -20353,10 +20353,10 @@
   },
   {
     "handle": "brother-innov-is-bq950-sewing-and-quilting-machine",
-    "title": "Brother Innov-ís BQ950 Sewing and Quilting Machine",
+    "title": "Brother Innov-ís BQ950S Sewing and Quilting Machine",
     "brand": "Brother",
     "url": "/products/brother-innov-is-bq950-sewing-and-quilting-machine",
-    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/brother-innov-is-bq950-sewing-and-quilting-machine-sewing-serger-embroidery-machines-635659.webp?v=1762441420",
+    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/BQ950S.png?v=1796165062",
     "price": 2999.99,
     "compareAtPrice": null,
     "isOnSale": false,
@@ -20387,60 +20387,49 @@
     },
     "specs": {
       "Key Specs": [
-        "10 Buttonholes",
-        "850 SPM",
-        "Needle Threader: Advanced Needle Threading System",
-        "Thread Cutter: Automatic",
-        "2.9\" x 1.6\" Color LCD Display",
+        "240 built-in stitches",
+        "10 one-step buttonhole styles",
+        "Maximum sewing speed: 850 SPM",
+        "Advanced needle threading system",
+        "Automatic thread cutter",
         "8.3\" Throat Space to the right of the needle",
         "25/6/2 Year Premium Limited Warranty"
       ],
       "Sewing Features": [
-        "Built-in Stitches: 290 (includes buttonholes)",
-        "Max Sewing Speed: 850 stitches per minute",
-        "Max Stitch Width: 7mm",
-        "Max Stitch Length: 5mm",
-        "Buttonholes: 10 one-step styles",
-        "Sewing Lettering Fonts: 5 (3 Alphabet, 1 Cyrillic, 1 Japanese)",
-        "Feed Dogs: 7 (longer version)",
-        "Pivot Function",
-        "Drop Feed/Free-Motion",
-        "Walking Foot: Included",
-        "1/4\" Quilting Foot: Included with quilting guide",
-        "Straight Stitch Needle Plate: Included",
-        "Quilters Bundle: Included (with wide table)",
-        "Automatic Presser Foot Lifter",
-        "Automatic Height Adjuster (AHA)",
-        "Presser Foot Pressure: Adjustable"
+        "240 built-in stitches, including 70 combinable stitches",
+        "10 one-step auto-size buttonhole styles",
+        "5 sewing lettering fonts",
+        "Built-in quilting stitches",
+        "Maximum stitch width: 7 mm",
+        "Maximum stitch length: 5 mm",
+        "Maximum sewing speed: 850 SPM",
+        "Sideways sewing",
+        "Long feed dogs (7-point) with J zigzag foot",
+        "Manual feed dog drop for free-motion sewing",
+        "Adjustable presser foot pressure"
       ],
       "Threading & Convenience": [
-        "Needle Threading System: Advanced automatic",
-        "Thread Cutter: Automatic",
-        "Thread Tension: Automatic",
-        "Bobbin: Quick-Set Bobbin",
-        "Bobbin Winding: Easy with adjustable speed",
-        "Thread Sensor",
-        "Needle Position Key: Up/Down control"
+        "Advanced needle threading system",
+        "Automatic thread cutter",
+        "Automatic thread tension",
+        "Quick-set drop-in top bobbin",
+        "Needle up/down key",
+        "Lockstitch key",
+        "Reinforcement stitch button",
+        "Back to beginning key"
       ],
       "Workspace & Display": [
         "Display: 1.6\" LCD",
-        "Speed Control: Speed control",
-        "Knee Lift / Hands-Free Lift: Knee lift",
         "Workspace Right of Needle: 8.3\" to the right of the needle",
-        "Lighting: 2 LEDs",
+        "Lighting: LED lighting",
         "Dimensions: 9.82 x 18.9 x 11.81 in."
       ],
       "Smart Features": [
-        "My Custom Stitch Feature",
-        "Sideways Sewing",
-        "Start/Stop Button",
-        "Speed Controller",
-        "Twin Needle Setting Key",
-        "Reinforcement Stitch Button",
-        "Stitch Select: 10 key touch sensor",
-        "On-Screen Help",
-        "On-Screen Editing",
-        "Bed Area: 8.3 x 12.2 in."
+        "My Custom Stitch",
+        "Start/stop button",
+        "Quick reference stitch guide",
+        "Artspira app compatible",
+        "Wide table included"
       ],
       "Included Feet": [
         "1/4\" Quilting Foot with Guide",
@@ -20460,16 +20449,13 @@
         "Zipper Foot"
       ],
       "Included Accessories": [
-        "Quilters bundle with wide table",
-        "15 presser feet (listed above)",
-        "Straight stitch needle plate",
-        "2-spool thread stand",
+        "Quilters Bundle: wide table, straight stitch foot, straight stitch needle plate and 2-spool thread stand",
         "Knee lifter",
         "Foot controller",
         "Grid sheet set",
-        "Quick reference guide",
+        "Dust cover",
         "Operation manual",
-        "Dust cover"
+        "Quick reference guide"
       ],
       "Warranty": [
         "25-Year Limited Warranty on Chassis Casting",
@@ -20493,10 +20479,8 @@
     },
     "ws": {
       "display": "1.6\" LCD",
-      "speedControl": "Speed control",
-      "kneeLift": "Knee lift",
       "workspace": "8.3\" to the right of the needle",
-      "lighting": "2 LEDs",
+      "lighting": "LED lighting",
       "dimensions": "9.82 x 18.9 x 11.81 in."
     }
   },
@@ -20786,10 +20770,10 @@
   },
   {
     "handle": "brother-innovis-bq1350-sewing-and-quilting-machine",
-    "title": "Brother Innovis BQ1350 Sewing and Quilting Machine",
+    "title": "Brother Innovis BQ1350S Sewing and Quilting Machine",
     "brand": "Brother",
     "url": "/products/brother-innovis-bq1350-sewing-and-quilting-machine",
-    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/brother-innovis-bq1350-sewing-and-quilting-machine-sewing-serger-embroidery-machines-621102.webp?v=1763060880",
+    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/BQ1350S_35bd4aab-d2cc-46af-bb7e-25291990d879.png?v=1796166206",
     "price": 2499.0,
     "compareAtPrice": 3399.99,
     "isOnSale": true,
@@ -20819,56 +20803,53 @@
     },
     "specs": {
       "Key Specs": [
-        "290 Built-in Stitches",
-        "10 Buttonholes",
-        "850 SPM",
-        "Needle Threader: Advanced Needle Threading System",
-        "Thread Cutter: Automatic",
-        "2.9\" x 1.6\" Color LCD Display",
+        "290 built-in stitches",
+        "10 one-step buttonhole styles",
+        "Maximum sewing speed: 850 SPM",
+        "Advanced needle threading system",
+        "Automatic thread cutter",
         "8.3\" Throat Space to the right of the needle",
         "25/6/2 Year Premium Limited Warranty"
       ],
       "Sewing Features": [
-        "Built-in Stitches: 290 (including 70 combinable stitches)",
-        "Max Sewing Speed: 850 stitches per minute",
-        "Stitch Width: 7 mm",
-        "Stitch Length: 5 mm",
-        "Buttonhole Styles: 10 one-step auto-size",
-        "Lettering Fonts: 5 (3 Alphabet, 1 Cyrillic, 1 Japanese)",
-        "Quilters Bundle: Wide table, straight stitch foot, needle plate, 2-spool thread stand",
-        "Pivot Function",
-        "Feed Dog Drop",
-        "Knee Lifter Capable",
-        "Stitch Elongation: Up to 5x",
-        "Presser Foot Lift: 12 mm",
-        "Pressure Control: Adjustable"
+        "290 built-in stitches, including 58 combinable stitches",
+        "10 one-step auto-size buttonhole styles",
+        "5 sewing lettering fonts",
+        "Built-in quilting stitches",
+        "Maximum stitch width: 7 mm",
+        "Maximum stitch length: 5 mm",
+        "Maximum sewing speed: 850 SPM",
+        "Sideways sewing",
+        "Long feed dogs (7-point) with J zigzag foot",
+        "Manual feed dog drop for free-motion sewing",
+        "Adjustable presser foot pressure"
       ],
       "Threading & Convenience": [
-        "Needle Threader: Automatic",
-        "Needle Up/Down",
-        "Thread Cutter: Automatic",
-        "Bobbin System: Quick-Set Top-Loading",
-        "Bobbin Winder: Automatic"
+        "Advanced needle threading system",
+        "Automatic thread cutter",
+        "Automatic thread tension",
+        "Quick-set drop-in top bobbin",
+        "Needle up/down key",
+        "Lockstitch key",
+        "Reinforcement stitch button",
+        "Back to beginning key"
       ],
       "Workspace & Display": [
-        "Display: 1.6\" Touchscreen",
-        "Speed Control: Speed slider",
+        "Display: 1.6\" LCD",
         "Knee Lift / Hands-Free Lift: Automatic presser foot lift",
         "Workspace Right of Needle: 8.3\" to the right of the needle",
-        "Lighting: LED with Automatic Thread Color Sensing",
+        "Lighting: LED lighting",
         "Dimensions: 9.82 x 18.9 x 11.81 in."
       ],
       "Smart Features": [
         "Automatic Height Adjuster (AHA)",
-        "InnovEye Technology: Automatic thread color detection",
-        "My Custom Stitch Feature: Create and save custom stitches",
-        "Stitch Editing: On-screen preview and editing",
-        "Advanced Needle Threader",
-        "Twin Needle Settings: Automatic width limiting",
-        "Start/Stop Button: Sew without foot control",
-        "Speed Control Slider",
-        "Reverse/Reinforcement Stitch Button",
-        "Work Area: 9.82 in. W x 4.72 in. H"
+        "Pivot function",
+        "Presser foot leveling",
+        "My Custom Stitch",
+        "Start/stop button",
+        "Quick reference stitch guide",
+        "Artspira app compatible",
+        "Wide table included"
       ],
       "Included Feet": [
         "1/4\" Quilting Foot with Guide",
@@ -20890,20 +20871,11 @@
         "Zipper Foot"
       ],
       "Included Accessories": [
-        "Wide Extension Table",
-        "Foot Controller",
-        "Power Cord",
-        "Needle Set",
-        "Bobbins (Class 15)",
-        "Seam Ripper",
-        "Cleaning Brush",
-        "Screwdriver",
-        "2-Spool Thread Stand",
-        "Quilting Guide",
-        "Knee Lifter",
-        "Straight Stitch Needle Plate",
-        "Hard Cover",
-        "Accessory Bag"
+        "Quilters Bundle: wide table, straight stitch foot, straight stitch needle plate and 2-spool thread stand (holds two king-size spools)",
+        "Knee lifter",
+        "Foot controller",
+        "Grid sheet set",
+        "Dust cover"
       ],
       "Warranty": [
         "25-Year Limited Warranty on Chassis Casting",
@@ -20920,17 +20892,16 @@
       "buttonholes": "10",
       "needleThreader": "Automatic",
       "threadCutter": "Automatic",
-      "display": "1.6\" Touchscreen",
+      "display": "1.6\" LCD",
       "throatSpace": "8.3\"",
       "includedFeet": "17",
       "warranty": "25/6/2 Year Premium Limited Warranty"
     },
     "ws": {
-      "display": "1.6\" Touchscreen",
-      "speedControl": "Speed slider",
+      "display": "1.6\" LCD",
       "kneeLift": "Automatic presser foot lift",
       "workspace": "8.3\" to the right of the needle",
-      "lighting": "LED with Automatic Thread Color Sensing",
+      "lighting": "LED lighting",
       "dimensions": "9.82 x 18.9 x 11.81 in."
     }
   },
@@ -21076,6 +21047,127 @@
       "kneeLift": "Automatic presser foot lift",
       "workspace": "8.3\" to the right of the needle",
       "lighting": "LED",
+      "dimensions": "9.8 x 18.9 x 11.8 in."
+    }
+  },
+  {
+    "handle": "brother-pacesetter-ps500s-sewing-machine",
+    "title": "Brother Innovis PS500S Sewing Machine",
+    "brand": "Brother",
+    "url": "/products/brother-pacesetter-ps500s-sewing-machine",
+    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/PS500S.png?v=1796165332",
+    "price": 959.99,
+    "compareAtPrice": 1279.99,
+    "isOnSale": true,
+    "isQuoteRequest": false,
+    "isPromo": false,
+    "isPreOwned": false,
+    "types": [
+      "Sewing",
+      "Quilting"
+    ],
+    "tagline": null,
+    "highlights": [],
+    "cardSpecs": {
+      "stitchCount": 100,
+      "embroideryArea": null,
+      "maxSpeed": 850,
+      "screenSize": "1.3\"",
+      "includedFeet": 7,
+      "throatSpace": "8.3\"",
+      "threadCount": null
+    },
+    "specs": {
+      "Key Specs": [
+        "100 built-in stitches",
+        "7 one-step buttonhole styles",
+        "Maximum sewing speed: 850 SPM",
+        "Advanced needle threading system",
+        "Automatic thread cutter",
+        "8.3\" Throat Space to the right of the needle",
+        "25/2/1 Year Limited Warranty"
+      ],
+      "Sewing Features": [
+        "100 built-in stitches",
+        "7 one-step buttonhole styles",
+        "4 sewing lettering fonts",
+        "Maximum stitch width: 7 mm",
+        "Maximum stitch length: 5 mm",
+        "Maximum sewing speed: 850 SPM",
+        "Long feed dogs (7-point) with zigzag foot",
+        "Adjustable presser foot pressure"
+      ],
+      "Threading & Convenience": [
+        "Advanced needle threading system",
+        "Automatic thread cutter",
+        "Manual thread tension",
+        "Quick-set bobbin",
+        "Needle up/down key",
+        "Reinforcement stitch button",
+        "Back to beginning key"
+      ],
+      "Workspace & Display": [
+        "Display: 1.3\" LCD",
+        "Speed Control: Speed control",
+        "Workspace Right of Needle: 8.3\" to the right of the needle",
+        "Lighting: LED lighting",
+        "Dimensions: 9.8 x 18.9 x 11.8 in."
+      ],
+      "Smart Features": [
+        "Stitch combination",
+        "Start/stop button",
+        "Speed control",
+        "Artspira app compatible",
+        "Accessory storage"
+      ],
+      "Included Feet": [
+        "Blind Stitch Foot",
+        "Button Fitting Foot",
+        "Buttonhole Foot",
+        "Monogramming Foot",
+        "Overcasting Foot",
+        "Zigzag Foot",
+        "Zipper Foot"
+      ],
+      "Included Accessories": [
+        "3 extra bobbins",
+        "Needle set (6)",
+        "Twin needle",
+        "Extra spool pin",
+        "Spool caps (small, medium, large, mini)",
+        "Spool net",
+        "Seam ripper",
+        "Cleaning brush",
+        "Eyelet punch",
+        "Foot controller",
+        "Screwdriver",
+        "Disc-shaped screwdriver",
+        "L driver"
+      ],
+      "Warranty": [
+        "25-Year Limited Warranty on Chassis Casting",
+        "2-Year Limited Warranty on Electronic Components and Circuit Boards (replacement labor excluded)",
+        "1-Year Quality Sewing Warranty"
+      ]
+    },
+    "weightLbs": 20.5,
+    "dimensions": "9.8 x 18.9 x 11.8 in.",
+    "ks": {
+      "stitchCount": "100",
+      "maxSpeed": "850 SPM",
+      "buttonholes": "7",
+      "needleThreader": "Automatic",
+      "threadCutter": "Automatic",
+      "display": "1.3\" LCD",
+      "throatSpace": "8.3\"",
+      "includedFeet": "7",
+      "warranty": "25/2/1 Year Limited Warranty"
+    },
+    "ws": {
+      "display": "1.3\" LCD",
+      "speedControl": "Speed control",
+      "workspace": "8.3\" to the right of the needle",
+      "lighting": "LED lighting",
       "dimensions": "9.8 x 18.9 x 11.8 in."
     }
   },
@@ -21782,147 +21874,6 @@
     }
   },
   {
-    "handle": "pacesetter-ps700-sewing-quilting-machine",
-    "title": "Brother Pacesetter PS700 Sewing & Quilting Machine",
-    "brand": "Brother",
-    "url": "/products/pacesetter-ps700-sewing-quilting-machine",
-    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/brother-pacesetter-ps700-sewing-quilting-machine-sewing-serger-embroidery-machines-726812.webp?v=1762441439",
-    "price": 2179.99,
-    "compareAtPrice": null,
-    "isOnSale": false,
-    "isQuoteRequest": true,
-    "isPromo": false,
-    "isPreOwned": false,
-    "types": [
-      "Quilting",
-      "Sewing"
-    ],
-    "tagline": "180 built-in stitches with My Custom Stitch and 5 lettering fonts",
-    "highlights": [
-      "40 combinable stitches with reinforcement stitch function",
-      "My Custom Stitch creates and saves personalized stitch patterns",
-      "Advanced needle threader and jam-resistant quick-set bobbin",
-      "Knee lifter included for hands-free fabric control",
-      "Longer feed dogs and zigzag foot for smoother sewing"
-    ],
-    "cardSpecs": {
-      "stitchCount": 180,
-      "embroideryArea": null,
-      "maxSpeed": 850,
-      "screenSize": "1.6\"",
-      "includedFeet": 14,
-      "throatSpace": "8.3\"",
-      "threadCount": null
-    },
-    "specs": {
-      "Key Specs": [
-        "180 Built-in Stitches",
-        "10 Buttonholes",
-        "850 SPM",
-        "Needle Threader: Advanced Needle Threading System",
-        "Thread Cutter: Automatic",
-        "2.9\" x 1.6\" LCD Display",
-        "8.3\" Throat Space to the right of the needle",
-        "25/6/2 Year Premium Limited Warranty"
-      ],
-      "Sewing Features": [
-        "Built-in Stitches: 180 (including 40 combinable stitches)",
-        "Max Sewing Speed: 850 stitches per minute",
-        "Max Stitch Width: 7mm",
-        "Max Stitch Length: 5mm",
-        "Buttonholes: 10 one-step buttonhole styles",
-        "Sewing Lettering Fonts: 5 fonts",
-        "Presser Foot Pressure: Adjustable"
-      ],
-      "Threading & Convenience": [
-        "Needle Threading System: Advanced (lever-activated, thread pushed through needle eye)",
-        "Bobbin: Jam-Resistant Quick-Set Drop-in Top Bobbin",
-        "Bobbin Winding: Super Easy Bobbin Winding System (press of lever)"
-      ],
-      "Workspace & Display": [
-        "Display: 1.6\" LCD",
-        "Knee Lift / Hands-Free Lift: Knee lift",
-        "Workspace Right of Needle: 8.3\" to the right of the needle",
-        "Lighting: LED lighted work area",
-        "Dimensions: 18.9 x 9.82 x 11.81 in."
-      ],
-      "Smart Features": [
-        "My Custom Stitch Feature: Create personalized stitches and save for future use",
-        "Reinforcement Stitch: Automatically sew tie-off stitch or block of decorative stitches",
-        "Improved Sewing: Longer feed dogs and zigzag foot for smoother sewing",
-        "Quilters Bundle: Valued over $300 (14 presser feet, wide table, quilt guide, knee lifter)",
-        "Needle Stop Position: Up/Down control"
-      ],
-      "Included Feet": [
-        "1/4\" Piecing Foot",
-        "Adjustable Zipper/Piping Foot",
-        "Blind Stitch Foot",
-        "Button Fitting Foot",
-        "Buttonhole Foot",
-        "Monogramming Foot",
-        "Non-Stick Foot",
-        "Open Toe Foot",
-        "Overcasting Foot",
-        "Quilting Foot",
-        "Stitch Guide Foot",
-        "Walking Foot",
-        "Zigzag Foot",
-        "Zipper Foot"
-      ],
-      "Included Accessories": [
-        "14 presser feet (listed above)",
-        "Quilt guide",
-        "Knee lifter",
-        "Needle set",
-        "Twin needle",
-        "4 bobbins",
-        "Quilting guide",
-        "Seam ripper",
-        "Cleaning brush",
-        "Eyelet punch",
-        "Screwdriver (large)",
-        "L-shaped screwdriver",
-        "Disc-shaped screwdriver",
-        "Horizontal spool pin",
-        "4 spool caps (large, medium, small, mini-insert)",
-        "Spool net",
-        "Foot controller",
-        "Accessory bag",
-        "Dust cover",
-        "Grid sheet set",
-        "Operation manual",
-        "Quick reference guide",
-        "Power supply cord"
-      ],
-      "Warranty": [
-        "25-Year Limited Warranty on Chassis Casting",
-        "6-Year Limited Warranty on Electronic Components and Printed Circuit Boards (replacement labor excluded)",
-        "2-Year Limited Warranty on Parts and Labor",
-        "1-Year Quality Sewing Warranty"
-      ]
-    },
-    "weightLbs": 27.3,
-    "dimensions": "18.9 x 9.82 x 11.81 in.",
-    "ks": {
-      "stitchCount": "180",
-      "maxSpeed": "850 SPM",
-      "buttonholes": "10",
-      "needleThreader": "Automatic",
-      "threadCutter": "Automatic",
-      "display": "1.6\" LCD",
-      "throatSpace": "8.3\"",
-      "includedFeet": "14",
-      "warranty": "25/6/2 Year Premium Limited Warranty"
-    },
-    "ws": {
-      "display": "1.6\" LCD",
-      "kneeLift": "Knee lift",
-      "workspace": "8.3\" to the right of the needle",
-      "lighting": "LED lighted work area",
-      "dimensions": "18.9 x 9.82 x 11.81 in."
-    }
-  },
-  {
     "handle": "brother-pe545-embroidery-machine",
     "title": "Brother PE545 Embroidery Machine",
     "brand": "Brother",
@@ -22562,6 +22513,150 @@
     },
     "ws": {
       "dimensions": "18.8 x 22.7 x 15.2 in."
+    }
+  },
+  {
+    "handle": "pacesetter-ps700-sewing-quilting-machine",
+    "title": "Brother Quilt Club BQ700S Sewing & Quilting Machine",
+    "brand": "Brother",
+    "url": "/products/pacesetter-ps700-sewing-quilting-machine",
+    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/BQ700S_f5a52d70-19db-40c2-b945-d67a62d86379.png?v=1796166253",
+    "price": 2179.99,
+    "compareAtPrice": null,
+    "isOnSale": false,
+    "isQuoteRequest": true,
+    "isPromo": false,
+    "isPreOwned": false,
+    "types": [
+      "Quilting",
+      "Sewing"
+    ],
+    "tagline": "180 built-in stitches with My Custom Stitch and 5 lettering fonts",
+    "highlights": [
+      "40 combinable stitches with reinforcement stitch function",
+      "My Custom Stitch creates and saves personalized stitch patterns",
+      "Advanced needle threader and jam-resistant quick-set bobbin",
+      "Knee lifter included for hands-free fabric control",
+      "Longer feed dogs and zigzag foot for smoother sewing"
+    ],
+    "cardSpecs": {
+      "stitchCount": 180,
+      "embroideryArea": null,
+      "maxSpeed": 850,
+      "screenSize": "1.6\"",
+      "includedFeet": 14,
+      "throatSpace": "8.3\"",
+      "threadCount": null
+    },
+    "specs": {
+      "Key Specs": [
+        "180 built-in stitches",
+        "10 one-step buttonhole styles",
+        "Maximum sewing speed: 850 SPM",
+        "Advanced needle threading system",
+        "Automatic thread cutter",
+        "8.3\" Throat Space to the right of the needle",
+        "25/6/2 Year Premium Limited Warranty"
+      ],
+      "Sewing Features": [
+        "180 built-in stitches, including 40 combinable stitches",
+        "10 one-step buttonhole styles",
+        "5 sewing lettering fonts",
+        "Built-in quilting stitches",
+        "Maximum stitch width: 7 mm",
+        "Maximum stitch length: 5 mm",
+        "Maximum sewing speed: 850 SPM",
+        "Long feed dogs (7-point) with zigzag foot",
+        "Manual feed dog drop for free-motion sewing",
+        "Adjustable presser foot pressure"
+      ],
+      "Threading & Convenience": [
+        "Advanced needle threading system (lever-activated)",
+        "Automatic thread cutter",
+        "Jam-resistant quick-set drop-in top bobbin",
+        "Easy bobbin winding system",
+        "Needle up/down key",
+        "Reinforcement stitch button",
+        "Back to beginning key"
+      ],
+      "Workspace & Display": [
+        "Display: 1.6\" LCD",
+        "Workspace Right of Needle: 8.3\" to the right of the needle",
+        "Lighting: LED lighting",
+        "Dimensions: 18.9 x 9.82 x 11.81 in."
+      ],
+      "Smart Features": [
+        "My Custom Stitch",
+        "Start/stop button",
+        "Quick reference stitch guide",
+        "Artspira app compatible",
+        "Wide table included"
+      ],
+      "Included Feet": [
+        "1/4\" Piecing Foot",
+        "Adjustable Zipper/Piping Foot",
+        "Blind Stitch Foot",
+        "Button Fitting Foot",
+        "Buttonhole Foot",
+        "Monogramming Foot",
+        "Non-Stick Foot",
+        "Open Toe Foot",
+        "Overcasting Foot",
+        "Quilting Foot",
+        "Stitch Guide Foot",
+        "Walking Foot",
+        "Zigzag Foot",
+        "Zipper Foot"
+      ],
+      "Included Accessories": [
+        "Quilters Bundle (over $300 value): wide table, open toe foot, stitch guide foot, quilting foot, walking foot and 1/4\" piecing foot",
+        "Quilting guide",
+        "Knee lifter",
+        "Needle set",
+        "Twin needle",
+        "4 bobbins",
+        "Seam ripper",
+        "Cleaning brush",
+        "Eyelet punch",
+        "Screwdriver (large)",
+        "L-shaped screwdriver",
+        "Disc-shaped screwdriver",
+        "Horizontal spool pin",
+        "4 spool caps (large, medium, small, mini-insert)",
+        "Spool net",
+        "Foot controller",
+        "Accessory bag",
+        "Dust cover",
+        "Grid sheet set",
+        "Operation manual",
+        "Quick reference guide",
+        "Power supply cord"
+      ],
+      "Warranty": [
+        "25-Year Limited Warranty on Chassis Casting",
+        "6-Year Limited Warranty on Electronic Components and Printed Circuit Boards (replacement labor excluded)",
+        "2-Year Limited Warranty on Parts and Labor",
+        "1-Year Quality Sewing Warranty"
+      ]
+    },
+    "weightLbs": 27.3,
+    "dimensions": "18.9 x 9.82 x 11.81 in.",
+    "ks": {
+      "stitchCount": "180",
+      "maxSpeed": "850 SPM",
+      "buttonholes": "10",
+      "needleThreader": "Automatic",
+      "threadCutter": "Automatic",
+      "display": "1.6\" LCD",
+      "throatSpace": "8.3\"",
+      "includedFeet": "14",
+      "warranty": "25/6/2 Year Premium Limited Warranty"
+    },
+    "ws": {
+      "display": "1.6\" LCD",
+      "workspace": "8.3\" to the right of the needle",
+      "lighting": "LED lighting",
+      "dimensions": "18.9 x 9.82 x 11.81 in."
     }
   },
   {
