@@ -6106,7 +6106,7 @@
     "title": "Baby Lock Radiance Sewing, Quilting & Embroidery Machine",
     "brand": "Baby Lock",
     "url": "/products/baby-lock-radiance-sewing-quilting-embroidery-machine",
-    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/BL-Radiance-Spree.jpg?v=1795472668",
+    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Radiance-BLRA-BUNDLE-Upgrade-LOK.jpg?v=1790794602",
     "price": 28999.0,
     "compareAtPrice": null,
     "isOnSale": false,
@@ -8835,7 +8835,7 @@
     "title": "Baby Lock Venture 2 - 10 Needle Embroidery Machine",
     "brand": "Baby Lock",
     "url": "/products/baby-lock-venture-2-10-needle-embroidery-machine",
-    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/BL-Venture2-Spree.jpg?v=1795472506",
+    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/baby-lock-venture-2-10-needle-embroidery-machine-sewing-serger-embroidery-machines-3907480.jpg?v=1775513728",
     "price": 24999.0,
     "compareAtPrice": null,
     "isOnSale": false,
@@ -9994,11 +9994,11 @@
     "brand": "Bernette",
     "url": "/products/bernette-05-academy",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/bernette-05-academy-sewing-machine-sewing-serger-embroidery-machines-459612.png?v=1762441135",
-    "price": 399.0,
+    "price": 499.0,
     "compareAtPrice": 649.0,
     "isOnSale": true,
     "isQuoteRequest": false,
-    "isPromo": true,
+    "isPromo": false,
     "isPreOwned": false,
     "types": [
       "Sewing"
@@ -11146,11 +11146,11 @@
     "brand": "Bernette",
     "url": "/products/bernette-b44-funlock-overlock-serger-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/bernette-b44-funlock-overlock-serger-machine-sewing-serger-embroidery-machines-734086.png?v=1762441141",
-    "price": 599.0,
+    "price": 699.0,
     "compareAtPrice": 899.0,
     "isOnSale": true,
     "isQuoteRequest": false,
-    "isPromo": true,
+    "isPromo": false,
     "isPreOwned": false,
     "types": [
       "Serger"
@@ -11651,11 +11651,11 @@
     "brand": "Bernette",
     "url": "/products/bernina-bernette-b77-sewing-and-quilting-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/bernette-b77-sewing-and-quilting-machine-sewing-serger-embroidery-machines-739754.jpg?v=1762441151",
-    "price": 1199.0,
+    "price": 1699.0,
     "compareAtPrice": 2249.0,
     "isOnSale": true,
     "isQuoteRequest": false,
-    "isPromo": true,
+    "isPromo": false,
     "isPreOwned": false,
     "types": [
       "Quilting",
@@ -12063,7 +12063,7 @@
     "compareAtPrice": null,
     "isOnSale": false,
     "isQuoteRequest": true,
-    "isPromo": true,
+    "isPromo": false,
     "isPreOwned": false,
     "types": [
       "Sewing"
@@ -12470,7 +12470,7 @@
     "compareAtPrice": null,
     "isOnSale": false,
     "isQuoteRequest": true,
-    "isPromo": true,
+    "isPromo": false,
     "isPreOwned": false,
     "types": [
       "Quilting",
@@ -13008,7 +13008,7 @@
     "compareAtPrice": null,
     "isOnSale": false,
     "isQuoteRequest": true,
-    "isPromo": true,
+    "isPromo": false,
     "isPreOwned": false,
     "types": [
       "Quilting",
@@ -15834,7 +15834,7 @@
     "compareAtPrice": null,
     "isOnSale": false,
     "isQuoteRequest": true,
-    "isPromo": true,
+    "isPromo": false,
     "isPreOwned": false,
     "types": [
       "Quilting",
@@ -16615,7 +16615,7 @@
     "compareAtPrice": null,
     "isOnSale": false,
     "isQuoteRequest": true,
-    "isPromo": true,
+    "isPromo": false,
     "isPreOwned": false,
     "types": [
       "Serger"
@@ -17175,7 +17175,7 @@
     "compareAtPrice": 10999.0,
     "isOnSale": true,
     "isQuoteRequest": true,
-    "isPromo": true,
+    "isPromo": false,
     "isPreOwned": false,
     "types": [
       "Quilting",
@@ -17267,7 +17267,7 @@
     "compareAtPrice": 11999.0,
     "isOnSale": true,
     "isQuoteRequest": true,
-    "isPromo": true,
+    "isPromo": false,
     "isPreOwned": false,
     "types": [
       "Quilting",
