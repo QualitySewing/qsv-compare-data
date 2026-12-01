@@ -6832,113 +6832,6 @@
     }
   },
   {
-    "handle": "baby-lock-sashiko-machine",
-    "title": "Baby Lock Sashiko 2 Machine",
-    "brand": "Baby Lock",
-    "url": "/products/baby-lock-sashiko-machine",
-    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/baby-lock-sashiko-2-machine-sewing-serger-embroidery-machines-5801230.jpg?v=1774889468",
-    "price": 2516.55,
-    "compareAtPrice": 3499.0,
-    "isOnSale": true,
-    "isQuoteRequest": false,
-    "isPromo": false,
-    "isPreOwned": false,
-    "types": [
-      "Sewing",
-      "Quilting"
-    ],
-    "tagline": "Baby Lock Sashiko",
-    "highlights": [
-      "Baby Lock Sashiko Inspirational Guide (STWB-BLQK2)"
-    ],
-    "cardSpecs": {
-      "stitchCount": 1,
-      "embroideryArea": null,
-      "maxSpeed": 400,
-      "screenSize": null,
-      "includedFeet": 1,
-      "throatSpace": "9\"",
-      "threadCount": null
-    },
-    "specs": {
-      "Key Specs": [
-        "400 SPM",
-        "Thread Cutter: Manual (Side)",
-        "9\" Throat Space to the right of the needle",
-        "Includes 1 Presser Foot",
-        "1 Built-in Specialty Sashiko Stitch",
-        "Manual Threading",
-        "Unique Needle and Latch Wire System",
-        "25/5/5/5/1 Year Limited Warranty"
-      ],
-      "Sewing Features": [
-        "Precise Sashiko Stitches",
-        "Stitch Length: 2-5 mm (adjustable)",
-        "Stitch Spacing: 2-5 mm (adjustable)",
-        "Thread Compatibility: 30-weight or lighter threads",
-        "Presser Foot Pressure: Adjustable",
-        "Presser Foot Height: Adjustable"
-      ],
-      "Threading & Convenience": [
-        "Bobbin System: Side loading, oscillating bobbin",
-        "Bobbin Winder",
-        "Bobbins: 3 included",
-        "Electronic Foot Control: Adjusts and sets speed of bobbin winding"
-      ],
-      "Workspace & Display": [
-        "Display: LCD",
-        "Workspace Right of Needle: 9\" to the right of the needle",
-        "Lighting: U-Shaped Fluorescent Lamp",
-        "Dimensions: 19 x 13.5 x 8.75 in. (W x H x D)"
-      ],
-      "Smart Features": [
-        "Free-Flow Sewing",
-        "Stitch Length Control",
-        "Stitch Spacing Control",
-        "Electronic Foot Control: Adjustable speed",
-        "LED Monitor",
-        "Accessory Storage Space",
-        "Needle Plate Seam Markings: Inches and millimeters"
-      ],
-      "Included Accessories": [
-        "Exclusive Baby Lock Creative Project Book and Kit",
-        "Extra Needles (3)",
-        "Extra Latch Wires (3)",
-        "Quilting Guide",
-        "Screwdrivers (2)",
-        "Tweezers",
-        "Spool Caps (Small, Medium, Large)",
-        "Bobbins (3)",
-        "Cleaning Brush",
-        "Thumb Screws for Optional Attachments"
-      ],
-      "Warranty": [
-        "25-Year Limited Warranty on Product Casting",
-        "5-Year Limited Warranty on Defective Parts",
-        "5-Year Limited Warranty on Circuit Boards",
-        "5-Year Limited Warranty on Electrical Components",
-        "1-Year Quality Sewing Warranty"
-      ]
-    },
-    "weightLbs": 27.7,
-    "dimensions": "19 x 13.5 x 8.75 in. (W x H x D)",
-    "ks": {
-      "stitchCount": "1 (straight stitch)",
-      "maxSpeed": "400 SPM",
-      "threadCutter": "Manual",
-      "display": "LCD",
-      "throatSpace": "9\"",
-      "includedFeet": "1",
-      "warranty": "25/5/5/5/1 Year Limited Warranty"
-    },
-    "ws": {
-      "display": "LCD",
-      "workspace": "9\" to the right of the needle",
-      "lighting": "U-Shaped Fluorescent Lamp",
-      "dimensions": "19 x 13.5 x 8.75 in. (W x H x D)"
-    }
-  },
-  {
     "handle": "baby-lock-serenity-serger",
     "title": "Baby Lock Serenity Serger",
     "brand": "Baby Lock",
@@ -17920,11 +17813,11 @@
     "brand": "Brother",
     "url": "/products/brother-1034d",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/1034D_webimage.webp?v=1762441413",
-    "price": 269.99,
+    "price": 319.99,
     "compareAtPrice": 579.99,
     "isOnSale": true,
     "isQuoteRequest": false,
-    "isPromo": true,
+    "isPromo": false,
     "isPreOwned": false,
     "types": [
       "Serger"
@@ -22584,11 +22477,11 @@
     "brand": "Brother",
     "url": "/products/brother-printmoda-fabric-printer",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/brother-printmoda-fabric-printer-with-free-starter-kit-sewing-serger-embroidery-machines-468520.jpg?v=1729721652",
-    "price": 749.99,
+    "price": 849.99,
     "compareAtPrice": 1379.99,
     "isOnSale": true,
     "isQuoteRequest": false,
-    "isPromo": true,
+    "isPromo": false,
     "isPreOwned": false,
     "types": [
       "Specialty"
@@ -23117,11 +23010,11 @@
     "brand": "Brother",
     "url": "/products/brother-se700-sewing-and-embroidery-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/18486_20_SE700_emb_front_w-png.jpg?v=1790096933",
-    "price": 499.99,
+    "price": 579.99,
     "compareAtPrice": 1159.99,
     "isOnSale": true,
     "isQuoteRequest": false,
-    "isPromo": true,
+    "isPromo": false,
     "isPreOwned": false,
     "types": [
       "Sewing",
@@ -23608,7 +23501,7 @@
     "compareAtPrice": 559.99,
     "isOnSale": true,
     "isQuoteRequest": false,
-    "isPromo": true,
+    "isPromo": false,
     "isPreOwned": false,
     "types": [
       "Sewing",
