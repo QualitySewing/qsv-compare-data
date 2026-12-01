@@ -20369,7 +20369,7 @@
     ],
     "tagline": null,
     "highlights": [
-      "240 built-in stitches including 58 combinable stitches",
+      "240 built-in stitches including 70 combinable stitches",
       "8.3\" from needle to arm for quilting projects",
       "My Custom Stitch feature for personalized designs",
       "Longer feed dogs and J foot for consistent fabric feeding",
@@ -20906,11 +20906,11 @@
     }
   },
   {
-    "handle": "brother-pacesetter-ps500-sewing-machine",
-    "title": "Brother Innovis PS500 Sewing Machine",
+    "handle": "brother-pacesetter-ps500s-sewing-machine",
+    "title": "Brother Innovis PS500S Sewing Machine",
     "brand": "Brother",
-    "url": "/products/brother-pacesetter-ps500-sewing-machine",
-    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/brother-innovis-ps500-sewing-machine-sewing-serger-embroidery-machines-597591.webp?v=1762388307",
+    "url": "/products/brother-pacesetter-ps500s-sewing-machine",
+    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/PS500S.png?v=1796165332",
     "price": 959.99,
     "compareAtPrice": 1279.99,
     "isOnSale": true,
@@ -20939,153 +20939,13 @@
     },
     "specs": {
       "Key Specs": [
-        "100 Built-in Stitches",
-        "7 Buttonholes",
-        "850 SPM",
-        "Needle Threader: Advanced Needle Threading System",
-        "Thread Cutter: Automatic",
-        "2.4\" x 1.3\" LCD Display",
-        "8.3\" Throat Space to the right of the needle",
-        "25/6/2 Year Premium Limited Warranty"
-      ],
-      "Sewing Features": [
-        "Built-in Stitches: 100",
-        "Max Sewing Speed: 850 stitches per minute",
-        "Max Stitch Width: 7mm",
-        "Max Stitch Length: 5mm",
-        "Buttonholes: 7 styles",
-        "Sewing Lettering Fonts: 4 built-in fonts",
-        "Feed Dog Points: 7",
-        "Automatic Height Adjustment (AHA): No"
-      ],
-      "Threading & Convenience": [
-        "Needle Threading System: Advanced",
-        "Bobbin: Quick Set Bobbin",
-        "Bobbin Winding: Standard (not independent motor)",
-        "Thread Sensor: None",
-        "Needle Position Key: Up/Down control"
-      ],
-      "Workspace & Display": [
-        "Display: 1.3\" LCD",
-        "Speed Control: Speed control",
-        "Knee Lift / Hands-Free Lift: Automatic presser foot lift",
-        "Workspace Right of Needle: 8.3\" to the right of the needle",
-        "Lighting: LED",
-        "Dimensions: 9.8 x 18.9 x 11.8 in."
-      ],
-      "Smart Features": [
-        "Branded Series: Project Runway",
-        "Built-in Memory",
-        "Start/Stop Button",
-        "Speed Control",
-        "Reinforcement/Reverse Stitches",
-        "Back to Beginning Key",
-        "My Custom Stitch Feature: No",
-        "Pivot Function: No",
-        "Sideways Sewing: No",
-        "Color-Coded Thread System: No",
-        "Quick Reference Stitch Guides: No",
-        "Knee Lifter: No",
-        "Wide Table Included: No",
-        "Memory Card Reader: No",
-        "Mouse Capability by USB: No",
-        "Display Type: 10-Key stitch selector",
-        "Adjustable Screen Brightness: No",
-        "Screensaver: No",
-        "Realistic Preview: No",
-        "Built-in Languages: No",
-        "Accessory Storage"
-      ],
-      "Included Feet": [
-        "Blind Stitch Foot",
-        "Button Fitting Foot",
-        "Buttonhole Foot",
-        "Monogramming Foot",
-        "Overcasting Foot",
-        "Zigzag Foot",
-        "Zipper Foot"
-      ],
-      "Included Accessories": [
-        "7 presser feet (Buttonhole, Button Fitting, Zipper, Overcasting, Blindstitch, Monogramming, Zigzag)",
-        "3 extra bobbins",
-        "Needle set (6)",
-        "Twin needle",
-        "Extra spool pin",
-        "Spool caps (small, medium, large, mini)",
-        "Spool net",
-        "Seam ripper",
-        "Cleansing brush",
-        "Eyelet punch",
-        "Foot controller",
-        "Screwdriver",
-        "Disk-shaped screwdriver",
-        "L driver"
-      ],
-      "Warranty": [
-        "25-Year Limited Warranty on Chassis Casting",
-        "6-Year Limited Warranty on Electronic Components and Printed Circuit Boards (replacement labor excluded)",
-        "2-Year Limited Warranty on Parts and Labor",
-        "1-Year Quality Sewing Warranty"
-      ]
-    },
-    "weightLbs": 20.5,
-    "dimensions": "9.8 x 18.9 x 11.8 in.",
-    "ks": {
-      "stitchCount": "100",
-      "maxSpeed": "850 SPM",
-      "buttonholes": "7",
-      "needleThreader": "Automatic",
-      "threadCutter": "Automatic",
-      "display": "1.3\" LCD",
-      "throatSpace": "8.3\"",
-      "includedFeet": "7",
-      "warranty": "25/6/2 Year Premium Limited Warranty"
-    },
-    "ws": {
-      "display": "1.3\" LCD",
-      "speedControl": "Speed control",
-      "kneeLift": "Automatic presser foot lift",
-      "workspace": "8.3\" to the right of the needle",
-      "lighting": "LED",
-      "dimensions": "9.8 x 18.9 x 11.8 in."
-    }
-  },
-  {
-    "handle": "brother-pacesetter-ps500s-sewing-machine",
-    "title": "Brother Innovis PS500S Sewing Machine",
-    "brand": "Brother",
-    "url": "/products/brother-pacesetter-ps500s-sewing-machine",
-    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/PS500S.png?v=1796165332",
-    "price": 959.99,
-    "compareAtPrice": 1279.99,
-    "isOnSale": true,
-    "isQuoteRequest": false,
-    "isPromo": false,
-    "isPreOwned": false,
-    "types": [
-      "Sewing",
-      "Quilting"
-    ],
-    "tagline": null,
-    "highlights": [],
-    "cardSpecs": {
-      "stitchCount": 100,
-      "embroideryArea": null,
-      "maxSpeed": 850,
-      "screenSize": "1.3\"",
-      "includedFeet": 7,
-      "throatSpace": "8.3\"",
-      "threadCount": null
-    },
-    "specs": {
-      "Key Specs": [
         "100 built-in stitches",
         "7 one-step buttonhole styles",
         "Maximum sewing speed: 850 SPM",
         "Advanced needle threading system",
         "Automatic thread cutter",
         "8.3\" Throat Space to the right of the needle",
-        "25/2/1 Year Limited Warranty"
+        "25/6/2 Year Premium Limited Warranty"
       ],
       "Sewing Features": [
         "100 built-in stitches",
@@ -21146,7 +21006,8 @@
       ],
       "Warranty": [
         "25-Year Limited Warranty on Chassis Casting",
-        "2-Year Limited Warranty on Electronic Components and Circuit Boards (replacement labor excluded)",
+        "6-Year Limited Warranty on Electronic Components and Printed Circuit Boards (replacement labor excluded)",
+        "2-Year Limited Warranty on Parts and Labor",
         "1-Year Quality Sewing Warranty"
       ]
     },
@@ -21161,7 +21022,7 @@
       "display": "1.3\" LCD",
       "throatSpace": "8.3\"",
       "includedFeet": "7",
-      "warranty": "25/2/1 Year Limited Warranty"
+      "warranty": "25/6/2 Year Premium Limited Warranty"
     },
     "ws": {
       "display": "1.3\" LCD",
@@ -41187,108 +41048,6 @@
       "workspace": "5.7\" W x 4\" H",
       "lighting": "LED lighting",
       "dimensions": "16.7 x 6.9 x 12.6 in."
-    }
-  },
-  {
-    "handle": "singer-m3500-sewing-machine",
-    "title": "Singer M3500 Sewing Machine",
-    "brand": "Singer",
-    "url": "/products/singer-m3500-sewing-machine",
-    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/bdd1abccaf676bf221565232bf6242d1fae402c6.jpg?v=1790025120",
-    "price": 149.99,
-    "compareAtPrice": 249.99,
-    "isOnSale": true,
-    "isQuoteRequest": false,
-    "isPromo": false,
-    "isPreOwned": false,
-    "types": [
-      "Sewing"
-    ],
-    "tagline": null,
-    "highlights": [],
-    "cardSpecs": {
-      "stitchCount": 110,
-      "embroideryArea": null,
-      "maxSpeed": null,
-      "screenSize": null,
-      "includedFeet": 4,
-      "throatSpace": "5.7\"",
-      "threadCount": null
-    },
-    "specs": {
-      "Key Specs": [
-        "110 stitch applications",
-        "One-step buttonhole",
-        "Built-in needle threader",
-        "5.7\" Throat Space to the right of the needle",
-        "4 presser feet included",
-        "25/1 Year Limited Warranty"
-      ],
-      "Sewing Features": [
-        "110 stitch applications with basic, decorative, and stretch stitches",
-        "32 built-in stitches",
-        "Stitch selector dial",
-        "Adjustable stitch length",
-        "Adjustable stitch width (5 mm)",
-        "Adjustable needle position for straight stitch",
-        "Thread tension dial",
-        "One-step buttonhole",
-        "Reverse lever",
-        "Snap-on presser feet",
-        "Extra-high presser foot lifter",
-        "Heavy duty metal frame"
-      ],
-      "Threading & Convenience": [
-        "Built-in needle threader",
-        "Manual thread cutter",
-        "Front-loading bobbin",
-        "SINGER Class 15 transparent bobbins"
-      ],
-      "Workspace & Display": [
-        "Free Arm: Yes",
-        "Workspace Right of Needle: 5.7\" W x 4.2\" H",
-        "Lighting: LED lighting",
-        "Dimensions: 15.16 x 7.35 x 10.9 in."
-      ],
-      "Included Feet": [
-        "All Purpose Foot",
-        "Button Sewing Foot",
-        "Buttonhole Foot",
-        "Zipper Foot"
-      ],
-      "Included Accessories": [
-        "4 bobbins (Class 15)",
-        "Edge/quilting guide",
-        "Darning plate",
-        "Spool cap",
-        "Auxiliary spool pin",
-        "Needle plate screwdriver",
-        "Seam ripper/lint brush",
-        "Pack of needles",
-        "Soft dust cover"
-      ],
-      "Warranty": [
-        "25-Year Limited Warranty on Machine Head",
-        "1-Year Limited Warranty on Parts and Labor",
-        "1-Year Quality Sewing Warranty"
-      ]
-    },
-    "weightLbs": null,
-    "dimensions": "15.16 x 7.35 x 10.9 in.",
-    "ks": {
-      "stitchCount": "110",
-      "buttonholes": "1 (one-step)",
-      "needleThreader": "Built-in",
-      "threadCutter": "Manual",
-      "throatSpace": "5.7\"",
-      "includedFeet": "4",
-      "warranty": "25/1 Year Limited Warranty"
-    },
-    "ws": {
-      "freeArm": "Yes",
-      "workspace": "5.7\" W x 4.2\" H",
-      "lighting": "LED lighting",
-      "dimensions": "15.16 x 7.35 x 10.9 in."
     }
   },
   {
