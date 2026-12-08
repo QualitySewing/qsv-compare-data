@@ -10358,7 +10358,7 @@
     "brand": "Bernette",
     "url": "/products/bernette-38-yaya-han-education-model",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/bernette-38-yaya-han-sewing-serger-embroidery-machines-3257808.jpg?v=1761243351",
-    "price": 899.1,
+    "price": 999.0,
     "compareAtPrice": 1349.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -18471,63 +18471,58 @@
     ],
     "cardSpecs": {
       "stitchCount": 760,
+      "embroideryArea": null,
       "maxSpeed": 1050,
       "screenSize": "10.1\"",
       "includedFeet": 23,
       "throatSpace": "11.25\"",
-      "embroideryArea": null
+      "threadCount": null
     },
     "specs": {
       "Key Specs": [
         "760 built-in stitches",
-        "Intelligent Stitch Regulator included",
-        "Maximum sewing speed: 1,050 spm",
-        "Fully automatic electronic push-button needle threader",
+        "16 buttonhole styles",
+        "Maximum sewing speed: 1,050 SPM",
+        "Automatic needle threader",
         "Automatic thread cutter",
-        "10.1\" HD touchscreen",
-        "11.25\" of workspace to the right of the needle",
+        "11.25\" Throat Space to the right of the needle",
         "25/6/2 Year Premium Limited Warranty"
       ],
       "Sewing Features": [
-        "Built-in stitches: 760",
-        "Maximum sewing speed: 1,050 stitches per minute",
-        "Stitch width up to 7 mm",
-        "Stitch length up to 5 mm",
-        "Buttonholes: 15 one-step + 1 four-step (16 total)",
-        "Built-in fonts: 4 (3 alphabet + 1 Cyrillic)",
-        "7-point feed dogs (longer version)",
-        "MuVit Digital Dual Feed System",
-        "Drop feed for free-motion sewing",
-        "Reinforcement stitch",
+        "760 built-in stitches",
+        "16 buttonhole styles",
+        "4 built-in lettering fonts",
+        "Intelligent Stitch Regulator",
+        "Digital Dual Feed system with 7 feed dog points",
+        "My Custom Stitch",
+        "Adjustable presser foot pressure",
+        "Presser foot leveling",
+        "Automatic drop feed",
         "Pivot function",
-        "Adjustable presser foot pressure with leveling"
+        "Knee lifter",
+        "Maximum sewing speed: 1,050 SPM"
       ],
       "Threading & Convenience": [
-        "Automatic electronic push-button needle threader",
-        "Needle up/down control",
-        "Automatic thread cutter",
+        "Automatic needle threader",
         "Automatic thread tension",
-        "Upper and bobbin thread sensors",
-        "Quick-Set bobbin",
+        "Automatic thread cutter",
+        "Upper thread and bobbin thread sensors",
+        "Independent bobbin winding motor",
         "Bobbin winding with adjustable speed"
       ],
       "Workspace & Display": [
         "Display: 10.1\" Touchscreen",
         "Knee Lift / Hands-Free Lift: Automatic presser foot lift",
-        "Workspace Right of Needle: 11.25\" to the right of the needle",
-        "Lighting: 10\" LED lighting",
+        "Workspace Right of Needle: 11.25\" W x 5.0\" H",
+        "Lighting: LED lighting",
         "Dimensions: 24.09 x 12.74 x 13.68 in."
       ],
       "Smart Features": [
-        "Intelligent Stitch Regulator for consistent free-motion stitch length",
-        "Sew Straight Laser Vision Guide",
-        "Automatic needle threader",
-        "Automatic thread tension",
-        "WiFi connectivity with the Artspira app",
-        "Computer connectivity with update capability",
-        "Automatic Height Adjuster (AHA)",
-        "Bed area: 8.2\" x 17.1\" (D x W)",
-        "On-screen help and editing"
+        "Wireless LAN connectivity",
+        "Artspira app compatible",
+        "Sew Straight laser guide",
+        "Start/stop button",
+        "Adjustable screen brightness"
       ],
       "Included Feet": [
         "1/4\" Quilting Foot with Guide",
@@ -18553,29 +18548,8 @@
         "Zipper Foot"
       ],
       "Included Accessories": [
-        "Intelligent Stitch Regulator",
         "Wide extension table",
-        "Advanced multi-function foot controller (main controller, side pedal, mounting plate)",
-        "Knee lifter",
-        "Straight stitch needle plate",
-        "3 bobbin covers (cord guide cover, marked cover, standard cover)",
-        "Standard bobbin case",
-        "10 bobbins (one in machine) and 10 bobbin clips",
-        "Needle set (75/11, 90/14, 90/14 ball point) and twin needle",
-        "Spool stand set: telescopic thread guide, spool support, 2 spool pins, 2 XL spool caps, 2 spool holders, 2 spool cap bases, 2 spool felts, 4 rings",
-        "Spool caps: small, 2 medium, large",
-        "Thread spool insert for mini king thread spools",
-        "2 spool nets and spool felt",
-        "Vertical spool pin",
-        "Dual feed quilting guide",
-        "Yarn guide and yarn threader for couching",
-        "Adapter and screw for Free Motion Echo Quilting Foot \"E\"",
-        "Touch pen (stylus)",
-        "Seam ripper, cleaning brush, and eyelet punch",
-        "4 screwdrivers (small, large, disc-shaped, multi-purpose)",
-        "Grid sheet set",
-        "Accessory case",
-        "Operation manual and quick reference guide"
+        "Quilt Guide"
       ],
       "Warranty": [
         "25-Year Limited Warranty on Chassis Casting",
@@ -18600,8 +18574,8 @@
     "ws": {
       "display": "10.1\" Touchscreen",
       "kneeLift": "Automatic presser foot lift",
-      "workspace": "11.25\" to the right of the needle",
-      "lighting": "10\" LED lighting",
+      "workspace": "11.25\" W x 5.0\" H",
+      "lighting": "LED lighting",
       "dimensions": "24.09 x 12.74 x 13.68 in."
     }
   },
@@ -22032,6 +22006,168 @@
     },
     "ws": {
       "dimensions": "18.8 x 22.7 x 15.2 in."
+    }
+  },
+  {
+    "handle": "brother-persona-prs100-single-spool-embroidery-machine",
+    "title": "Brother PRS100 Persona Single-Needle Embroidery Machine",
+    "brand": "Brother",
+    "url": "/products/brother-persona-prs100-single-spool-embroidery-machine",
+    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/brother-persona-prs100.png?v=1787853882",
+    "price": 3499.99,
+    "compareAtPrice": 6799.99,
+    "isOnSale": true,
+    "isQuoteRequest": false,
+    "isPromo": false,
+    "isPreOwned": false,
+    "types": [
+      "Embroidery"
+    ],
+    "tagline": null,
+    "highlights": [],
+    "cardSpecs": {
+      "stitchCount": null,
+      "embroideryArea": "8\" x 8\"",
+      "maxSpeed": 1000,
+      "screenSize": "7\"",
+      "includedFeet": 1,
+      "throatSpace": null,
+      "threadCount": null
+    },
+    "specs": {
+      "Key Specs": [
+        "445 built-in embroidery designs",
+        "8\" x 8\" maximum embroidery area",
+        "Maximum embroidery speed: 1,000 SPM",
+        "Needle Threader: Advanced needle threading system",
+        "Thread Cutter: Automatic",
+        "7\" LCD touch screen",
+        "25/6/2 Year Premium Limited Warranty"
+      ],
+      "Embroidery Features": [
+        "445 built-in embroidery designs",
+        "6 decorative alphabet designs",
+        "Maximum embroidery area: 8 x 8 in.",
+        "Embroidery speed with frames: 400 to 1,000 SPM",
+        "Embroidery speed with cap frames: 400 to 600 SPM",
+        "Adjustable embroidery speed settings",
+        "21 size-adjustable embroidery fonts",
+        "Monogramming font styles",
+        "Over 140 frames and decorative frames",
+        "Cap frame capability (cap frame sold separately)",
+        "Curved text on-screen editing",
+        "Drag-and-drop on-screen editing",
+        "Built-in border function",
+        "iBroidery.com compatible",
+        "Programmable monochrome embroidery",
+        "364-color thread palette",
+        "Pattern rotation in 1, 10 or 90 degree increments",
+        "Zoom up to 200%",
+        "Basting stitch before embroidery",
+        "Thread anchor",
+        "Resume function"
+      ],
+      "Threading & Convenience": [
+        "Advanced needle threading system",
+        "Eyelet threading system",
+        "Numbered threading guides",
+        "Automatic thread cutter",
+        "Thread wiper",
+        "Manual thread tension",
+        "Tie-on thread color change system",
+        "Upper thread sensor and bobbin sensor",
+        "Thread sensor on/off",
+        "Vertical bobbin",
+        "Side bobbin winder"
+      ],
+      "Workspace & Display": [
+        "Display: 7\" Touchscreen",
+        "Free Arm: Yes",
+        "Lighting: LED lighting",
+        "Dimensions: 23.1 x 19.9 x 22.2 in."
+      ],
+      "Smart Features": [
+        "Embroidery position marker",
+        "Trial position layout function",
+        "Adjustable design icon size",
+        "Light and audio alerts for thread breakage, thread change and finished designs, with on/off modes",
+        "Computer connectivity via the included USB cable",
+        "Built-in memory",
+        "Adjustable screen brightness",
+        "On-screen help and tutorials",
+        "Realistic preview",
+        "18\" wide footprint"
+      ],
+      "Included Feet": [
+        "Embroidery Foot"
+      ],
+      "Included Hoops": [
+        "Extra large embroidery frame: 7-7/8 x 7-7/8 in. (200 x 200 mm)",
+        "Medium embroidery frame: 4 x 4 in. (100 x 100 mm)",
+        "Compact frame (70): 1-5/8 x 2-3/4 in. (41 x 70 mm)",
+        "Compact frame (50): 2 x 2 in. (50 x 50 mm)",
+        "Compact frame (44): 1-1/2 x 1-3/4 in. (38 x 44 mm)",
+        "Compact frame (portrait): 1-5/16 x 2-15/16 in. (33 x 75 mm)"
+      ],
+      "Included Accessories": [
+        "Embroidery frame holder a",
+        "Embroidery frame holder e (for compact frames)",
+        "Embroidery sheet, extra large (200 x 200 mm)",
+        "Embroidery sheet, medium (100 x 100 mm)",
+        "Needle set",
+        "Prewound bobbins (5)",
+        "Metal bobbins (3)",
+        "Spool nets (4)",
+        "Spool mats (4)",
+        "Spool caps (4)",
+        "Needle changing tool (threader)",
+        "Needle plate spacer",
+        "Touch pen",
+        "Seam ripper",
+        "Scissors",
+        "Tweezers",
+        "Phillips screwdriver",
+        "Standard screwdriver",
+        "Allen screwdriver",
+        "Offset screwdriver",
+        "Disc-shaped screwdriver",
+        "Screwdriver (large)",
+        "Wrench 13 x 10",
+        "Weight (L)",
+        "Weight (S)",
+        "Oiler",
+        "Cleaning brush",
+        "USB cable",
+        "Accessory case",
+        "Operation manual",
+        "Quick reference guide",
+        "Embroidery design guide"
+      ],
+      "Warranty": [
+        "25-Year Limited Warranty on Chassis Casting",
+        "6-Year Limited Warranty on Electronic Components and Printed Circuit Boards (replacement labor excluded)",
+        "2-Year Limited Warranty on Parts and Labor",
+        "1-Year Quality Sewing Warranty"
+      ]
+    },
+    "weightLbs": 68.3,
+    "dimensions": "23.1 x 19.9 x 22.2 in.",
+    "ks": {
+      "stitchCount": "Dedicated embroidery",
+      "maxSpeed": "1,000 SPM",
+      "needleThreader": "Automatic",
+      "threadCutter": "Automatic",
+      "embroideryDesigns": "445",
+      "embroideryArea": "8\" x 8\"",
+      "display": "7\" Touchscreen",
+      "includedFeet": "1",
+      "warranty": "25/6/2 Year Premium Limited Warranty"
+    },
+    "ws": {
+      "display": "7\" Touchscreen",
+      "freeArm": "Yes",
+      "lighting": "LED lighting",
+      "dimensions": "23.1 x 19.9 x 22.2 in."
     }
   },
   {
@@ -32849,112 +32985,6 @@
     },
     "ws": {
       "dimensions": "12.2 x 11.0 x 10.6 in."
-    }
-  },
-  {
-    "handle": "janome-mylock-634d",
-    "title": "Janome MyLock 634D Serger",
-    "brand": "Janome",
-    "url": "/products/janome-mylock-634d",
-    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/janome-mylock-634d-serger-sewing-serger-embroidery-machines-261467.webp?v=1762442171",
-    "price": 699.0,
-    "compareAtPrice": 799.0,
-    "isOnSale": true,
-    "isQuoteRequest": false,
-    "isPromo": false,
-    "isPreOwned": false,
-    "types": [
-      "Serger"
-    ],
-    "tagline": "2/3/4 thread overlock serger with 1,300 SPM",
-    "highlights": [
-      "Differential feed adjustable from 0.5 to 2.25",
-      "Stitch length 1mm to 5mm with cutting width 3.1mm to 7.3mm",
-      "Retractable upper knife and snap-on presser feet",
-      "Easy lower looper threading with color-coded guides",
-      "Free on-demand training video included"
-    ],
-    "cardSpecs": {
-      "stitchCount": null,
-      "embroideryArea": null,
-      "maxSpeed": 1300,
-      "screenSize": null,
-      "includedFeet": 2,
-      "throatSpace": "3.5\"",
-      "threadCount": "4/3/2 Thread"
-    },
-    "specs": {
-      "Key Specs": [
-        "1,300 SPM",
-        "Needle Threader: Included",
-        "2, 3, or 4 Thread Capacity",
-        "Manual Color-Coded Lay-in Threading System",
-        "Easily Accessible Lower Looper Threading",
-        "Manual Easy Lay-in Threading System",
-        "Easy Lower Looper Threading System",
-        "25/5/1 Year Limited Warranty"
-      ],
-      "Threading": [
-        "Lower Looper: Self-threading (lay thread in guide and flip switch)",
-        "Lower Looper Guide: Easily accessible",
-        "Thread Tension: Lay-in dial with automatic tension release when presser foot lifted",
-        "Tension Release Device: Automatic",
-        "Lower Looper Pre-tension Setting: Slider eliminates need to change tension for rolled hems",
-        "Threading Chart",
-        "Color Coded Thread Guides",
-        "Thread Guide: Changeable",
-        "Upper Knife: Easily retractable",
-        "Needle Threader: Included"
-      ],
-      "Workspace & Display": [
-        "Workspace Right of Needle: 3.5\" to the right of the needle"
-      ],
-      "Smart Features": [
-        "Electronic Control: Most advanced MyLock serger",
-        "Self-Threading Lower Looper: Automatic return to normal position",
-        "Quick Change Rolled Hem: No needle plate change required",
-        "Waste Chip Box: Included"
-      ],
-      "Included Accessories": [
-        "Foot Pressure: Adjustable",
-        "Presser Feet: Snap-on style",
-        "Included Feet: Standard Serging Foot",
-        "Standard serging foot",
-        "Waste chip box",
-        "Upper knife (1)",
-        "Needle threader",
-        "Set of needles",
-        "Thread stripping discs",
-        "Needle plate (standard)",
-        "4 spool nets",
-        "4 spool caps",
-        "4 spool holders",
-        "Spreader",
-        "Tweezers",
-        "Lint brush",
-        "Screwdrivers (Large & small)",
-        "Spanner",
-        "Oil"
-      ],
-      "Warranty": [
-        "25-Year Limited Warranty on Manufacturer Defects",
-        "5-Year Limited Warranty on Electrical Components",
-        "1-Year Quality Sewing Warranty"
-      ]
-    },
-    "weightLbs": 16.6,
-    "dimensions": null,
-    "ks": {
-      "maxSpeed": "1,300 SPM",
-      "needleThreader": "Built-in",
-      "threadingSystem": "Lay-In Threading",
-      "throatSpace": "3.5\"",
-      "threadCount": "4/3/2 Thread",
-      "includedFeet": "2",
-      "warranty": "25/5/1 Year Limited Warranty"
-    },
-    "ws": {
-      "workspace": "3.5\" to the right of the needle"
     }
   },
   {
