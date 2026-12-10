@@ -5,7 +5,7 @@
     "brand": "Baby Lock",
     "url": "/products/baby-lock-accomplish-2-sewing-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Accomplish2-9133BVP-LOK.jpg?v=1794345288",
-    "price": 1329.05,
+    "price": 1399.0,
     "compareAtPrice": 1799.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -227,7 +227,7 @@
     "brand": "Baby Lock",
     "url": "/products/baby-lock-aerial-sewing-and-embroidery-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Aerial-LOK60D.jpg?v=1790795171",
-    "price": 7219.05,
+    "price": 7599.0,
     "compareAtPrice": 8799.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -577,7 +577,7 @@
     "brand": "Baby Lock",
     "url": "/products/baby-lock-allegro-sewing-and-quilting-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Allegro-AK6194-QUILT-9133BVP-LOK.jpg?v=1794007350",
-    "price": 1329.05,
+    "price": 1399.0,
     "compareAtPrice": 1999.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -610,7 +610,7 @@
         "Thread Cutter: Automatic",
         "3\" LCD Display",
         "12\" Throat Space to the right of the needle",
-        "Includes 9 Presser Feet",
+        "Includes 10 Presser Feet",
         "25/10/1/2/1 Year Limited Warranty"
       ],
       "Sewing Features": [
@@ -714,7 +714,7 @@
       "embroideryArea": null,
       "maxSpeed": 1000,
       "screenSize": "3\"",
-      "includedFeet": 9,
+      "includedFeet": 10,
       "throatSpace": "12\"",
       "threadCount": null
     },
@@ -727,8 +727,8 @@
         "Thread Cutter: Automatic",
         "3\" LCD Display",
         "12\" Throat Space to the right of the needle",
-        "Includes 9 Presser Feet",
-        "25/2 Year Limited Warranty"
+        "Includes 10 Presser Feet",
+        "25/10/1/2 Year Limited Warranty"
       ],
       "Sewing Features": [
         "Speed Control: Slide control"
@@ -779,6 +779,8 @@
       ],
       "Warranty": [
         "25-Year Limited Warranty on Product Casting",
+        "10-Year Limited Warranty on Defective Parts",
+        "1-Year Limited Warranty on Circuit Boards",
         "2-Year Limited Warranty on Electrical Components",
         "1-Year Quality Sewing Warranty"
       ]
@@ -793,8 +795,8 @@
       "threadCutter": "Automatic",
       "display": "3\" LCD",
       "throatSpace": "12\"",
-      "includedFeet": "9",
-      "warranty": "25/2 Year Limited Warranty"
+      "includedFeet": "10",
+      "warranty": "25/10/1/2 Year Limited Warranty"
     },
     "ws": {
       "display": "3\" LCD",
@@ -810,7 +812,7 @@
     "brand": "Baby Lock",
     "url": "/products/baby-lock-altair-2-sewing-embroidery-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Altair2-STWB-LOK60D.jpg?v=1787181256",
-    "price": 10449.05,
+    "price": 10999.0,
     "compareAtPrice": 13999.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -1102,7 +1104,7 @@
     "brand": "Baby Lock",
     "url": "/products/baby-lock-anthem-sewing-quilting-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Anthem-AK6194-QUILT-9133BVP-LOK_b7f7f9a2-8b61-45bf-acdc-450a1333f3e2.jpg?v=1794008530",
-    "price": 6649.05,
+    "price": 6999.0,
     "compareAtPrice": 9999.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -1390,7 +1392,7 @@
     "brand": "Baby Lock",
     "url": "/products/baby-lock-applaud-deluxe-coverhem",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Applaud-9118-BL-LOK.jpg?v=1793735644",
-    "price": 3324.05,
+    "price": 3499.0,
     "compareAtPrice": 4499.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -1627,7 +1629,7 @@
     "brand": "Baby Lock",
     "url": "/products/baby-lock-array-6-needle-embroidery-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Array-PRCF3-LOK_0da5f7c5-3d53-4d9e-9c71-d02c60e74850.jpg?v=1794346744",
-    "price": 12586.55,
+    "price": 13249.0,
     "compareAtPrice": 16999.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -1882,7 +1884,7 @@
     "brand": "Baby Lock",
     "url": "/products/baby-lock-aurora-sewing-embroidery-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Aurora-AK6194-GAR-8041-LOK.jpg?v=1793835512",
-    "price": 1139.05,
+    "price": 1199.0,
     "compareAtPrice": 1799.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -2096,7 +2098,7 @@
     "brand": "Baby Lock",
     "url": "/products/baby-lock-ballad-sewing-and-quilting-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/baby-lock-ballad-sewing-and-quilting-machine-sewing-serger-embroidery-machines-278011.jpg?v=1762441100",
-    "price": 5651.55,
+    "price": 5949.0,
     "compareAtPrice": 6899.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -2334,7 +2336,7 @@
     "brand": "Baby Lock",
     "url": "/products/baby-lock-bloom-sewing-embroidery-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/baby-lock-bloom-sewing-embroidery-machine-sewing-serger-embroidery-machines-4106088.jpg?v=1774889531",
-    "price": 2564.05,
+    "price": 2699.0,
     "compareAtPrice": 3599.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -2586,7 +2588,7 @@
     "brand": "Baby Lock",
     "url": "/products/babylock-brilliant",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Brilliant-AK6194-GAR-8041-LOK.jpg?v=1793834887",
-    "price": 1139.05,
+    "price": 1199.0,
     "compareAtPrice": 1799.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -2864,7 +2866,7 @@
     "brand": "Baby Lock",
     "url": "/products/baby-lock-capella-single-needle-embroidery-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Capella-PRCF3-LOK.jpg?v=1794346263",
-    "price": 6934.05,
+    "price": 7299.0,
     "compareAtPrice": 8999.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -3116,7 +3118,7 @@
     "brand": "Baby Lock",
     "url": "/products/babylock-celebrate-4-3-2-serger",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Celebrate-BLSGTK-LOK.jpg?v=1793734468",
-    "price": 1167.55,
+    "price": 1229.0,
     "compareAtPrice": 1999.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -3290,7 +3292,7 @@
     "brand": "Baby Lock",
     "url": "/products/babylock-euphoria-coverlock",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Euphoria-BLSGTK-LOK.jpg?v=1793735147",
-    "price": 1804.05,
+    "price": 1899.0,
     "compareAtPrice": 2599.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -3492,7 +3494,7 @@
     "brand": "Baby Lock",
     "url": "/products/baby-lock-flare-dedicated-embroidery-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/baby-lock-flare-dedicated-embroidery-machine-sewing-serger-embroidery-machines-797908.jpg?v=1762443459",
-    "price": 2184.05,
+    "price": 2299.0,
     "compareAtPrice": 4499.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -3718,7 +3720,7 @@
     "brand": "Baby Lock",
     "url": "/products/baby-lock-gallant-longarm-quilting-machine-with-villa-frame",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/baby-lock-gallant-longarm-quilting-machine-with-8-foot-villa-frame-sewing-serger-embroidery-machines-3999980.jpg?v=1764020879",
-    "price": 6174.05,
+    "price": 6499.0,
     "compareAtPrice": 7199.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -3911,7 +3913,7 @@
     "brand": "Baby Lock",
     "url": "/products/baby-lock-gallant-xl-quilting-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/baby-lock-gallant-xl-18-longarm-quilting-machine-with-8-villa-frame-sewing-serger-embroidery-machines-6997108.jpg?v=1764020878",
-    "price": 7789.05,
+    "price": 8199.0,
     "compareAtPrice": 8999.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -4120,7 +4122,7 @@
     "brand": "Baby Lock",
     "url": "/products/baby-lock-gallant-xl-18-longarm-quilting-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/baby-lock-gallant-xl-18-longarm-quilting-machine-sewing-serger-embroidery-machines-2461374.webp?v=1770138491",
-    "price": 6174.05,
+    "price": 6499.0,
     "compareAtPrice": 8079.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -4316,7 +4318,7 @@
     "brand": "Baby Lock",
     "url": "/products/babylock-jazz-2-sewing-and-quilting-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Jazz2-9133BVP-LOK.jpg?v=1794010385",
-    "price": 949.05,
+    "price": 999.0,
     "compareAtPrice": 1399.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -4554,7 +4556,7 @@
     "brand": "Baby Lock",
     "url": "/products/babylock-joy",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Joy-8041-LOK.jpg?v=1793834350",
-    "price": 284.05,
+    "price": 299.0,
     "compareAtPrice": 399.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -4766,7 +4768,7 @@
     "brand": "Baby Lock",
     "url": "/products/baby-lock-jubilant-sewing-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Jubilant-AK6194-GAR-8041-LOK.jpg?v=1793834502",
-    "price": 664.05,
+    "price": 699.0,
     "compareAtPrice": 799.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -5368,7 +5370,7 @@
     "brand": "Baby Lock",
     "url": "/products/baby-lock-lyric-sewing-and-quilting-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Lyric-AK6194-QUILT-9133BVP-LOK_b67b9bbf-82f3-4188-b444-340c44c0bc31.jpg?v=1794009520",
-    "price": 2279.05,
+    "price": 2399.0,
     "compareAtPrice": 2999.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -5660,7 +5662,7 @@
     "brand": "Baby Lock",
     "url": "/products/baby-lock-meridian-2-dedicated-embroidery-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/baby-lock-meridian-2-dedicated-embroidery-machine-sewing-serger-embroidery-machines-1396932.jpg?v=1774888268",
-    "price": 8074.05,
+    "price": 8499.0,
     "compareAtPrice": 10499.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -6298,7 +6300,7 @@
     "brand": "Baby Lock",
     "url": "/products/baby-lock-reflection-embroidery-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Reflection-8040-AK6194-GAR-LOK_4b89c6f9-8b27-44ca-aeca-bcb4b1cd3a9c.jpg?v=1794345840",
-    "price": 5699.05,
+    "price": 5999.0,
     "compareAtPrice": 7999.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -6837,7 +6839,7 @@
     "brand": "Baby Lock",
     "url": "/products/baby-lock-sashiko-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/baby-lock-sashiko-2-machine-sewing-serger-embroidery-machines-5801230.jpg?v=1774889468",
-    "price": 2516.55,
+    "price": 2649.0,
     "compareAtPrice": 3499.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -7764,7 +7766,7 @@
     "brand": "Baby Lock",
     "url": "/products/baby-lock-soprano",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Soprano-AK6194-QUILT-9133BVP-LOK.jpg?v=1794007819",
-    "price": 2374.05,
+    "price": 2999.0,
     "compareAtPrice": 3999.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -8090,7 +8092,7 @@
     "brand": "Baby Lock",
     "url": "/products/baby-lock-splendor-overlock",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Splendor-9118-BL-LOK.jpg?v=1793735988",
-    "price": 3799.05,
+    "price": 3999.0,
     "compareAtPrice": 5499.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -8298,7 +8300,7 @@
     "brand": "Baby Lock",
     "url": "/products/baby-lock-triumph-serger",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Triumph-9118-BL-BLE8W-STWB-LOK.jpg?v=1793736407",
-    "price": 5099.0,
+    "price": 5649.0,
     "compareAtPrice": 7999.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -9075,7 +9077,7 @@
     "brand": "Baby Lock",
     "url": "/products/baby-lock-vesta-sewing-and-embroidery-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/baby-lock-vesta-sewing-and-embroidery-machine-sewing-serger-embroidery-machines-8904353.jpg?v=1774889531",
-    "price": 3419.05,
+    "price": 3599.0,
     "compareAtPrice": 5499.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -9339,7 +9341,7 @@
     "brand": "Baby Lock",
     "url": "/products/babylock-vibrant",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/baby-lock-vibrant-serger-sewing-serger-embroidery-machines-875626.jpg?v=1776890847",
-    "price": 474.05,
+    "price": 499.0,
     "compareAtPrice": 799.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -9492,7 +9494,7 @@
     "brand": "Baby Lock",
     "url": "/products/baby-lock-victory-serger",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Victory-9118-BL-STWB-LOK.jpg?v=1793734898",
-    "price": 1804.05,
+    "price": 1899.0,
     "compareAtPrice": 2599.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -9675,7 +9677,7 @@
     "brand": "Baby Lock",
     "url": "/products/baby-lock-zeal-sewing-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/baby-lock-zeal-sewing-machine-from-the-genuine-collection-sewing-serger-embroidery-machines-3220994.jpg?v=1774887131",
-    "price": 379.05,
+    "price": 499.0,
     "compareAtPrice": 549.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -9910,7 +9912,7 @@
     "brand": "Baby Lock",
     "url": "/products/babylock-zest",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/baby-lock-zest-sewing-machine-from-the-genuine-collection-with-free-online-classes-ba-lok60d-sewing-serger-embroidery-machines-672204.png?v=1762441098",
-    "price": 198.55,
+    "price": 209.0,
     "compareAtPrice": 299.0,
     "isOnSale": true,
     "isQuoteRequest": false,
@@ -29088,105 +29090,6 @@
     }
   },
   {
-    "handle": "janome-2212",
-    "title": "Janome 2212 Sewing Machine",
-    "brand": "Janome",
-    "url": "/products/janome-2212",
-    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/janome-2212-sewing-machine-sewing-serger-embroidery-machines-298368.jpg?v=1762442168",
-    "price": 189.0,
-    "compareAtPrice": 269.0,
-    "isOnSale": true,
-    "isQuoteRequest": false,
-    "isPromo": true,
-    "isPreOwned": false,
-    "types": [
-      "Sewing"
-    ],
-    "tagline": null,
-    "highlights": [],
-    "cardSpecs": {
-      "stitchCount": 12,
-      "embroideryArea": null,
-      "maxSpeed": null,
-      "screenSize": null,
-      "includedFeet": 5,
-      "throatSpace": "6.5\"",
-      "threadCount": null
-    },
-    "specs": {
-      "Key Specs": [
-        "12 built-in stitches",
-        "4-step buttonhole",
-        "Free arm and drop feed",
-        "6.5\" Throat Space to the right of the needle",
-        "Maximum stitch width: 5 mm",
-        "Maximum stitch length: 4 mm",
-        "25/5/1 Year Limited Warranty"
-      ],
-      "Sewing Features": [
-        "12 built-in stitches",
-        "4-step buttonhole",
-        "Stitch selection by dial",
-        "Maximum stitch width: 5 mm",
-        "Maximum stitch length: 4 mm",
-        "5 needle positions",
-        "Drop feed",
-        "5-piece feed dog",
-        "Easy reverse button",
-        "Foot pressure adjustment",
-        "Extra high presser foot lift",
-        "Snap-on presser feet"
-      ],
-      "Threading & Convenience": [
-        "Manual thread tension",
-        "Front-loading vertical oscillating hook bobbin",
-        "Push-pull bobbin winder",
-        "Two retractable vertical spool pins"
-      ],
-      "Workspace & Display": [
-        "Free Arm: Yes",
-        "Workspace Right of Needle: 6.5\" W x 4.7\" H",
-        "Dimensions: 15.2 x 11.6 x 6 in."
-      ],
-      "Included Feet": [
-        "Blind Hem Foot (front loading)",
-        "Sliding BH Foot",
-        "Zig-Zag Foot",
-        "Zipper Foot (narrow)",
-        "Zipper Foot E (front loading)"
-      ],
-      "Included Accessories": [
-        "Extension table with accessory storage box",
-        "Bobbin case unit",
-        "Bobbins",
-        "Set of needles",
-        "Screwdriver",
-        "Seam ripper",
-        "Vinyl dust cover",
-        "Foot controller"
-      ],
-      "Warranty": [
-        "25-Year Limited Warranty on Manufacturer Defects",
-        "5-Year Limited Warranty on Electrical Components",
-        "1-Year Quality Sewing Warranty"
-      ]
-    },
-    "weightLbs": 13,
-    "dimensions": "15.2 x 11.6 x 6 in.",
-    "ks": {
-      "stitchCount": "12",
-      "buttonholes": "4-step",
-      "throatSpace": "6.5\"",
-      "includedFeet": "5",
-      "warranty": "25/5/1 Year Limited Warranty"
-    },
-    "ws": {
-      "freeArm": "Yes",
-      "workspace": "6.5\" W x 4.7\" H",
-      "dimensions": "15.2 x 11.6 x 6 in."
-    }
-  },
-  {
     "handle": "janome-3160qdc-g-computerized-sewing-quilting-machine",
     "title": "Janome 3160QDC-G Computerized Sewing Machine",
     "brand": "Janome",
@@ -33287,101 +33190,6 @@
     }
   },
   {
-    "handle": "janome-sewist-721-sewing-machine",
-    "title": "Janome Sewist 721 Sewing Machine",
-    "brand": "Janome",
-    "url": "/products/janome-sewist-721-sewing-machine",
-    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/janome-sewist-721-sewing-machine-sewing-serger-embroidery-machines-182448.webp?v=1762442174",
-    "price": 329.0,
-    "compareAtPrice": 399.0,
-    "isOnSale": true,
-    "isQuoteRequest": false,
-    "isPromo": false,
-    "isPreOwned": false,
-    "types": [
-      "Sewing"
-    ],
-    "tagline": null,
-    "highlights": [],
-    "cardSpecs": {
-      "stitchCount": 23,
-      "embroideryArea": null,
-      "maxSpeed": null,
-      "screenSize": null,
-      "includedFeet": 4,
-      "throatSpace": "6.7\"",
-      "threadCount": null
-    },
-    "specs": {
-      "Key Specs": [
-        "23 built-in stitches",
-        "Maximum stitch width: 5 mm",
-        "Built-in one-hand needle threader",
-        "6.7\" Throat Space to the right of the needle",
-        "25/5/1 Year Limited Warranty"
-      ],
-      "Sewing Features": [
-        "23 built-in stitches, including everyday and stretch stitches",
-        "1 four-step buttonhole",
-        "Maximum stitch width: 5 mm",
-        "Maximum stitch length: 4 mm",
-        "15 needle positions",
-        "4-piece feed dog",
-        "Drop feed",
-        "Reverse lever",
-        "Extra high pressure foot lift",
-        "Foot pressure adjustment",
-        "Snap-on presser feet"
-      ],
-      "Threading & Convenience": [
-        "Built-in one-hand needle threader",
-        "Manual thread tension control",
-        "Top-loading full rotary hook bobbin"
-      ],
-      "Workspace & Display": [
-        "Free Arm: Yes",
-        "Workspace Right of Needle: 6.7\" W x 4.3\" H",
-        "Dimensions: 16 x 11.9 x 7 in."
-      ],
-      "Included Feet": [
-        "Blind Hem Foot (Adjustable)",
-        "Standard Sewing Foot",
-        "Zig-Zag Foot",
-        "Zipper Foot E"
-      ],
-      "Included Accessories": [
-        "Standard bobbin",
-        "Spool holder, large",
-        "Spool holder, small",
-        "Large screwdriver",
-        "Lint brush",
-        "Seam ripper",
-        "Hard cover",
-        "Foot controller"
-      ],
-      "Warranty": [
-        "25-Year Limited Warranty on Manufacturer Defects",
-        "5-Year Limited Warranty on Electrical Components",
-        "1-Year Quality Sewing Warranty"
-      ]
-    },
-    "weightLbs": 14.8,
-    "dimensions": "16 x 11.9 x 7 in.",
-    "ks": {
-      "stitchCount": "23",
-      "buttonholes": "1",
-      "needleThreader": "Built-in",
-      "throatSpace": "6.7\"",
-      "includedFeet": "4",
-      "warranty": "25/5/1 Year Limited Warranty"
-    },
-    "ws": {
-      "freeArm": "Yes",
-      "workspace": "6.7\" W x 4.3\" H",
-      "dimensions": "16 x 11.9 x 7 in."
-    }
-  },
-  {
     "handle": "janome-sewist-725s-mechanical-sewing-machine",
     "title": "Janome Sewist 725S Mechanical Sewing Machine",
     "brand": "Janome",
@@ -33628,7 +33436,7 @@
     "title": "Janome SewSwitch 30 Combi Sewing Machine",
     "brand": "Janome",
     "url": "/products/janome-sewswitch-30-combi-sewing-machine",
-    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/janome-combi-30-new_d7583a2e-3fd7-4c35-9596-58848896a3cf.jpg?v=1789488714",
+    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Janome-SewSwitch30-JASCKIT.jpg?v=1796849514",
     "price": 1099.0,
     "compareAtPrice": 1399.0,
     "isOnSale": true,
@@ -35628,6 +35436,42 @@
       "lighting": "Bright white LED",
       "dimensions": "17.75 x 9 x 8.5 in. (W x H x D)"
     }
+  },
+  {
+    "handle": "juki-tl-z5000qvp-nozomi-sewing-quilting-machine-deposit",
+    "title": "Juki TL-Z5000QVP Nozomi Sewing & Quilting Machine (Pre-Order Deposit)",
+    "brand": "Juki",
+    "url": "/products/juki-tl-z5000qvp-nozomi-sewing-quilting-machine-deposit",
+    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/JukiTL-Z5000QVP.jpg?v=1796842890",
+    "price": 500.0,
+    "compareAtPrice": null,
+    "isOnSale": false,
+    "isQuoteRequest": false,
+    "isPromo": false,
+    "isPreOwned": false,
+    "types": [
+      "Sewing",
+      "Quilting"
+    ],
+    "tagline": null,
+    "highlights": [],
+    "cardSpecs": {
+      "embroideryArea": null,
+      "includedFeet": null
+    },
+    "specs": {
+      "Warranty": [
+        "5-Year Limited Warranty on All Other Parts",
+        "2-Year Limited Warranty on Motors, Light Assembly, Wiring, Switches, Circuit Boards and Speed Control",
+        "1-Year Quality Sewing Warranty"
+      ]
+    },
+    "weightLbs": null,
+    "dimensions": null,
+    "ks": {
+      "warranty": "5/2 Year Limited Warranty"
+    },
+    "ws": {}
   },
   {
     "handle": "pfaff-admire-air-5000",
