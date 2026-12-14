@@ -45211,5 +45211,197 @@
       "workspace": "9.8\" to the right of the needle",
       "lighting": "3 LED Lights"
     }
+  },
+  {
+    "handle": "elna-sew-fun-pink-sewing-machine",
+    "title": "Elna Sew Fun Pink Sewing Machine",
+    "brand": "Elna",
+    "url": "/products/elna-sew-fun-pink-sewing-machine",
+    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/SewFun_Pink-Gabarit-WEB_2026.jpg?v=1797266500",
+    "price": 169.0,
+    "compareAtPrice": 199.0,
+    "isOnSale": true,
+    "isQuoteRequest": false,
+    "isPromo": false,
+    "isPreOwned": false,
+    "types": [
+      "Sewing"
+    ],
+    "tagline": null,
+    "highlights": [],
+    "cardSpecs": {
+      "stitchCount": 15,
+      "embroideryArea": null,
+      "maxSpeed": 860,
+      "screenSize": null,
+      "includedFeet": 2,
+      "throatSpace": null,
+      "threadCount": null
+    },
+    "specs": {
+      "Key Specs": [
+        "15 Built-in Stitches",
+        "4-Step Buttonhole",
+        "Maximum sewing speed: 860 SPM",
+        "Maximum stitch width: 5 mm",
+        "2 Presser Feet Included",
+        "25/5/1 Year Limited Warranty"
+      ],
+      "Sewing Features": [
+        "15 built-in stitches, including utility, stretch and triple stitches",
+        "4-step buttonhole",
+        "Dial stitch selection",
+        "Preset stitch width, maximum 5 mm",
+        "Maximum stitch length: 4 mm",
+        "Left and center needle positions, set by stitch selection",
+        "Reverse button",
+        "Snap-on presser feet",
+        "Extra-high presser foot lift"
+      ],
+      "Threading & Convenience": [
+        "Front-loading vertical oscillating hook",
+        "Manual thread tension",
+        "2 retractable spool pins",
+        "Stitch reference chart on the front cover"
+      ],
+      "Workspace & Display": [
+        "Free Arm: Yes",
+        "Lighting: LED lighting",
+        "Dimensions: 15.2 x 6.1 x 11.1 in."
+      ],
+      "Included Feet": [
+        "Buttonhole Foot",
+        "Standard Foot"
+      ],
+      "Included Accessories": [
+        "Bobbins (2)",
+        "Needle set",
+        "Seam ripper",
+        "Darning plate",
+        "Vinyl dust cover",
+        "Foot controller"
+      ],
+      "Warranty": [
+        "25-Year Limited Warranty on Manufacturer Defects",
+        "5-Year Limited Warranty on Electrical Components",
+        "1-Year Quality Sewing Warranty"
+      ],
+      "Smart Features": [
+        "Accessory storage in the extension table",
+        "Folding carrying handle"
+      ]
+    },
+    "weightLbs": 13.2,
+    "shippingWeightLbs": 13,
+    "dimensions": "15.2 x 6.1 x 11.1 in.",
+    "warrantySource": "Machine Manufacturer Warranties/Janome and Elna Machine Warranty.docx (the 1-year service tier is covered by the 1-Year Quality Sewing line)",
+    "ks": {
+      "stitchCount": "15",
+      "maxSpeed": "860 SPM",
+      "buttonholes": "4-step",
+      "includedFeet": "2",
+      "warranty": "25/5/1 Year Limited Warranty"
+    },
+    "ws": {
+      "freeArm": "Yes",
+      "lighting": "LED lighting",
+      "dimensions": "15.2 x 6.1 x 11.1 in."
+    }
+  },
+  {
+    "handle": "elna-sew-fun-blue-sewing-machine",
+    "title": "Elna Sew Fun Blue Sewing Machine",
+    "brand": "Elna",
+    "url": "/products/elna-sew-fun-blue-sewing-machine",
+    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Gabarit_eX-WEB_2026_02.jpg?v=1797266503",
+    "price": 169.0,
+    "compareAtPrice": 199.0,
+    "isOnSale": true,
+    "isQuoteRequest": false,
+    "isPromo": false,
+    "isPreOwned": false,
+    "types": [
+      "Sewing"
+    ],
+    "tagline": null,
+    "highlights": [],
+    "cardSpecs": {
+      "stitchCount": 15,
+      "embroideryArea": null,
+      "maxSpeed": 860,
+      "screenSize": null,
+      "includedFeet": 2,
+      "throatSpace": null,
+      "threadCount": null
+    },
+    "specs": {
+      "Key Specs": [
+        "15 Built-in Stitches",
+        "4-Step Buttonhole",
+        "Maximum sewing speed: 860 SPM",
+        "Maximum stitch width: 5 mm",
+        "2 Presser Feet Included",
+        "25/5/1 Year Limited Warranty"
+      ],
+      "Sewing Features": [
+        "15 built-in stitches, including utility, stretch and triple stitches",
+        "4-step buttonhole",
+        "Dial stitch selection",
+        "Preset stitch width, maximum 5 mm",
+        "Maximum stitch length: 4 mm",
+        "Left and center needle positions, set by stitch selection",
+        "Reverse button",
+        "Snap-on presser feet",
+        "Extra-high presser foot lift"
+      ],
+      "Threading & Convenience": [
+        "Front-loading vertical oscillating hook",
+        "Manual thread tension",
+        "2 retractable spool pins",
+        "Stitch reference chart on the front cover"
+      ],
+      "Workspace & Display": [
+        "Free Arm: Yes",
+        "Lighting: LED lighting",
+        "Dimensions: 15.2 x 6.1 x 11.1 in."
+      ],
+      "Included Feet": [
+        "Buttonhole Foot",
+        "Standard Foot"
+      ],
+      "Included Accessories": [
+        "Bobbins (2)",
+        "Needle set",
+        "Seam ripper",
+        "Darning plate",
+        "Vinyl dust cover",
+        "Foot controller"
+      ],
+      "Warranty": [
+        "25-Year Limited Warranty on Manufacturer Defects",
+        "5-Year Limited Warranty on Electrical Components",
+        "1-Year Quality Sewing Warranty"
+      ],
+      "Smart Features": [
+        "Accessory storage in the extension table",
+        "Folding carrying handle"
+      ]
+    },
+    "weightLbs": 13.2,
+    "shippingWeightLbs": 13,
+    "dimensions": "15.2 x 6.1 x 11.1 in.",
+    "warrantySource": "Machine Manufacturer Warranties/Janome and Elna Machine Warranty.docx (the 1-year service tier is covered by the 1-Year Quality Sewing line)",
+    "ks": {
+      "stitchCount": "15",
+      "maxSpeed": "860 SPM",
+      "buttonholes": "4-step",
+      "includedFeet": "2",
+      "warranty": "25/5/1 Year Limited Warranty"
+    },
+    "ws": {
+      "freeArm": "Yes",
+      "lighting": "LED lighting",
+      "dimensions": "15.2 x 6.1 x 11.1 in."
+    }
   }
 ]
