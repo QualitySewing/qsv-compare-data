@@ -10219,7 +10219,6 @@
         "15 Built-in Stitches",
         "1 Buttonhole (Four-Step)",
         "750 SPM",
-        "Needle Threader: No",
         "Thread Cutter: Manual (Side)",
         "6\" Throat Space",
         "Includes 4 Presser Feet",
@@ -10272,7 +10271,6 @@
       "stitchCount": "15",
       "maxSpeed": "750 SPM",
       "buttonholes": "4-step",
-      "needleThreader": "Built-in",
       "threadCutter": "Manual",
       "throatSpace": "6\"",
       "includedFeet": "4",
@@ -10316,7 +10314,6 @@
         "15 Built-in Stitches",
         "1 Buttonhole (Four-Step)",
         "750 SPM",
-        "Needle Threader: No",
         "Thread Cutter: Manual (Side)",
         "6\" Throat Space",
         "Includes 4 Presser Feet",
@@ -10367,7 +10364,6 @@
       "stitchCount": "15",
       "maxSpeed": "750 SPM",
       "buttonholes": "1",
-      "needleThreader": "Built-in",
       "threadCutter": "Manual",
       "throatSpace": "6\"",
       "includedFeet": "4",
@@ -17355,7 +17351,7 @@
       "Coverstitch",
       "Serger"
     ],
-    "tagline": "✨ Free Bundle with Purchase! ✨",
+    "tagline": "Air threading overlock and coverstitch combo for quilters",
     "highlights": [
       "One-step air threading threads loopers with the foot control",
       "2, 3, 4 or 5 thread overlock, chain, cover, and combo stitches",
@@ -20082,7 +20078,6 @@
         "Built-in Embroidery Designs: 193",
         "Frame Designs - Shapes: 140",
         "Built-in Alphabet Designs",
-        "Adjustable Design Icon Size Setting: No",
         "Max Embroidery Area: 5 x 7 in.",
         "Max Embroidery Speed: 650 stitches per minute",
         "Built-in Fonts: 13 alphabet fonts",
@@ -20091,12 +20086,7 @@
         "On-Screen Editing",
         "Drag and Drop Editing",
         "Curved Text on Screen Editing",
-        "Advanced Color Sort",
-        "Appliqué Creator Function: No",
-        "Built-In Border Function: No",
-        "Color Shuffling Function: No",
-        "Onscreen Automatic Density Adjustment: No",
-        "Print and Stitch Technology: No"
+        "Advanced Color Sort"
       ],
       "Threading & Convenience": [
         "Needle Threading System: Automatic",
@@ -20104,9 +20094,7 @@
         "Automatic Feed Thread Cutting",
         "Bobbin: Quick Set Bobbin",
         "Thread Sensors: Bobbin sensor and upper thread sensor",
-        "Thread Sensor On/Off: No",
-        "Needle Position Key: Up/Down control",
-        "Eyelet Threading System: No"
+        "Needle Position Key: Up/Down control"
       ],
       "Workspace & Display": [
         "Display: 3.7\" Touchscreen",
@@ -20120,15 +20108,11 @@
         "Built-in Memory",
         "Start/Stop Button",
         "Speed Adjustment",
-        "Sewing Decorative Stitches with Embroidery Arm Attached: No",
         "Presser Foot Pressure: Adjustable",
-        "Adjustable Screen Brightness: No",
-        "Screensaver: No",
         "Realistic Preview",
         "Built-in Languages",
         "Feed Dog Points: 7",
-        "Accessory Storage",
-        "Wide Table Included: No"
+        "Accessory Storage"
       ],
       "Included Feet": [
         "Embroidery Foot"
@@ -20730,9 +20714,7 @@
         "Monogramming Font Styles",
         "Drag and Drop Editing",
         "Curved Text on Screen Editing",
-        "Color Shuffling Function",
-        "Onscreen Automatic Density Adjustment: No",
-        "Embroidery Position Marker: No"
+        "Color Shuffling Function"
       ],
       "Threading & Convenience": [
         "Thread Cutter: Automatic with advanced trimming system",
@@ -20752,8 +20734,7 @@
         "Artspira Mobile App: Compatible",
         "Speed Adjustment (adjustable embroidery speed settings)",
         "Adjustable Screen Brightness",
-        "Accessory Storage",
-        "Wide Table Included: No"
+        "Accessory Storage"
       ],
       "Included Accessories": [
         "Accessory storage compartment"
@@ -24329,6 +24310,7 @@
         "Speed control slider",
         "Programmable stitch sequences",
         "Lock stitch function",
+        "Flat, smooth work area",
         "Feed dog: 7-piece retractable",
         "Dimensions: W 20.3\" x H 11.8\" x D 8.7\""
       ],
@@ -24718,7 +24700,7 @@
       "Workspace & Display": [
         "Display: 7\" Touchscreen",
         "Knee Lift / Hands-Free Lift: Knee lift",
-        "Workspace Right of Needle: 13.5\" to the right of the needle",
+        "Workspace Right of Needle: 13.5\" W x 5.5\" H",
         "Lighting: 9 LED lights in 4 locations",
         "Dimensions: 25.6 x 14.6 x 10.2 in. (W x H x D)"
       ],
@@ -24780,7 +24762,7 @@
     "ws": {
       "display": "7\" Touchscreen",
       "kneeLift": "Knee lift",
-      "workspace": "13.5\" to the right of the needle",
+      "workspace": "13.5\" W x 5.5\" H",
       "lighting": "9 LED lights in 4 locations",
       "dimensions": "25.6 x 14.6 x 10.2 in. (W x H x D)"
     }
@@ -25834,7 +25816,7 @@
       "maxSpeed": 860,
       "screenSize": null,
       "includedFeet": 9,
-      "throatSpace": null,
+      "throatSpace": "7.1\"",
       "threadCount": null
     },
     "specs": {
@@ -25890,7 +25872,7 @@
         "Display: 3.5\" Touchscreen",
         "Speed Control: Speed slider",
         "Free Arm: Yes",
-        "Workspace Right of Needle: 180 x 110 mm (7.1 x 4.3 in.)",
+        "Workspace Right of Needle: 7.1\" W x 4.3\" H",
         "Lighting: 2 LED lamps in 2 areas"
       ],
       "Smart Features": [
@@ -25945,6 +25927,7 @@
       "embroideryDesigns": "241",
       "embroideryArea": "140 x 140 mm",
       "display": "3.5\" Touchscreen",
+      "throatSpace": "7.1\"",
       "includedFeet": "9",
       "warranty": "25/5/1 Year Limited Warranty"
     },
@@ -25952,7 +25935,7 @@
       "display": "3.5\" Touchscreen",
       "speedControl": "Speed slider",
       "freeArm": "Yes",
-      "workspace": "180 x 110 mm (7.1 x 4.3 in.)",
+      "workspace": "7.1\" W x 4.3\" H",
       "lighting": "2 LED lamps in 2 areas"
     }
   },
@@ -26377,6 +26360,194 @@
       "freeArm": "Yes",
       "workspace": "5.6\" W x 3.9\" H",
       "lighting": "1 LED light"
+    }
+  },
+  {
+    "handle": "elna-sew-fun-blue-sewing-machine",
+    "title": "Elna Sew Fun Blue Sewing Machine",
+    "brand": "Elna",
+    "url": "/products/elna-sew-fun-blue-sewing-machine",
+    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Gabarit_eX-WEB_2026_02.jpg?v=1797266503",
+    "price": 169.0,
+    "compareAtPrice": 199.0,
+    "isOnSale": true,
+    "isQuoteRequest": false,
+    "isPromo": false,
+    "isPreOwned": false,
+    "types": [
+      "Sewing"
+    ],
+    "tagline": null,
+    "highlights": [],
+    "cardSpecs": {
+      "stitchCount": 15,
+      "embroideryArea": null,
+      "maxSpeed": 860,
+      "screenSize": null,
+      "includedFeet": 2,
+      "throatSpace": null,
+      "threadCount": null
+    },
+    "specs": {
+      "Key Specs": [
+        "15 Built-in Stitches",
+        "4-Step Buttonhole",
+        "Maximum sewing speed: 860 SPM",
+        "Maximum stitch width: 5 mm",
+        "2 Presser Feet Included",
+        "25/5/1 Year Limited Warranty"
+      ],
+      "Sewing Features": [
+        "15 built-in stitches, including utility, stretch and triple stitches",
+        "4-step buttonhole",
+        "Dial stitch selection",
+        "Preset stitch width, maximum 5 mm",
+        "Maximum stitch length: 4 mm",
+        "Left and center needle positions, set by stitch selection",
+        "Reverse button",
+        "Snap-on presser feet",
+        "Extra-high presser foot lift"
+      ],
+      "Threading & Convenience": [
+        "Front-loading vertical oscillating hook",
+        "Manual thread tension",
+        "2 retractable spool pins",
+        "Stitch reference chart on the front cover"
+      ],
+      "Workspace & Display": [
+        "Free Arm: Yes",
+        "Lighting: LED lighting",
+        "Dimensions: 15.2 x 6.1 x 11.1 in."
+      ],
+      "Included Feet": [
+        "Buttonhole Foot",
+        "Standard Foot"
+      ],
+      "Included Accessories": [
+        "Bobbins (2)",
+        "Needle set",
+        "Seam ripper",
+        "Darning plate",
+        "Vinyl dust cover",
+        "Foot controller"
+      ],
+      "Warranty": [
+        "25-Year Limited Warranty on Manufacturer Defects",
+        "5-Year Limited Warranty on Electrical Components",
+        "1-Year Quality Sewing Warranty"
+      ],
+      "Smart Features": [
+        "Accessory storage in the extension table",
+        "Folding carrying handle"
+      ]
+    },
+    "weightLbs": 13.2,
+    "dimensions": "15.2 x 6.1 x 11.1 in.",
+    "ks": {
+      "stitchCount": "15",
+      "maxSpeed": "860 SPM",
+      "buttonholes": "4-step",
+      "includedFeet": "2",
+      "warranty": "25/5/1 Year Limited Warranty"
+    },
+    "ws": {
+      "freeArm": "Yes",
+      "lighting": "LED lighting",
+      "dimensions": "15.2 x 6.1 x 11.1 in."
+    }
+  },
+  {
+    "handle": "elna-sew-fun-pink-sewing-machine",
+    "title": "Elna Sew Fun Pink Sewing Machine",
+    "brand": "Elna",
+    "url": "/products/elna-sew-fun-pink-sewing-machine",
+    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/SewFun_Pink-Gabarit-WEB_2026.jpg?v=1797266500",
+    "price": 169.0,
+    "compareAtPrice": 199.0,
+    "isOnSale": true,
+    "isQuoteRequest": false,
+    "isPromo": false,
+    "isPreOwned": false,
+    "types": [
+      "Sewing"
+    ],
+    "tagline": null,
+    "highlights": [],
+    "cardSpecs": {
+      "stitchCount": 15,
+      "embroideryArea": null,
+      "maxSpeed": 860,
+      "screenSize": null,
+      "includedFeet": 2,
+      "throatSpace": null,
+      "threadCount": null
+    },
+    "specs": {
+      "Key Specs": [
+        "15 Built-in Stitches",
+        "4-Step Buttonhole",
+        "Maximum sewing speed: 860 SPM",
+        "Maximum stitch width: 5 mm",
+        "2 Presser Feet Included",
+        "25/5/1 Year Limited Warranty"
+      ],
+      "Sewing Features": [
+        "15 built-in stitches, including utility, stretch and triple stitches",
+        "4-step buttonhole",
+        "Dial stitch selection",
+        "Preset stitch width, maximum 5 mm",
+        "Maximum stitch length: 4 mm",
+        "Left and center needle positions, set by stitch selection",
+        "Reverse button",
+        "Snap-on presser feet",
+        "Extra-high presser foot lift"
+      ],
+      "Threading & Convenience": [
+        "Front-loading vertical oscillating hook",
+        "Manual thread tension",
+        "2 retractable spool pins",
+        "Stitch reference chart on the front cover"
+      ],
+      "Workspace & Display": [
+        "Free Arm: Yes",
+        "Lighting: LED lighting",
+        "Dimensions: 15.2 x 6.1 x 11.1 in."
+      ],
+      "Included Feet": [
+        "Buttonhole Foot",
+        "Standard Foot"
+      ],
+      "Included Accessories": [
+        "Bobbins (2)",
+        "Needle set",
+        "Seam ripper",
+        "Darning plate",
+        "Vinyl dust cover",
+        "Foot controller"
+      ],
+      "Warranty": [
+        "25-Year Limited Warranty on Manufacturer Defects",
+        "5-Year Limited Warranty on Electrical Components",
+        "1-Year Quality Sewing Warranty"
+      ],
+      "Smart Features": [
+        "Accessory storage in the extension table",
+        "Folding carrying handle"
+      ]
+    },
+    "weightLbs": 13.2,
+    "dimensions": "15.2 x 6.1 x 11.1 in.",
+    "ks": {
+      "stitchCount": "15",
+      "maxSpeed": "860 SPM",
+      "buttonholes": "4-step",
+      "includedFeet": "2",
+      "warranty": "25/5/1 Year Limited Warranty"
+    },
+    "ws": {
+      "freeArm": "Yes",
+      "lighting": "LED lighting",
+      "dimensions": "15.2 x 6.1 x 11.1 in."
     }
   },
   {
@@ -30565,7 +30736,7 @@
         "Display: 5.3\" Touchscreen",
         "Speed Control: Speed slider",
         "Knee Lift / Hands-Free Lift: Automatic presser foot lift",
-        "Workspace Right of Needle: 13.5\" to the right of the needle",
+        "Workspace Right of Needle: 13.5\" W x 5.5\" H",
         "Lighting: 9 Ultra Bright LEDs in 4 Locations"
       ],
       "Smart Features": [
@@ -30671,7 +30842,7 @@
       "display": "5.3\" Touchscreen",
       "speedControl": "Speed slider",
       "kneeLift": "Automatic presser foot lift",
-      "workspace": "13.5\" to the right of the needle",
+      "workspace": "13.5\" W x 5.5\" H",
       "lighting": "9 Ultra Bright LEDs in 4 Locations"
     }
   },
@@ -31207,7 +31378,7 @@
       "maxSpeed": 1000,
       "screenSize": null,
       "includedFeet": 1,
-      "throatSpace": "5.5\"",
+      "throatSpace": "5.6\"",
       "threadCount": "5 Thread"
     },
     "specs": {
@@ -31234,7 +31405,7 @@
       ],
       "Workspace & Display": [
         "Free Arm: Yes",
-        "Workspace Right of Needle: 5.5\" to the right of the needle",
+        "Workspace Right of Needle: 5.6\" W x 3.9\" H",
         "Lighting: Bright LED in 3 locations with retractable sewing light",
         "Dimensions: 16.22 x 13.18 x 9.64 in. (W x H x D)"
       ],
@@ -31271,14 +31442,14 @@
       "maxSpeed": "1,000 SPM",
       "needleThreader": "Built-in",
       "threadCutter": "Manual",
-      "throatSpace": "5.5\"",
+      "throatSpace": "5.6\"",
       "threadCount": "5 Thread",
       "includedFeet": "1",
       "warranty": "25/5/1 Year Limited Warranty"
     },
     "ws": {
       "freeArm": "Yes",
-      "workspace": "5.5\" to the right of the needle",
+      "workspace": "5.6\" W x 3.9\" H",
       "lighting": "Bright LED in 3 locations with retractable sewing light",
       "dimensions": "16.22 x 13.18 x 9.64 in. (W x H x D)"
     }
@@ -31460,7 +31631,7 @@
       ],
       "Workspace & Display": [
         "Free Arm: Yes",
-        "Workspace Right of Needle: 6.5\" to the right of the needle",
+        "Workspace Right of Needle: 6.5\" W x 4.6\" H",
         "Dimensions: 16 x 11.3 x 7.2 in. (W x H x D)"
       ],
       "Smart Features": [
@@ -31510,7 +31681,7 @@
     },
     "ws": {
       "freeArm": "Yes",
-      "workspace": "6.5\" to the right of the needle",
+      "workspace": "6.5\" W x 4.6\" H",
       "dimensions": "16 x 11.3 x 7.2 in. (W x H x D)"
     }
   },
@@ -31676,7 +31847,7 @@
       ],
       "Workspace & Display": [
         "Knee Lift / Hands-Free Lift: Knee lift",
-        "Workspace Right of Needle: 8\" to the right of the needle",
+        "Workspace Right of Needle: 8\" W x 6\" H",
         "Lighting: 6 Ultra Bright LED lights (2 around needle bar, 4 on bed area for shadow-free workspace)",
         "Dimensions: 19.6 x 12.7 x 7.2 in. (W x H x D)"
       ],
@@ -31728,7 +31899,7 @@
     },
     "ws": {
       "kneeLift": "Knee lift",
-      "workspace": "8\" to the right of the needle",
+      "workspace": "8\" W x 6\" H",
       "lighting": "6 Ultra Bright LED lights (2 around needle bar, 4 on bed area for shadow-free workspace)",
       "dimensions": "19.6 x 12.7 x 7.2 in. (W x H x D)"
     }
@@ -32879,6 +33050,7 @@
         "1-Year Quality Sewing Warranty"
       ],
       "Smart Features": [
+        "All-Metal Smooth Flatbed",
         "One-Push Needle Plate Conversion (2 plates included)",
         "Languages: 15",
         "Removable Stitch Reference Chart"
@@ -33125,7 +33297,7 @@
         "Display: Touchscreen",
         "Speed Control: Speed slider",
         "Free Arm: Yes",
-        "Workspace Right of Needle: 8.3\" to the right of the needle",
+        "Workspace Right of Needle: 8.3\" W x 4.7\" H",
         "Lighting: 5 White LEDs in 3 Locations",
         "Dimensions: 19.6 x 9.1 x 12.7 in."
       ],
@@ -33189,7 +33361,7 @@
       "display": "Touchscreen",
       "speedControl": "Speed slider",
       "freeArm": "Yes",
-      "workspace": "8.3\" to the right of the needle",
+      "workspace": "8.3\" W x 4.7\" H",
       "lighting": "5 White LEDs in 3 Locations",
       "dimensions": "19.6 x 9.1 x 12.7 in."
     }
@@ -36429,7 +36601,6 @@
       "Smart Features": [
         "Updateable Firmware",
         "Built-in Help Center",
-        "Sewing Space: Large",
         "Presser Foot Lift: Automatic",
         "Enhanced Fabric Feed",
         "Straight Stitch Needle Plate (with sensor)",
@@ -36762,7 +36933,6 @@
       "Smart Features": [
         "Updateable Firmware",
         "Built-in Help Center",
-        "Sewing Space: Large",
         "Presser Foot Lift: Automatic",
         "Enhanced Fabric Feed",
         "Straight Stitch Needle Plate (with sensor)",
@@ -40919,7 +41089,6 @@
       "Smart Features": [
         "Display: LCD Touchscreen",
         "WiFi Connectivity",
-        "USB Connectivity (USB-B)",
         "mySewnet Crafting Library: Compatible",
         "LED Work Light: Adjustable"
       ],
@@ -42777,7 +42946,7 @@
       "Embroidery",
       "Sewing"
     ],
-    "tagline": "✨ Special Offer ✨",
+    "tagline": "Industry-leading 460x450mm embroidery area with projection, presser foot recognition, and reversible hoop technology",
     "highlights": [
       "871 built-in stitches with 9mm width and Stitch Creator for custom designs",
       "912 embroidery designs with 35 specialty techniques including Thread Velvet and ribbon embroidery",
@@ -45210,198 +45379,6 @@
       "speedControl": "Speed control",
       "workspace": "9.8\" to the right of the needle",
       "lighting": "3 LED Lights"
-    }
-  },
-  {
-    "handle": "elna-sew-fun-pink-sewing-machine",
-    "title": "Elna Sew Fun Pink Sewing Machine",
-    "brand": "Elna",
-    "url": "/products/elna-sew-fun-pink-sewing-machine",
-    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/SewFun_Pink-Gabarit-WEB_2026.jpg?v=1797266500",
-    "price": 169.0,
-    "compareAtPrice": 199.0,
-    "isOnSale": true,
-    "isQuoteRequest": false,
-    "isPromo": false,
-    "isPreOwned": false,
-    "types": [
-      "Sewing"
-    ],
-    "tagline": null,
-    "highlights": [],
-    "cardSpecs": {
-      "stitchCount": 15,
-      "embroideryArea": null,
-      "maxSpeed": 860,
-      "screenSize": null,
-      "includedFeet": 2,
-      "throatSpace": null,
-      "threadCount": null
-    },
-    "specs": {
-      "Key Specs": [
-        "15 Built-in Stitches",
-        "4-Step Buttonhole",
-        "Maximum sewing speed: 860 SPM",
-        "Maximum stitch width: 5 mm",
-        "2 Presser Feet Included",
-        "25/5/1 Year Limited Warranty"
-      ],
-      "Sewing Features": [
-        "15 built-in stitches, including utility, stretch and triple stitches",
-        "4-step buttonhole",
-        "Dial stitch selection",
-        "Preset stitch width, maximum 5 mm",
-        "Maximum stitch length: 4 mm",
-        "Left and center needle positions, set by stitch selection",
-        "Reverse button",
-        "Snap-on presser feet",
-        "Extra-high presser foot lift"
-      ],
-      "Threading & Convenience": [
-        "Front-loading vertical oscillating hook",
-        "Manual thread tension",
-        "2 retractable spool pins",
-        "Stitch reference chart on the front cover"
-      ],
-      "Workspace & Display": [
-        "Free Arm: Yes",
-        "Lighting: LED lighting",
-        "Dimensions: 15.2 x 6.1 x 11.1 in."
-      ],
-      "Included Feet": [
-        "Buttonhole Foot",
-        "Standard Foot"
-      ],
-      "Included Accessories": [
-        "Bobbins (2)",
-        "Needle set",
-        "Seam ripper",
-        "Darning plate",
-        "Vinyl dust cover",
-        "Foot controller"
-      ],
-      "Warranty": [
-        "25-Year Limited Warranty on Manufacturer Defects",
-        "5-Year Limited Warranty on Electrical Components",
-        "1-Year Quality Sewing Warranty"
-      ],
-      "Smart Features": [
-        "Accessory storage in the extension table",
-        "Folding carrying handle"
-      ]
-    },
-    "weightLbs": 13.2,
-    "shippingWeightLbs": 13,
-    "dimensions": "15.2 x 6.1 x 11.1 in.",
-    "warrantySource": "Machine Manufacturer Warranties/Janome and Elna Machine Warranty.docx (the 1-year service tier is covered by the 1-Year Quality Sewing line)",
-    "ks": {
-      "stitchCount": "15",
-      "maxSpeed": "860 SPM",
-      "buttonholes": "4-step",
-      "includedFeet": "2",
-      "warranty": "25/5/1 Year Limited Warranty"
-    },
-    "ws": {
-      "freeArm": "Yes",
-      "lighting": "LED lighting",
-      "dimensions": "15.2 x 6.1 x 11.1 in."
-    }
-  },
-  {
-    "handle": "elna-sew-fun-blue-sewing-machine",
-    "title": "Elna Sew Fun Blue Sewing Machine",
-    "brand": "Elna",
-    "url": "/products/elna-sew-fun-blue-sewing-machine",
-    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Gabarit_eX-WEB_2026_02.jpg?v=1797266503",
-    "price": 169.0,
-    "compareAtPrice": 199.0,
-    "isOnSale": true,
-    "isQuoteRequest": false,
-    "isPromo": false,
-    "isPreOwned": false,
-    "types": [
-      "Sewing"
-    ],
-    "tagline": null,
-    "highlights": [],
-    "cardSpecs": {
-      "stitchCount": 15,
-      "embroideryArea": null,
-      "maxSpeed": 860,
-      "screenSize": null,
-      "includedFeet": 2,
-      "throatSpace": null,
-      "threadCount": null
-    },
-    "specs": {
-      "Key Specs": [
-        "15 Built-in Stitches",
-        "4-Step Buttonhole",
-        "Maximum sewing speed: 860 SPM",
-        "Maximum stitch width: 5 mm",
-        "2 Presser Feet Included",
-        "25/5/1 Year Limited Warranty"
-      ],
-      "Sewing Features": [
-        "15 built-in stitches, including utility, stretch and triple stitches",
-        "4-step buttonhole",
-        "Dial stitch selection",
-        "Preset stitch width, maximum 5 mm",
-        "Maximum stitch length: 4 mm",
-        "Left and center needle positions, set by stitch selection",
-        "Reverse button",
-        "Snap-on presser feet",
-        "Extra-high presser foot lift"
-      ],
-      "Threading & Convenience": [
-        "Front-loading vertical oscillating hook",
-        "Manual thread tension",
-        "2 retractable spool pins",
-        "Stitch reference chart on the front cover"
-      ],
-      "Workspace & Display": [
-        "Free Arm: Yes",
-        "Lighting: LED lighting",
-        "Dimensions: 15.2 x 6.1 x 11.1 in."
-      ],
-      "Included Feet": [
-        "Buttonhole Foot",
-        "Standard Foot"
-      ],
-      "Included Accessories": [
-        "Bobbins (2)",
-        "Needle set",
-        "Seam ripper",
-        "Darning plate",
-        "Vinyl dust cover",
-        "Foot controller"
-      ],
-      "Warranty": [
-        "25-Year Limited Warranty on Manufacturer Defects",
-        "5-Year Limited Warranty on Electrical Components",
-        "1-Year Quality Sewing Warranty"
-      ],
-      "Smart Features": [
-        "Accessory storage in the extension table",
-        "Folding carrying handle"
-      ]
-    },
-    "weightLbs": 13.2,
-    "shippingWeightLbs": 13,
-    "dimensions": "15.2 x 6.1 x 11.1 in.",
-    "warrantySource": "Machine Manufacturer Warranties/Janome and Elna Machine Warranty.docx (the 1-year service tier is covered by the 1-Year Quality Sewing line)",
-    "ks": {
-      "stitchCount": "15",
-      "maxSpeed": "860 SPM",
-      "buttonholes": "4-step",
-      "includedFeet": "2",
-      "warranty": "25/5/1 Year Limited Warranty"
-    },
-    "ws": {
-      "freeArm": "Yes",
-      "lighting": "LED lighting",
-      "dimensions": "15.2 x 6.1 x 11.1 in."
     }
   }
 ]
