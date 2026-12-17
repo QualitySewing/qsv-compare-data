@@ -18226,7 +18226,7 @@
         "Adjustable stitch width: 3.0 mm to 7.0 mm",
         "Stitch length: 2 mm to 4 mm",
         "Built-in rolled hem",
-        "25/2/1 Year Limited Warranty"
+        "25/5/1 Year Limited Warranty"
       ],
       "Threading": [
         "Color-coded, easy lay-in tension threading with no eyelets",
@@ -18250,7 +18250,8 @@
       ],
       "Warranty": [
         "25-Year Limited Warranty on Chassis Casting",
-        "2-Year Limited Warranty on Electronic Components and Circuit Boards (replacement labor excluded)",
+        "5-Year Limited Warranty on Parts and Labor",
+        "1-Year Limited Warranty on Electronics",
         "1-Year Quality Sewing Warranty"
       ],
       "Smart Features": [
@@ -18264,7 +18265,7 @@
     "ks": {
       "maxSpeed": "1,300 SPM",
       "threadCount": "4/3 Thread",
-      "warranty": "25/2/1 Year Limited Warranty"
+      "warranty": "25/5/1 Year Limited Warranty"
     },
     "ws": {
       "freeArm": "Yes",
@@ -35995,7 +35996,7 @@
         "Instruction Manual"
       ],
       "Warranty": [
-        "5-Year Limited Warranty on Non-Electrical Parts (parts)",
+        "5-Year Limited Warranty on Material and Workmanship, excluding motor and electrical (parts)",
         "1-Year Limited Warranty on Electrical Parts and Motor (parts)",
         "1-Year Quality Sewing Warranty"
       ],
@@ -36102,7 +36103,7 @@
         "Foot Control"
       ],
       "Warranty": [
-        "5-Year Limited Warranty on Non-Electrical Parts (parts)",
+        "5-Year Limited Warranty on Material and Workmanship, excluding motor and electrical (parts)",
         "1-Year Limited Warranty on Electrical Parts and Motor (parts)",
         "1-Year Quality Sewing Warranty"
       ],
@@ -41704,7 +41705,7 @@
         "Built-in needle threader",
         "6.3\" Throat Space to the right of the needle (160 mm)",
         "5 presser feet included",
-        "1 Year Limited Warranty"
+        "Lifetime/1 Year Limited Warranty"
       ],
       "Sewing Features": [
         "Built-in straight stitch, plus 200+ stitches via the CREATIVATE app (utility, stretch, decorative and lettering)",
@@ -41757,21 +41758,21 @@
         "Auxiliary spool pin"
       ],
       "Warranty": [
-        "Lifetime limited warranty (metal frame): free replacement parts and labor, shipping at your cost",
-        "1-year limited warranty (parts and adjustments): parts and labor covered, shipping at your cost",
+        "Lifetime Limited Warranty on Metal Frame",
+        "1-Year Limited Warranty on Parts and Adjustments",
         "1-Year Quality Sewing Warranty"
       ]
     },
     "weightLbs": null,
     "dimensions": null,
     "ks": {
-      "stitchCount": "200",
+      "stitchCount": "200+ (via CREATIVATE app)",
       "maxSpeed": "900 SPM",
       "buttonholes": "1 (one-step)",
       "needleThreader": "Built-in",
       "throatSpace": "6.3\"",
       "includedFeet": "5",
-      "warranty": "1 Year Limited Warranty"
+      "warranty": "Lifetime/1 Year Limited Warranty"
     },
     "ws": {
       "speedControl": "Speed control",
