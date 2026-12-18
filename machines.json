@@ -608,7 +608,7 @@
         "1,000 SPM",
         "Needle Threader: Built-in",
         "Thread Cutter: Automatic",
-        "3\" LCD Display",
+        "3\" Touchscreen Display",
         "12\" Throat Space to the right of the needle",
         "Includes 10 Presser Feet",
         "25/10/1/2/1 Year Limited Warranty"
@@ -725,7 +725,7 @@
         "1,000 SPM",
         "Needle Threader: Built-in",
         "Thread Cutter: Automatic",
-        "3\" LCD Display",
+        "3\" Touchscreen Display",
         "12\" Throat Space to the right of the needle",
         "Includes 10 Presser Feet",
         "25/10/1/2 Year Limited Warranty"
@@ -739,11 +739,12 @@
         "Bobbins: Included"
       ],
       "Workspace & Display": [
-        "Display: 3\" LCD",
+        "Display: 3\" Touchscreen",
         "Speed Control: Speed slider",
         "Knee Lift / Hands-Free Lift: Knee lift",
         "Free Arm: Yes",
-        "Workspace Right of Needle: 12\" to the right of the needle"
+        "Workspace Right of Needle: 12\" to the right of the needle",
+        "Dimensions: 25.2 x 12.2 x 9.45 in. (W x H x D)"
       ],
       "Smart Features": [
         "Convenient One-Touch Buttons: Start/Stop, Reverse Sewing, Reinforcement Stitch, Needle Up/Down, Thread Cutter",
@@ -786,24 +787,25 @@
       ]
     },
     "weightLbs": null,
-    "dimensions": null,
+    "dimensions": "25.2 x 12.2 x 9.45 in. (W x H x D)",
     "ks": {
       "stitchCount": "200",
       "maxSpeed": "1,000 SPM",
       "buttonholes": "11",
       "needleThreader": "Built-in",
       "threadCutter": "Automatic",
-      "display": "3\" LCD",
+      "display": "3\" Touchscreen",
       "throatSpace": "12\"",
       "includedFeet": "10",
       "warranty": "25/10/1/2 Year Limited Warranty"
     },
     "ws": {
-      "display": "3\" LCD",
+      "display": "3\" Touchscreen",
       "speedControl": "Speed slider",
       "kneeLift": "Knee lift",
       "freeArm": "Yes",
-      "workspace": "12\" to the right of the needle"
+      "workspace": "12\" to the right of the needle",
+      "dimensions": "25.2 x 12.2 x 9.45 in. (W x H x D)"
     }
   },
   {
@@ -866,7 +868,7 @@
         "Knee lifter"
       ],
       "Workspace & Display": [
-        "Display: 3\" LCD",
+        "Display: 3\" Touchscreen",
         "Speed Control: Speed slider",
         "Knee Lift / Hands-Free Lift: Knee lift",
         "Free Arm: Yes",
@@ -928,13 +930,13 @@
       "buttonholes": "11",
       "needleThreader": "Built-in",
       "threadCutter": "Automatic",
-      "display": "3\" LCD",
+      "display": "3\" Touchscreen",
       "throatSpace": "12\"",
       "includedFeet": "10",
       "warranty": "25/10/1/2/1 Year Limited Warranty"
     },
     "ws": {
-      "display": "3\" LCD",
+      "display": "3\" Touchscreen",
       "speedControl": "Speed slider",
       "kneeLift": "Knee lift",
       "freeArm": "Yes",
@@ -1004,7 +1006,7 @@
         "Knee lifter"
       ],
       "Workspace & Display": [
-        "Display: 3\" LCD",
+        "Display: 3\" Touchscreen",
         "Speed Control: Speed slider",
         "Knee Lift / Hands-Free Lift: Knee lift",
         "Free Arm: Yes",
@@ -1072,13 +1074,13 @@
       "buttonholes": "11",
       "needleThreader": "Built-in",
       "threadCutter": "Automatic",
-      "display": "3\" LCD",
+      "display": "3\" Touchscreen",
       "throatSpace": "12\"",
       "includedFeet": "10",
       "warranty": "25/10/1/2/1 Year Limited Warranty"
     },
     "ws": {
-      "display": "3\" LCD",
+      "display": "3\" Touchscreen",
       "speedControl": "Speed slider",
       "kneeLift": "Knee lift",
       "freeArm": "Yes",
@@ -2105,7 +2107,8 @@
       "Workspace & Display": [
         "Display: Touchscreen",
         "Speed Control: Speed control",
-        "Lighting: 2 LED Lights"
+        "Lighting: 2 LED Lights",
+        "Dimensions: 20-5/32 x 30 x 23-7/64 in. (W x H x D)"
       ],
       "Smart Features": [
         "IQ Intuition Monitoring App (smartphone alerts)",
@@ -2140,8 +2143,8 @@
         "1-Year Quality Sewing Warranty"
       ]
     },
-    "weightLbs": null,
-    "dimensions": null,
+    "weightLbs": 83,
+    "dimensions": "20-5/32 x 30 x 23-7/64 in. (W x H x D)",
     "ks": {
       "stitchCount": "Dedicated embroidery",
       "maxSpeed": "1,000 SPM",
@@ -2149,14 +2152,16 @@
       "needleThreader": "Automatic",
       "threadCutter": "Automatic",
       "embroideryDesigns": "126",
-      "embroideryArea": "200mm x 300mm",
+      "embroideryArea": "7-7/8\" x 11-3/4\"",
       "display": "Touchscreen",
+      "includedFeet": "Embroidery foot (built in)",
       "warranty": "25/2 Year Limited Warranty"
     },
     "ws": {
       "display": "Touchscreen",
       "speedControl": "Speed control",
-      "lighting": "2 LED Lights"
+      "lighting": "2 LED Lights",
+      "dimensions": "20-5/32 x 30 x 23-7/64 in. (W x H x D)"
     }
   },
   {
@@ -2411,7 +2416,7 @@
         "Thread Cutter: Automatic",
         "7\" Touchscreen",
         "11.25\" Throat Space to the right of the needle",
-        "14 Presser Feet Included",
+        "13 Presser Feet Included",
         "Compact Digital Dual-Feed System",
         "25/10/5/5/1 Year Limited Warranty"
       ],
@@ -2437,7 +2442,6 @@
         "Knee Lift: Included",
         "Multi-Function Foot Control",
         "Compact Digital Dual-Feed System",
-        "Automatic Presser Foot Lift",
         "Needle Plate: Scale in inches and centimeters",
         "Accessory Storage Compartments: 2"
       ],
@@ -2515,11 +2519,11 @@
     "tagline": null,
     "highlights": [],
     "cardSpecs": {
-      "stitchCount": null,
+      "stitchCount": 771,
       "embroideryArea": null,
       "maxSpeed": 1050,
       "screenSize": "7\"",
-      "includedFeet": 14,
+      "includedFeet": 13,
       "throatSpace": "11.25\"",
       "threadCount": null
     },
@@ -2531,7 +2535,7 @@
         "Thread Cutter: Automatic",
         "7\" Touchscreen",
         "11.25\" Throat Space to the right of the needle",
-        "14 Presser Feet Included",
+        "13 Presser Feet Included",
         "Compact Digital Dual-Feed System",
         "25/2 Year Limited Warranty"
       ],
@@ -2547,7 +2551,8 @@
         "Display: 7\" Touchscreen",
         "Knee Lift / Hands-Free Lift: Automatic presser foot lift",
         "Free Arm: Yes",
-        "Workspace Right of Needle: 11.25\" to the right of the needle"
+        "Workspace Right of Needle: 11.25\" to the right of the needle",
+        "Dimensions: 22-1/2 x 13-1/16 x 11-3/16 in. (W x H x D)"
       ],
       "Smart Features": [
         "Convenient One-Touch Buttons: Start/Stop, Reverse Sewing, Reinforcement Stitch, Needle Up/Down, Thread Cutter, Automatic Presser Foot Lift",
@@ -2556,7 +2561,6 @@
         "Knee Lift: Included",
         "Multi-Function Foot Control",
         "Compact Digital Dual-Feed System",
-        "Automatic Presser Foot Lift",
         "Needle Plate: Scale in inches and centimeters",
         "Accessory Storage Compartments: 2"
       ],
@@ -2592,23 +2596,25 @@
         "1-Year Quality Sewing Warranty"
       ]
     },
-    "weightLbs": null,
-    "dimensions": null,
+    "weightLbs": 33.7,
+    "dimensions": "22-1/2 x 13-1/16 x 11-3/16 in. (W x H x D)",
     "ks": {
+      "stitchCount": "771",
       "maxSpeed": "1,050 SPM",
       "buttonholes": "14",
       "needleThreader": "Automatic",
       "threadCutter": "Automatic",
       "display": "7\" Touchscreen",
       "throatSpace": "11.25\"",
-      "includedFeet": "14",
+      "includedFeet": "13",
       "warranty": "25/2 Year Limited Warranty"
     },
     "ws": {
       "display": "7\" Touchscreen",
       "kneeLift": "Automatic presser foot lift",
       "freeArm": "Yes",
-      "workspace": "11.25\" to the right of the needle"
+      "workspace": "11.25\" to the right of the needle",
+      "dimensions": "22-1/2 x 13-1/16 x 11-3/16 in. (W x H x D)"
     }
   },
   {
@@ -2651,14 +2657,11 @@
         "Thread Cutter: Automatic",
         "Touchscreen",
         "6.7\" Throat Space to the right of the needle",
-        "16 Presser Feet Included",
+        "13 Presser Feet Included",
         "25/10/5/5/1 Year Limited Warranty"
       ],
       "Sewing Features": [
-        "Sewing Speed Control: Variable",
-        "Snap-On Feet (10):",
-        "Screw-On Feet (3):",
-        "Hands-Free Presser Foot Lift"
+        "Sewing Speed Control: Variable"
       ],
       "Threading & Convenience": [
         "Alternate Bobbin Case: Included",
@@ -2763,7 +2766,7 @@
       "embroideryArea": "5 x 7\"",
       "maxSpeed": 850,
       "screenSize": null,
-      "includedFeet": 16,
+      "includedFeet": 13,
       "throatSpace": "6.7\"",
       "threadCount": null
     },
@@ -2778,14 +2781,11 @@
         "Thread Cutter: Automatic",
         "Touchscreen",
         "6.7\" Throat Space to the right of the needle",
-        "16 Presser Feet Included",
+        "13 Presser Feet Included",
         "25/2 Year Limited Warranty"
       ],
       "Sewing Features": [
-        "Sewing Speed Control: Variable",
-        "Snap-On Feet (10):",
-        "Screw-On Feet (3):",
-        "Hands-Free Presser Foot Lift"
+        "Sewing Speed Control: Variable"
       ],
       "Threading & Convenience": [
         "Alternate Bobbin Case: Included",
@@ -2796,7 +2796,8 @@
         "Speed Control: Speed control",
         "Knee Lift / Hands-Free Lift: Knee lift",
         "Free Arm: Yes",
-        "Workspace Right of Needle: 6.7\" to the right of the needle"
+        "Workspace Right of Needle: 6.7\" to the right of the needle",
+        "Dimensions: 17-9/16 x 11-13/16 x 9-16/32 in. (W x H x D)"
       ],
       "Smart Features": [
         "Convenient One-Touch Buttons: Start/Stop, Reverse Sewing, Needle Up/Down, Thread Cutter",
@@ -2807,19 +2808,19 @@
         "Accessory Storage Compartment"
       ],
       "Included Feet": [
-        "Adjustable Zipper/Piping Foot",
-        "Blind Stitch Foot",
-        "Button Fitting Foot",
-        "Buttonhole Foot",
-        "Embroidery Foot",
-        "Free-Motion Quilting Foot",
-        "Monogramming Foot",
-        "Non-Stick Foot",
-        "Open Toe Foot",
-        "Overcasting Foot",
-        "Stitch Guide Foot",
-        "Zigzag Foot",
-        "Zipper Foot"
+        "Adjustable zipper/piping foot (BLG-AZF)",
+        "Blind stitch foot \"R\"",
+        "Button fitting foot \"M\"",
+        "Buttonhole foot \"A\"",
+        "Embroidery foot \"Q\"",
+        "Monogramming foot \"N\"",
+        "Non stick foot (ESG-TF)",
+        "Open toe foot (BLSY-OT)",
+        "Overcasting foot \"G\"",
+        "Quilting foot (BLG-FM)",
+        "Stitch guide foot \"P\" (BLG-SGF)",
+        "Zigzag foot \"J\" (on machine)",
+        "Zipper foot \"I\""
       ],
       "Included Hoops": [
         "5 in. x 7 in. (130mm x 180mm) Embroidery Hoop and Grid",
@@ -2840,8 +2841,8 @@
         "1-Year Quality Sewing Warranty"
       ]
     },
-    "weightLbs": null,
-    "dimensions": null,
+    "weightLbs": 20,
+    "dimensions": "17-9/16 x 11-13/16 x 9-16/32 in. (W x H x D)",
     "ks": {
       "stitchCount": "251",
       "maxSpeed": "850 SPM",
@@ -2852,7 +2853,7 @@
       "embroideryArea": "5\" x 7\"",
       "display": "Touchscreen",
       "throatSpace": "6.7\"",
-      "includedFeet": "16",
+      "includedFeet": "13",
       "warranty": "25/2 Year Limited Warranty"
     },
     "ws": {
@@ -2860,7 +2861,8 @@
       "speedControl": "Speed control",
       "kneeLift": "Knee lift",
       "freeArm": "Yes",
-      "workspace": "6.7\" to the right of the needle"
+      "workspace": "6.7\" to the right of the needle",
+      "dimensions": "17-9/16 x 11-13/16 x 9-16/32 in. (W x H x D)"
     }
   },
   {
@@ -3346,7 +3348,8 @@
         "Display: Touchscreen",
         "Speed Control: Speed control",
         "Free Arm: Yes",
-        "Lighting: 2 LED Lights"
+        "Lighting: 2 LED Lights",
+        "Dimensions: 20-59/64 x 29-13/32 x 23-7/64 in. (W x H x D)"
       ],
       "Included Hoops": [
         "7-7/8\" x 11-3/4\" (200mm x 300mm)",
@@ -3374,23 +3377,25 @@
         "Needle Forward/Reverse Position"
       ]
     },
-    "weightLbs": null,
-    "dimensions": null,
+    "weightLbs": 68,
+    "dimensions": "20-59/64 x 29-13/32 x 23-7/64 in. (W x H x D)",
     "ks": {
       "stitchCount": "500",
       "maxSpeed": "1,000 SPM",
       "needleThreader": "Automatic",
       "threadCutter": "Automatic",
       "embroideryDesigns": "175",
-      "embroideryArea": "200mm x 300mm",
+      "embroideryArea": "7-7/8\" x 11-3/4\"",
       "display": "Touchscreen",
+      "includedFeet": "Embroidery foot (built in)",
       "warranty": "25/2 Year Limited Warranty"
     },
     "ws": {
       "display": "Touchscreen",
       "speedControl": "Speed control",
       "freeArm": "Yes",
-      "lighting": "2 LED Lights"
+      "lighting": "2 LED Lights",
+      "dimensions": "20-59/64 x 29-13/32 x 23-7/64 in. (W x H x D)"
     }
   },
   {
@@ -4039,7 +4044,7 @@
         "Stitch Regulation Modes: Precision and Cruise",
         "10/5/5/5 Year Limited Warranty"
       ],
-      "Sewing Features": [
+      "Features": [
         "Throat Height: 8\"",
         "Max Sewing Speed: 1,800 stitches per minute",
         "Stitch Regulation",
@@ -4053,12 +4058,8 @@
       ],
       "Workspace & Display": [
         "Display: LCD",
-        "Workspace Right of Needle: 15\" W x 8\" H",
+        "Workspace Right of Needle: 15\" to the right of the needle",
         "Lighting: LED Light Ring"
-      ],
-      "Included Feet": [
-        "Open Toe Foot",
-        "Quarter Inch Ruler Foot"
       ],
       "Included Accessories": [
         "Frame Leader Set and Two Side Clamps",
@@ -4074,6 +4075,10 @@
         "5-Year Limited Warranty on Electrical Components",
         "90-Day Limited Warranty on Labor",
         "1-Year Quality Sewing Warranty"
+      ],
+      "Included Feet": [
+        "Open Toe Foot",
+        "Quarter Inch Ruler Foot"
       ],
       "Smart Features": [
         "Front Handlebars"
@@ -4092,7 +4097,7 @@
     },
     "ws": {
       "display": "LCD",
-      "workspace": "15\" W x 8\" H",
+      "workspace": "15\" to the right of the needle",
       "lighting": "LED Light Ring"
     }
   },
@@ -4134,7 +4139,7 @@
         "Stitch Regulation Modes: Precision and Cruise",
         "10/5 Year Limited Warranty"
       ],
-      "Sewing Features": [
+      "Features": [
         "Throat Height: 8\"",
         "Max Sewing Speed: 1,800 stitches per minute",
         "Stitch Regulation",
@@ -4148,12 +4153,8 @@
       ],
       "Workspace & Display": [
         "Display: LCD",
-        "Workspace Right of Needle: 15\" W x 8\" H",
+        "Workspace Right of Needle: 15\" to the right of the needle",
         "Lighting: LED Light Ring"
-      ],
-      "Included Feet": [
-        "Open Toe Foot",
-        "Quarter Inch Ruler Foot"
       ],
       "Included Accessories": [
         "Frame Leader Set and Two Side Clamps",
@@ -4166,6 +4167,10 @@
         "10-Year Limited Warranty on Machine Head/Casting",
         "5-Year Limited Electronic Warranty",
         "1-Year Quality Sewing Warranty"
+      ],
+      "Included Feet": [
+        "Open Toe Foot",
+        "Quarter Inch Ruler Foot"
       ],
       "Smart Features": [
         "Front Handlebars"
@@ -4184,7 +4189,7 @@
     },
     "ws": {
       "display": "LCD",
-      "workspace": "15\" W x 8\" H",
+      "workspace": "15\" to the right of the needle",
       "lighting": "LED Light Ring"
     }
   },
@@ -4230,7 +4235,7 @@
         "18\" Throat Space to the right of the needle",
         "10/5/5/5 Year Limited Warranty"
       ],
-      "Sewing Features": [
+      "Features": [
         "Max Speed: 2,100 stitches per minute",
         "Stitch Range: 4-18 stitches per inch",
         "Stitch Regulation, 2 modes (Precision and Cruise)",
@@ -4333,7 +4338,7 @@
         "18\" Throat Space to the right of the needle",
         "10/5 Year Limited Warranty"
       ],
-      "Sewing Features": [
+      "Features": [
         "Max Speed: 2,100 stitches per minute",
         "Stitch Range: 4-18 stitches per inch",
         "Stitch Regulation, 2 modes (Precision and Cruise)",
@@ -4440,7 +4445,7 @@
         "2\"cluded feet",
         "10/5/5/5 Year Limited Warranty"
       ],
-      "Sewing Features": [
+      "Features": [
         "Max Speed: 2,100 stitches per minute",
         "Stitch Range: 4-18 stitches per inch",
         "Stitch Regulation, 2 modes (Precision and Cruise)",
@@ -4459,9 +4464,6 @@
         "Workspace Right of Needle: 18\" W x 8.5\" H",
         "Lighting: LED Lighting"
       ],
-      "Included Feet": [
-        "Open Toe Foot"
-      ],
       "Included Accessories": [
         "38\" x 38\" quilting table",
         "Electronic bobbin winder",
@@ -4476,6 +4478,9 @@
         "5-Year Limited Warranty on Electrical Components",
         "90-Day Limited Warranty on Labor",
         "1-Year Quality Sewing Warranty"
+      ],
+      "Included Feet": [
+        "Open Toe Foot"
       ],
       "Smart Features": [
         "Table Size: 38\" x 38\""
@@ -4537,7 +4542,7 @@
         "2\"cluded feet",
         "10/5 Year Limited Warranty"
       ],
-      "Sewing Features": [
+      "Features": [
         "Max Speed: 2,100 stitches per minute",
         "Stitch Range: 4-18 stitches per inch",
         "Stitch Regulation, 2 modes (Precision and Cruise)",
@@ -4556,9 +4561,6 @@
         "Workspace Right of Needle: 18\" W x 8.5\" H",
         "Lighting: LED Lighting"
       ],
-      "Included Feet": [
-        "Open Toe Foot"
-      ],
       "Included Accessories": [
         "38\" x 38\" quilting table",
         "Electronic bobbin winder",
@@ -4570,6 +4572,9 @@
         "10-Year Limited Warranty on Machine Head/Casting",
         "5-Year Limited Electronic Warranty",
         "1-Year Quality Sewing Warranty"
+      ],
+      "Included Feet": [
+        "Open Toe Foot"
       ],
       "Smart Features": [
         "Table Size: 38\" x 38\""
@@ -5546,7 +5551,8 @@
         "Knee Lift / Hands-Free Lift: Automatic presser foot lift",
         "Free Arm: Yes",
         "Workspace Right of Needle: 10\" to the right of the needle",
-        "Lighting: 4 LED lights"
+        "Lighting: 4 LED lights",
+        "Dimensions: 22-23/32 x 11-7/32 x 12-21/32 in. (W x H x D)"
       ],
       "Smart Features": [
         "IQ Intuition Monitoring® App",
@@ -5623,11 +5629,12 @@
         "1-Year Quality Sewing Warranty"
       ]
     },
-    "weightLbs": 39,
-    "dimensions": null,
+    "weightLbs": 31,
+    "dimensions": "22-23/32 x 11-7/32 x 12-21/32 in. (W x H x D)",
     "ks": {
       "stitchCount": "791",
       "maxSpeed": "850 SPM",
+      "buttonholes": "14",
       "needleThreader": "Automatic",
       "threadCutter": "Automatic",
       "embroideryDesigns": "914",
@@ -5642,7 +5649,8 @@
       "kneeLift": "Automatic presser foot lift",
       "freeArm": "Yes",
       "workspace": "10\" to the right of the needle",
-      "lighting": "4 LED lights"
+      "lighting": "4 LED lights",
+      "dimensions": "22-23/32 x 11-7/32 x 12-21/32 in. (W x H x D)"
     }
   },
   {
@@ -5686,7 +5694,7 @@
         "Needle Threader: Advanced",
         "Thread Cutter: Automatic",
         "LCD Display",
-        "11.88\" Throat Space to the right of the needle",
+        "8.3\" Throat Space to the right of the needle",
         "14 Presser Feet Included",
         "25/10/5/5/1 Year Limited Warranty"
       ],
@@ -5819,7 +5827,7 @@
       "maxSpeed": 850,
       "screenSize": null,
       "includedFeet": 14,
-      "throatSpace": "11.88\"",
+      "throatSpace": "8.3\"",
       "threadCount": null
     },
     "specs": {
@@ -5830,7 +5838,7 @@
         "Needle Threader: Advanced",
         "Thread Cutter: Automatic",
         "LCD Display",
-        "11.88\" Throat Space to the right of the needle",
+        "8.3\" Throat Space to the right of the needle",
         "14 Presser Feet Included",
         "25/2 Year Limited Warranty"
       ],
@@ -5863,9 +5871,9 @@
         "Speed Control: Speed control",
         "Knee Lift / Hands-Free Lift: Knee lift",
         "Free Arm: Yes",
-        "Workspace Right of Needle: 11.88\" to the right of the needle",
+        "Workspace Right of Needle: 8.3\" to the right of the needle",
         "Lighting: 2 LED Lights",
-        "Dimensions: 17.75 x 11.75 x 8.375 in."
+        "Dimensions: 17.75 x 11.75 x 8.375 in. (W x H x D)"
       ],
       "Included Feet": [
         "1/4\" Quilting Foot with Guide",
@@ -5915,7 +5923,7 @@
       ]
     },
     "weightLbs": 21.3,
-    "dimensions": "17.75 x 11.75 x 8.375 in.",
+    "dimensions": "17.75 x 11.75 x 8.375 in. (W x H x D)",
     "ks": {
       "stitchCount": "250",
       "maxSpeed": "850 SPM",
@@ -5923,7 +5931,7 @@
       "needleThreader": "Automatic",
       "threadCutter": "Automatic",
       "display": "3.3125\" LCD",
-      "throatSpace": "11.88\"",
+      "throatSpace": "8.3\"",
       "includedFeet": "14",
       "warranty": "25/2 Year Limited Warranty"
     },
@@ -5932,9 +5940,9 @@
       "speedControl": "Speed control",
       "kneeLift": "Knee lift",
       "freeArm": "Yes",
-      "workspace": "11.88\" to the right of the needle",
+      "workspace": "8.3\" to the right of the needle",
       "lighting": "2 LED Lights",
-      "dimensions": "17.75 x 11.75 x 8.375 in."
+      "dimensions": "17.75 x 11.75 x 8.375 in. (W x H x D)"
     }
   },
   {
@@ -6119,7 +6127,8 @@
         "Display: 10.1\" Touchscreen",
         "Speed Control: Speed control",
         "Knee Lift / Hands-Free Lift: Automatic presser foot lift",
-        "Workspace Right of Needle: 11.25\" to the right of the needle"
+        "Workspace Right of Needle: 11.25\" to the right of the needle",
+        "Dimensions: 24-3/32 x 13-11/16 x 12-5/8 in. (W x H x D)"
       ],
       "Smart Features": [
         "IQ Intuition Positioning App (wireless design transfer)",
@@ -6153,14 +6162,14 @@
         "1-Year Quality Sewing Warranty"
       ]
     },
-    "weightLbs": null,
-    "dimensions": null,
+    "weightLbs": 33.1,
+    "dimensions": "24-3/32 x 13-11/16 x 12-5/8 in. (W x H x D)",
     "ks": {
       "stitchCount": "Dedicated embroidery",
       "maxSpeed": "1,050 SPM",
       "needleThreader": "Built-in",
       "threadCutter": "Automatic",
-      "embroideryDesigns": "534",
+      "embroideryDesigns": "494",
       "embroideryArea": "9.5\" x 14\"",
       "display": "10.1\" Touchscreen",
       "throatSpace": "11.25\"",
@@ -6171,7 +6180,8 @@
       "display": "10.1\" Touchscreen",
       "speedControl": "Speed control",
       "kneeLift": "Automatic presser foot lift",
-      "workspace": "11.25\" to the right of the needle"
+      "workspace": "11.25\" to the right of the needle",
+      "dimensions": "24-3/32 x 13-11/16 x 12-5/8 in. (W x H x D)"
     }
   },
   {
@@ -6347,7 +6357,7 @@
         "Speed Control: Speed control",
         "Free Arm: Yes",
         "Workspace Right of Needle: 8.3\" to the right of the needle",
-        "Dimensions: 18.9 x 11.81 x 9.82 in."
+        "Dimensions: 18.9 x 11.81 x 9.82 in. (W x H x D)"
       ],
       "Smart Features": [
         "Auto Needle Up/Down",
@@ -6357,14 +6367,17 @@
         "Needle to Right of Machine: 8.3 in.",
         "Accessory Storage"
       ],
+      "Included Feet": [
+        "Presser Foot Type: Snap-on"
+      ],
       "Warranty": [
         "25-Year Limited Warranty on Product Casting",
         "2-Year Limited Warranty on Electrical Components",
         "1-Year Quality Sewing Warranty"
       ]
     },
-    "weightLbs": 20.4,
-    "dimensions": "18.9 x 11.81 x 9.82 in.",
+    "weightLbs": 20.37,
+    "dimensions": "18.9 x 11.81 x 9.82 in. (W x H x D)",
     "ks": {
       "stitchCount": "100",
       "maxSpeed": "850 SPM",
@@ -6381,7 +6394,7 @@
       "speedControl": "Speed control",
       "freeArm": "Yes",
       "workspace": "8.3\" to the right of the needle",
-      "dimensions": "18.9 x 11.81 x 9.82 in."
+      "dimensions": "18.9 x 11.81 x 9.82 in. (W x H x D)"
     }
   },
   {
@@ -7255,7 +7268,7 @@
     },
     "specs": {
       "Key Specs": [
-        "4-thread serger",
+        "4/3/2-thread serger",
         "1,500 stitches per minute",
         "RevolutionAir® threading with Snap-on Needle System",
         "Exclusive Wave Stitch and Flatlock Wave",
@@ -7354,17 +7367,17 @@
     "tagline": null,
     "highlights": [],
     "cardSpecs": {
-      "stitchCount": null,
+      "stitchCount": 15,
       "embroideryArea": null,
       "maxSpeed": 1500,
       "screenSize": null,
-      "includedFeet": null,
-      "throatSpace": null,
-      "threadCount": "4 Thread"
+      "includedFeet": 1,
+      "throatSpace": "2\"",
+      "threadCount": "4/3/2 Thread"
     },
     "specs": {
       "Key Specs": [
-        "4-thread serger",
+        "4/3/2-thread serger",
         "1,500 stitches per minute",
         "RevolutionAir® threading with Snap-on Needle System",
         "Exclusive Wave Stitch and Flatlock Wave",
@@ -7383,7 +7396,9 @@
       ],
       "Workspace & Display": [
         "Speed Control: Speed buttons",
-        "Knee Lift / Hands-Free Lift: Knee lift"
+        "Knee Lift / Hands-Free Lift: Knee lift",
+        "Workspace Right of Needle: 2\" to the right of the needle",
+        "Dimensions: 16.5 x 12 x 12 in. (W x H x D)"
       ],
       "Smart Features": [
         "Digital Speed Control",
@@ -7424,17 +7439,22 @@
         "1-Year Quality Sewing Warranty"
       ]
     },
-    "weightLbs": null,
-    "dimensions": null,
+    "weightLbs": 25.4,
+    "dimensions": "16.5 x 12 x 12 in. (W x H x D)",
     "ks": {
+      "stitchCount": "15",
       "maxSpeed": "1,500 SPM",
       "threadingSystem": "RevolutionAir Needle & Looper Air Threading",
-      "threadCount": "4 Thread",
+      "throatSpace": "2\"",
+      "threadCount": "4/3/2 Thread",
+      "includedFeet": "1",
       "warranty": "25/2 Year Limited Warranty"
     },
     "ws": {
       "speedControl": "Speed buttons",
-      "kneeLift": "Knee lift"
+      "kneeLift": "Knee lift",
+      "workspace": "2\" to the right of the needle",
+      "dimensions": "16.5 x 12 x 12 in. (W x H x D)"
     }
   },
   {
@@ -8390,7 +8410,7 @@
       "Up to 1,500 spm for fast, precise finishing"
     ],
     "cardSpecs": {
-      "stitchCount": 87,
+      "stitchCount": 60,
       "embroideryArea": null,
       "maxSpeed": 1500,
       "screenSize": null,
@@ -8400,6 +8420,7 @@
     },
     "specs": {
       "Key Specs": [
+        "60+ Stitch Combinations",
         "Needle Threader: ExtraordinAir™ Looper Air Threading",
         "2\" to the Right of the Needle",
         "Includes 2 Standard Feet",
@@ -8493,17 +8514,17 @@
     "tagline": null,
     "highlights": [],
     "cardSpecs": {
-      "stitchCount": 87,
+      "stitchCount": 60,
       "embroideryArea": null,
       "maxSpeed": null,
       "screenSize": null,
-      "includedFeet": 2,
+      "includedFeet": 1,
       "throatSpace": "2\"",
       "threadCount": "8/7/6 Thread"
     },
     "specs": {
       "Key Specs": [
-        "87 Stitch Combinations",
+        "60+ Stitch Combinations",
         "Needle Threader: ExtraordinAir™ Looper Air Threading",
         "2\" to the Right of the Needle",
         "Includes 2 Standard Feet",
@@ -8560,13 +8581,14 @@
     "weightLbs": 27,
     "dimensions": null,
     "ks": {
-      "stitchCount": "87",
+      "stitchCount": "60+",
+      "maxSpeed": "1,500 SPM",
       "needleThreader": "Automatic",
       "threadCutter": "Manual",
       "threadingSystem": "ExtraordinAir Looper Air Threading",
       "throatSpace": "2\"",
       "threadCount": "8/7/6 Thread",
-      "includedFeet": "2",
+      "includedFeet": "1",
       "warranty": "25/2 Year Limited Warranty"
     },
     "ws": {
