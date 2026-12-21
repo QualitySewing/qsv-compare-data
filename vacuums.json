@@ -329,7 +329,7 @@
         "Miele STB 101 Mini Turbo Brush",
         "Machine Weight: 19 lbs",
         "Machine Size: 12\" W × 20\" H × 12\" D",
-        "33-foot operating radius"
+        "32-foot operating radius"
       ],
       "Bags & Filtration": [
         "Completely bagless design",
@@ -394,7 +394,7 @@
         "Floorhead SBD 365-3",
         "Parquet Twister Floorhead (SBB 300-3)",
         "Integrated dusting brush (on handle), upholstery tool, and crevice nozzle",
-        "33 ft overall cleaning radius"
+        "32 ft overall cleaning radius"
       ],
       "Bags & Filtration": [
         "Completely bagless system",
@@ -595,7 +595,7 @@
         "Electro Plus Floorhead (SEB 228)",
         "Pure Suction Parquet Floorhead (SBB Parquet-3)",
         "Dusting brush, upholstery tool, and crevice nozzle on VarioClip™",
-        "Handheld Flexible Mini Turbobrush (STB 20), included",
+        "Handheld Flexible Mini Turbobrush (STB 101), included",
         "29.5 ft cleaning radius"
       ],
       "Bags & Filtration": [
@@ -605,7 +605,7 @@
       "Included Accessories": [
         "SEB 228 Electro Plus Floorhead",
         "SBB 300-3 Parquet Twister Floorhead",
-        "STB 20 Mini Turbo Brush",
+        "STB 101 Mini Turbo Brush",
         "Dusting Brush",
         "Upholstery Tool",
         "Crevice Nozzle"
@@ -873,10 +873,11 @@
       ],
       "Included Accessories": [
         "SEB228 Electro+ Full-Size Power Nozzle",
+        "SBD 365-3 Floorhead",
         "2-in-1 Upholstery and Crevice Nozzle",
         "Dusting brush",
-        "Non-electric telescopic wand",
-        "Non-electric hose"
+        "Telescopic wand",
+        "Hose"
       ],
       "Warranty": [
         "3 Year Bumper to Bumper"
@@ -1011,7 +1012,7 @@
         "Wall bracket with three-piece accessory set",
         "Battery-powered stick vacuum cleaner",
         "Vortex Technology",
-        "Electro Compact Brush SEB 23",
+        "Electro Compact Brush HX-EC 20",
         "Electric brush Multi Floor XXL SEB 435 with Brilliant Light",
         "3-level slide control suction power setting",
         "Exchangeable battery",
@@ -1029,7 +1030,7 @@
         "Crevice nozzle",
         "Dusting brush with synthetic bristles",
         "Upholstery nozzle XXL SPD 20",
-        "Electro Compact Brush SEB 23",
+        "Electro Compact Brush HX-EC 20",
         "Electric brush Multi Floor XXL SEB 435 with Brilliant Light",
         "Wall mount",
         "Power supply unit",
@@ -1900,7 +1901,7 @@
         "Belt: Lifetime with jam sensor",
         "Headlight: Yes",
         "Bare Floor Squeegee: No",
-        "Floor Types: Carpet"
+        "Floor Types: Carpet, Hard Floor, Bare Floor, Area Rugs, Stairs, Vinyl"
       ],
       "Bags & Filtration": [
         "Self-sealing charcoal-lined HEPA media bag",
@@ -2046,10 +2047,11 @@
         "SupraCyclonic 3-stage with dual HEPA filters"
       ],
       "Included Accessories": [
-        "Crevice tool",
-        "Dusting brush",
-        "Hard floor attachment with soft brush roll",
-        "Hand turbo tool"
+        "2-in-1 dusting brush and upholstery tool",
+        "12-inch crevice tool (extends to 16 3/4 inches)",
+        "Soft-surface dusting brush",
+        "Rotating dusting brush",
+        "Charging stand with tool storage"
       ],
       "Warranty": [
         "2 years (vacuum), 1 year (battery)"
@@ -2107,10 +2109,7 @@
         "Bagless with HEPA-style filter"
       ],
       "Included Accessories": [
-        "Vacuum nozzle with brushroll",
-        "Vacuum wand",
-        "Upholstery turbo tool",
-        "Swiveling dusting brush",
+        "Dusting brush",
         "LED crevice tool"
       ],
       "Warranty": [
@@ -2595,7 +2594,7 @@
         "Red, Graphite, White, Pastel Mint, Pastel Blue, Pastel Pink"
       ],
       "Features": [
-        "Commercial-grade ET-1 electric power head (12-inch cleaning path)",
+        "Commercial-grade ET-1 electric power head (12 inches wide, 10.5-inch cleaning path)",
         "Flat-to-the-floor 3.5-inch profile for under-furniture cleaning",
         "4-level manual brush height adjustment",
         "180-degree steering on power head",
@@ -2687,7 +2686,7 @@
         "Straight suction Kombi Nozzle with retractable bristles",
         "Cannot accommodate an electric power head",
         "Suction adjustment switch on canister body",
-        "Flat-to-the-floor 3.25-inch profile",
+        "Flat-to-the-floor 3.5-inch profile",
         "Mid-size canister, approx. 4 lbs lighter than D-series",
         "37-foot operating range (25-foot cord)",
         "Tug-and-retract cord rewinder",
@@ -2770,10 +2769,10 @@
         "Cherry"
       ],
       "Features": [
-        "Straight suction with air-driven Turbo Brush and Kombi Nozzle",
+        "Straight suction with air-driven Turbo Brush and Parquet Brush",
         "Cannot accommodate an electric power head",
         "Suction adjustment switch on canister body",
-        "Flat-to-the-floor 3.25-inch profile",
+        "Flat-to-the-floor 3.5-inch profile",
         "Mid-size canister, approx. 4 lbs lighter than D-series",
         "37-foot operating range (25-foot cord)",
         "Tug-and-retract cord rewinder",
@@ -2791,7 +2790,6 @@
         "S-Class filtration standard; HEPA upgrade available"
       ],
       "Included Accessories": [
-        "Kombi Nozzle (combination floor tool)",
         "Air-driven Turbo Brush",
         "Parquet brush for hard floors",
         "Crevice tool",
@@ -2856,7 +2854,7 @@
         "Red, Black, Pink, Mint, Blue, White"
       ],
       "Features": [
-        "Commercial-grade ET-1 electric power head (12-inch cleaning path)",
+        "Commercial-grade ET-1 electric power head (12 inches wide, 10.5-inch cleaning path)",
         "Flat-to-the-floor 3.5-inch profile for under-furniture cleaning",
         "4-level manual brush height adjustment",
         "180-degree steering on power head",
@@ -3042,7 +3040,7 @@
         "Low-profile design for under-furniture cleaning"
       ],
       "Bags & Filtration": [
-        "SEBO X/C Filter Bags (0.92-gallon capacity)",
+        "SEBO X/C Filter Bags (1.4-gallon capacity)",
         "S-Class electrostatic micro-fiber filtration",
         "Captures 99.9% of particles down to 0.3 microns"
       ],
@@ -3101,7 +3099,7 @@
     "filterType": "Upright",
     "cardSpecs": {
       "vacuumType": "Upright",
-      "weightLbs": 16.7,
+      "weightLbs": 17.3,
       "suctionPower": "1300 Watts",
       "filtration": "HEPA",
       "bagType": "Bagged",
@@ -3118,7 +3116,7 @@
         "Two brush agitation modes (standard / aggressive)",
         "Charcoal anti-odor microfilter for pet odors",
         "LED headlight",
-        "Instant-use cleaning wand with hose (15 ft extended reach)",
+        "Instant-use cleaning wand and hose (8 ft reach)",
         "Brush obstruction sensor with automatic shut-off",
         "Soft-start feature",
         "40-foot power cord",
@@ -3137,13 +3135,14 @@
         "Crevice tool",
         "Dusting brush",
         "Upholstery tool",
-        "Pet upholstery nozzle",
+        "Turbo brush for pet hair",
+        "9-foot extension hose (up to 15 ft of hose)",
         "Cleaning wand + suction hose"
       ],
       "Specifications": [
         "Suction Motor: 1300 Watts",
         "Bag Capacity: 1.4 gallons",
-        "Body Weight: 16.7 lbs",
+        "Body Weight: 17.3 lbs",
         "Power Head Width: 12 inches",
         "Cord Length: 40 ft"
       ],
@@ -3154,7 +3153,7 @@
         "Extended to 10/10/7 after registering with Sebo"
       ]
     },
-    "weightLbs": 16.7,
+    "weightLbs": 17.3,
     "tagline": "Premium upright vacuum with powerful pet tools and odor control.",
     "highlights": [
       "Charcoal microfilter absorbs pet odors",
@@ -3366,10 +3365,10 @@
         "Manual brush roller on/off via the green illuminated button on the power head",
         "Automatic brush shut-off when the handle is upright and locked",
         "Red warning light when brush height is set too high or the brush roller reaches maximum bristle wear",
-        "Multi-surface cleaning (carpet, rugs, hard floors with Kombi tool)"
+        "Multi-surface cleaning (carpet, rugs, hard floors with the brush turned off)"
       ],
       "Bags & Filtration": [
-        "Felix/Dart Filter Bags (7029ER)",
+        "Felix/Dart Filter Bags (7029AM)",
         "0.92-gallon bag capacity",
         "Anti-odor motor protection filter",
         "S-Class Hospital Grade Exhaust Filter"
@@ -3379,7 +3378,7 @@
         "ET-1 Power Nozzle",
         "Suction hose",
         "Crevice tool",
-        "Upholstery nozzle",
+        "Dusting brush",
         "Pre-installed filter bag, exhaust filter, and motor filter"
       ],
       "Specifications": [
@@ -3442,7 +3441,7 @@
         "Flat-to-the-floor 6-inch profile",
         "180-degree steering at the neck",
         "Detachable hand-held vacuum unit",
-        "ET-1 Power Head + Parquet Power Nozzle for hard floors",
+        "ET-1 Power Head + Parquet Brush for hard floors",
         "Manual brush roller on/off via the green illuminated button on the power head",
         "Suction level control on handle with soft start",
         "3-level adjustable handle height",
@@ -3454,20 +3453,20 @@
         "Easy-change brush roller (tool-free)"
       ],
       "Bags & Filtration": [
-        "Felix/Dart Filter Bags (7029ER)",
+        "Felix/Dart Filter Bags (7029AM)",
         "0.92-gallon bag capacity",
         "Anti-odor motor protection filter",
         "S-Class Hospital Grade Exhaust Filter"
       ],
       "Included Accessories": [
         "ET-1 Power Head",
-        "Parquet Power Nozzle",
+        "Parquet Brush",
         "Suction hose",
         "Dusting brush",
         "Crevice tool"
       ],
       "Specifications": [
-        "Suction Motor: 1300 Watts",
+        "Suction Motor: 1000 Watts",
         "Body Weight: 15.4 lbs",
         "Cleaning Path: 10.5 inches",
         "Cord Length: 31 ft",
@@ -3525,7 +3524,7 @@
         "Flat-to-the-floor 6-inch profile",
         "180-degree steering at the neck",
         "Detachable hand-held vacuum unit",
-        "ET-1 Power Head + Parquet Power Nozzle for hard floors",
+        "ET-1 Power Head + Parquet Brush for hard floors",
         "Manual brush roller on/off via the green illuminated button on the power head",
         "Suction level control on handle with soft start",
         "3-level adjustable handle height",
@@ -3537,20 +3536,20 @@
         "Easy-change brush roller (tool-free)"
       ],
       "Bags & Filtration": [
-        "Felix/Dart Filter Bags (7029ER)",
+        "Felix/Dart Filter Bags (7029AM)",
         "0.92-gallon bag capacity",
         "Anti-odor motor protection filter",
         "S-Class Hospital Grade Exhaust Filter"
       ],
       "Included Accessories": [
         "ET-1 Power Head",
-        "Parquet Power Nozzle",
+        "Parquet Brush",
         "Suction hose",
         "Dusting brush",
         "Crevice tool"
       ],
       "Specifications": [
-        "Suction Motor: 1300 Watts",
+        "Suction Motor: 1000 Watts",
         "Body Weight: 15.4 lbs",
         "Cleaning Path: 10.5 inches",
         "Cord Length: 31 ft",
