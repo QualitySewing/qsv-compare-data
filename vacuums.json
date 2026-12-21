@@ -102,7 +102,7 @@
       "bagType": "Bagged",
       "cordType": "Corded (35 ft)",
       "petFriendly": true,
-      "cleaningPath": "13\""
+      "cleaningPath": "12\""
     },
     "specs": {
       "Color": [
@@ -352,7 +352,7 @@
       "Powerful Vortex Technology with 100 km/h airflow",
       "HEPA AirClean Lifetime Filter: great for allergy sufferers",
       "SEB 228 Electro+ Powerhead, Parquet and Mini Turbo Brushes",
-      "Bagless system with 33-ft cleaning radius and auto cord rewind"
+      "Bagless system with 32-ft cleaning radius and auto cord rewind"
     ]
   },
   {
@@ -416,7 +416,7 @@
     "highlights": [
       "Bagless design with hygienic dust separation",
       "Powerful vortex technology delivers deep cleaning",
-      "Includes SBD 285-3 and Parquet Twister heads",
+      "Includes SBD 365-3 and Parquet Twister heads",
       "Integrated tools for stairs, furniture and more"
     ]
   },
@@ -687,7 +687,7 @@
     "weightLbs": null,
     "tagline": "Powerful suction for hard floors and low-pile carpets",
     "highlights": [
-      "Includes SBD285-3 floorhead for smooth floors and low-pile carpets",
+      "Includes SBD 365-3 floorhead for smooth floors and low-pile carpets",
       "1200W Vortex Motor offers quiet, powerful suction",
       "AirClean filtration system removes 99.95% of fine dust",
       "Lightweight canister with 29.5 ft operating radius"
@@ -1537,7 +1537,7 @@
     "weightLbs": 11,
     "tagline": "Powerful 44-volt lithium battery",
     "highlights": [
-      "Powerful 44-volt lithium battery - up to 60 minutes of runtime",
+      "Powerful 44-volt lithium battery - up to 50 minutes of runtime",
       "Only 11 lbs - lightweight and easy to maneuver",
       "Cord-free convenience with no trip hazards or tangles",
       "Uses HEPA media bags for clean, sealed dust collection"
@@ -2026,7 +2026,7 @@
       "weightLbs": null,
       "suctionPower": null,
       "filtration": "HEPA",
-      "bagType": "Bagged",
+      "bagType": "Bagless",
       "cordType": "Cordless (40 min)",
       "petFriendly": true,
       "cleaningPath": "12\""
@@ -2588,7 +2588,7 @@
       "bagType": "Bagged",
       "cordType": "Corded (25 ft)",
       "petFriendly": false,
-      "cleaningPath": "12\""
+      "cleaningPath": "10.5\""
     },
     "specs": {
       "Color": [
@@ -2849,7 +2849,7 @@
       "bagType": "Bagged",
       "cordType": "Corded (25 ft)",
       "petFriendly": false,
-      "cleaningPath": "12\""
+      "cleaningPath": "10.5\""
     },
     "specs": {
       "Color": [
@@ -2940,7 +2940,7 @@
       "bagType": "Bagged",
       "cordType": "Corded (40 ft)",
       "petFriendly": true,
-      "cleaningPath": "12\""
+      "cleaningPath": "10.5\""
     },
     "specs": {
       "Color": [
@@ -3025,7 +3025,7 @@
       "bagType": "Bagged",
       "cordType": "Corded (40 ft)",
       "petFriendly": false,
-      "cleaningPath": "12\""
+      "cleaningPath": "10.5\""
     },
     "specs": {
       "Color": [
@@ -3078,7 +3078,7 @@
     "tagline": "SEBO Automatic X4 Vacuum",
     "highlights": [
       "Automatic brushroll height adjustment prevents floor damage.",
-      "SEBO X Filter Bags hold 0.92 gallons of dirt.",
+      "SEBO X Filter Bags hold 1.4 gallons of dirt.",
       "S-Class Pre-motor filter traps 99.9% of particles down to 0.3 microns.",
       "View more SEBO vacuums here!"
     ]
@@ -3107,7 +3107,7 @@
       "bagType": "Bagged",
       "cordType": "Corded (40 ft)",
       "petFriendly": true,
-      "cleaningPath": "12\""
+      "cleaningPath": "10.5\""
     },
     "specs": {
       "Color": [
@@ -3159,7 +3159,7 @@
     "highlights": [
       "Charcoal microfilter absorbs pet odors",
       "Automatic height adjustment for all floors",
-      "Pet-specific upholstery tool included",
+      "Turbo brush and 9-foot extension hose included",
       "Hospital-grade filtration with 1.4-gallon bag"
     ]
   },
@@ -3187,7 +3187,7 @@
       "bagType": "Bagged",
       "cordType": "Corded (40 ft)",
       "petFriendly": false,
-      "cleaningPath": "12\""
+      "cleaningPath": "10.5\""
     },
     "specs": {
       "Color": [
@@ -3346,12 +3346,12 @@
     "cardSpecs": {
       "vacuumType": "Upright",
       "weightLbs": 15.4,
-      "suctionPower": "8 Amps",
+      "suctionPower": "1000 Watts",
       "filtration": "HEPA",
       "bagType": "Bagged",
       "cordType": "Corded (31 ft)",
       "petFriendly": true,
-      "cleaningPath": "12\""
+      "cleaningPath": "10.5\""
     },
     "specs": {
       "Color": [
@@ -3404,7 +3404,7 @@
     "highlights": [
       "Powerhead with brushroll shut-off",
       "Optional Kombi Tool for hard floors",
-      "Flat 5.5\" profile for cleaning under furniture",
+      "Flat 6\" profile for cleaning under furniture",
       "S-Class filtration with .92 gallon bag"
     ]
   },
@@ -3427,7 +3427,7 @@
     "cardSpecs": {
       "vacuumType": "Upright",
       "weightLbs": 15.4,
-      "suctionPower": "1300 Watts",
+      "suctionPower": "1000 Watts",
       "filtration": "HEPA",
       "bagType": "Bagged",
       "cordType": "Corded (31 ft)",
@@ -3486,7 +3486,7 @@
     "tagline": "Lightweight upright with swivel steering and hospital-grade filtration.",
     "highlights": [
       "Detachable handheld unit for spot cleaning",
-      "Parquet nozzle for hardwood & flat surfaces",
+      "Parquet brush for hardwood & flat surfaces",
       "Multi-surface brushroll with height alert light",
       "Hospital-grade S-Class filtration for cleaner air"
     ]
@@ -3510,7 +3510,7 @@
     "cardSpecs": {
       "vacuumType": "Upright",
       "weightLbs": 15.4,
-      "suctionPower": "1300 Watts",
+      "suctionPower": "1000 Watts",
       "filtration": "HEPA",
       "bagType": "Bagged",
       "cordType": "Corded (31 ft)",

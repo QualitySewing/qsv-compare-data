@@ -29570,11 +29570,11 @@
     "brand": "Janome",
     "url": "/products/janome-3160qdc-g-computerized-sewing-quilting-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/janome-3160qdc-g-computerized-sewing-quilting-machine-sewing-serger-embroidery-machines-729337.jpg?v=1762443743",
-    "price": 649.0,
+    "price": 749.0,
     "compareAtPrice": 1099.0,
     "isOnSale": true,
     "isQuoteRequest": false,
-    "isPromo": true,
+    "isPromo": false,
     "isPreOwned": false,
     "types": [
       "Quilting",
@@ -29606,7 +29606,7 @@
         "Thread Cutter: Automatic",
         "Backlit LCD Display with Navigation Keys",
         "6.8\" Throat Space to the right of the needle",
-        "Includes 8 Presser Feet plus Bonus Quilting Kit",
+        "Includes 7 Presser Feet plus Bonus Quilting Kit",
         "25/5/1 Year Limited Warranty"
       ],
       "Sewing Features": [
@@ -29853,7 +29853,7 @@
         "Thread Cutter: Automatic",
         "LCD Display with Touch Panel Navigation",
         "6.8\" Throat Space to the right of the needle",
-        "Includes 8 Presser Feet plus Bonus Quilting Kit",
+        "Includes 6 Presser Feet plus Bonus Quilting Kit",
         "25/5/1 Year Limited Warranty"
       ],
       "Sewing Features": [
@@ -29978,7 +29978,7 @@
         "7 One-Step Buttonholes",
         "Maximum Sewing Speed: 820 SPM",
         "LCD Display with Touchpad Navigation",
-        "7\" Throat Space",
+        "6.7\" Throat Space to the right of the needle",
         "11 Presser Feet Included",
         "25/5/1 Year Limited Warranty"
       ],
@@ -30007,7 +30007,7 @@
         "Speed Control: Speed slider",
         "Knee Lift / Hands-Free Lift: Knee lift",
         "Free Arm: Yes",
-        "Workspace Right of Needle: 6.7\" to the right of the needle",
+        "Workspace Right of Needle: 6.7\" W x 4.3\" H",
         "Lighting: LED Lighting",
         "Dimensions: 15.9 x 8.4 x 6.8 in. (W x H x D)"
       ],
@@ -30072,7 +30072,7 @@
       "speedControl": "Speed slider",
       "kneeLift": "Knee lift",
       "freeArm": "Yes",
-      "workspace": "6.7\" to the right of the needle",
+      "workspace": "6.7\" W x 4.3\" H",
       "lighting": "LED Lighting",
       "dimensions": "15.9 x 8.4 x 6.8 in. (W x H x D)"
     }
@@ -30544,7 +30544,7 @@
         "Max Embroidery Area: 11.3\" x 18.2\"",
         "Embroidery Speed: 400 - 1,200 spm",
         "Easy Tightening Lever on Hoops",
-        "Included Hoops: 6 (may vary for re-certified models)",
+        "Included Hoops: 5 (may vary for re-certified models)",
         "RE46d Hoop: 11\" x 18.1\"",
         "SQ28d Hoop: 11\" x 11\" (280 x 280 mm)",
         "ASQ27d Hoop: 10.6\" x 10.6\" (270 x 270 mm)",
@@ -30716,7 +30716,7 @@
         "Needle Threader: Automatic Built-in",
         "Thread Cutter: Automatic",
         "5.3\" Touchscreen",
-        "Includes 33+ Presser Feet",
+        "Includes 34 Presser Feet",
         "25/5/1 Year Limited Warranty"
       ],
       "Sewing Features": [
@@ -30813,7 +30813,7 @@
         "Zipper foot E"
       ],
       "Included Hoops": [
-        "Embroidery Hoops: 6 included"
+        "Embroidery Hoops: 5 included"
       ],
       "Included Accessories": [
         "AccuStitch Regulator System",
@@ -31067,11 +31067,11 @@
         "25/5/1 Year Limited Warranty"
       ],
       "Sewing Features": [
-        "Built-in Stitches: 400",
-        "Max Sewing Speed: 1,200 stitches per minute",
+        "Built-in Stitches: 450",
+        "Max Sewing Speed: 1,300 stitches per minute",
         "Max Stitch Width: 9mm",
-        "Buttonholes: 12 different styles",
-        "Fonts: 8 fonts",
+        "Buttonholes: 13 (12 sensor, 1 automatic)",
+        "Fonts: 3 fonts (block, script, broadway)",
         "Shank Type: High"
       ],
       "Threading & Convenience": [
@@ -31122,7 +31122,7 @@
       "Included Accessories": [
         "Semi-hard fabric cover",
         "Extra wide extension table",
-        "25 presser feet (listed above)",
+        "22 presser feet (listed above)",
         "A.S.R. Kit (Accurate Stitch Regulator)",
         "HP needle plate",
         "Straight stitch needle plate (for continental models)",
@@ -31199,15 +31199,15 @@
       "screenSize": null,
       "includedFeet": 1,
       "throatSpace": "3.9\"",
-      "threadCount": "3 Thread"
+      "threadCount": "4 Thread"
     },
     "specs": {
       "Key Specs": [
         "1,000 SPM",
         "Needle Threader: Manual",
         "Thread Cutter: Manual (Side)",
-        "Throat Space: 5.6\" x 3.9\" to the right of the needle",
-        "2 or 3 Thread Coverstitch Capacity",
+        "4\" x 5.5\" Bed Space to the right of the needle",
+        "2, 3, or 4 Thread Coverstitch Capacity",
         "Coverstitch & Chain Stitch",
         "Includes Standard Coverstitch Foot",
         "Manual Lay-in Threading System",
@@ -31267,7 +31267,7 @@
       "threadingSystem": "Lay-In Threading",
       "display": "LCD",
       "throatSpace": "3.9\"",
-      "threadCount": "3 Thread",
+      "threadCount": "4 Thread",
       "includedFeet": "1",
       "warranty": "25/5/1 Year Limited Warranty"
     },
@@ -31304,15 +31304,15 @@
       "screenSize": null,
       "includedFeet": 1,
       "throatSpace": "5.5\"",
-      "threadCount": "3 Thread"
+      "threadCount": "4 Thread"
     },
     "specs": {
       "Key Specs": [
         "1,000 SPM",
         "Thread Cutter: Manual (Side)",
-        "5.5\" Throat Space to the right of the needle",
-        "2 or 3 Thread Coverstitch Capacity",
-        "4 Built-in Cover Stitch Types",
+        "4\" x 5.5\" Bed Space to the right of the needle",
+        "2, 3, or 4 Thread Coverstitch Capacity",
+        "3 Cover Stitch Types plus Chain Stitch",
         "Threading System: Color-Coded / Tension Level Control (TLC)",
         "Differential Feed Ratio: 0.5 to 2.25",
         "Manual Lay-in Threading System",
@@ -31362,7 +31362,7 @@
       "threadCutter": "Manual",
       "threadingSystem": "Lay-In Threading",
       "throatSpace": "5.5\"",
-      "threadCount": "3 Thread",
+      "threadCount": "4 Thread",
       "includedFeet": "1",
       "warranty": "25/5/1 Year Limited Warranty"
     },
@@ -31597,11 +31597,11 @@
     "brand": "Janome",
     "url": "/products/janome-hd3000-heavy-duty-sewing-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/janome-hd3000-heavy-duty-sewing-machine-sewing-serger-embroidery-machines-601760.jpg?v=1762442180",
-    "price": 499.0,
+    "price": 529.0,
     "compareAtPrice": 559.0,
     "isOnSale": true,
     "isQuoteRequest": false,
-    "isPromo": true,
+    "isPromo": false,
     "isPreOwned": false,
     "types": [
       "Sewing",
@@ -31671,7 +31671,7 @@
       ],
       "Included Accessories": [
         "Hard cover",
-        "4 presser feet (Buttonhole Foot R, Blind Hem Foot G, Hemmer Foot 2mm D, Overedge Foot C)",
+        "6 presser feet (Zig-Zag Foot, Zipper Foot E, Buttonhole Foot R, Blind Hem Foot G, Hemmer Foot 2mm D, Overedge Foot C)",
         "Bobbins",
         "Quilting bar",
         "Set of needles",
@@ -31718,7 +31718,7 @@
     "compareAtPrice": 1599.0,
     "isOnSale": true,
     "isQuoteRequest": false,
-    "isPromo": true,
+    "isPromo": false,
     "isPreOwned": false,
     "types": [
       "Sewing"
@@ -31851,7 +31851,7 @@
         "1,600 SPM",
         "Needle Threader: Built-in",
         "Thread Cutter: Automatic",
-        "9\" Throat Space to the right of the needle",
+        "8\" Throat Space to the right of the needle",
         "Includes 3 Presser Feet",
         "Industrial-grade DC Brushless Motor",
         "25/5/1 Year Limited Warranty"
@@ -31887,7 +31887,8 @@
         "Straight Stitch Foot - Narrow (High Speed)"
       ],
       "Included Accessories": [
-        "Straight stitch foot",
+        "Presser foot (high speed)",
+        "Straight stitch foot, narrow (high speed)",
         "Hemmer foot",
         "Knee lifter",
         "Bobbins",
@@ -31965,7 +31966,7 @@
         "Maximum Speed: 1,650 SPM",
         "Needle Threader: Built-In",
         "Thread Cutter: Automatic",
-        "9\" × 5.9\" Workspace",
+        "9\" Throat Space to the right of the needle",
         "7 Presser Feet Included",
         "Up to 11 lbs Presser Foot Pressure",
         "25/5/1 Year Limited Warranty"
@@ -31997,7 +31998,7 @@
       "Workspace & Display": [
         "Speed Control: Speed slider",
         "Knee Lift / Hands-Free Lift: Knee lift",
-        "Workspace Right of Needle: 9\" to the right of the needle",
+        "Workspace Right of Needle: 9\" W x 5.9\" H",
         "Lighting: Dimmable LED lighting",
         "Dimensions: 19.5 x 13 x 8.3 in. (W x H x D)"
       ],
@@ -32052,7 +32053,7 @@
     "ws": {
       "speedControl": "Speed slider",
       "kneeLift": "Knee lift",
-      "workspace": "9\" to the right of the needle",
+      "workspace": "9\" W x 5.9\" H",
       "lighting": "Dimmable LED lighting",
       "dimensions": "19.5 x 13 x 8.3 in. (W x H x D)"
     }
@@ -32097,8 +32098,8 @@
         "Needle Threader: Superior 2",
         "Thread Cutter: Automatic",
         "5\" Touchscreen",
-        "11\" to the Right of the Needle",
-        "Includes 14 Presser Feet",
+        "11\" Throat Space to the right of the needle",
+        "Includes 16 Presser Feet",
         "25/5/1 Year Limited Warranty"
       ],
       "Sewing Features": [
@@ -32163,7 +32164,7 @@
       ],
       "Included Accessories": [
         "Semi-hard fabric cover",
-        "14 presser feet (listed above)",
+        "16 presser feet (listed above)",
         "Straight stitch needle plate",
         "Button shank plate",
         "Buttonhole stabilizer plate",
@@ -32369,11 +32370,11 @@
     "brand": "Janome",
     "url": "/products/janome-mb-4s-4-needle-embroidery-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/janome-mb-4s-4-needle-embroidery-machine-sewing-serger-embroidery-machines-269252.jpg?v=1762442182",
-    "price": 4599.0,
+    "price": 4999.0,
     "compareAtPrice": 7999.0,
     "isOnSale": true,
     "isQuoteRequest": false,
-    "isPromo": true,
+    "isPromo": false,
     "isPreOwned": false,
     "types": [
       "Embroidery",
@@ -32486,7 +32487,7 @@
     "compareAtPrice": 1799.0,
     "isOnSale": true,
     "isQuoteRequest": false,
-    "isPromo": true,
+    "isPromo": false,
     "isPreOwned": false,
     "types": [
       "Sewing",
@@ -32642,7 +32643,7 @@
     "compareAtPrice": 1299.0,
     "isOnSale": true,
     "isQuoteRequest": false,
-    "isPromo": true,
+    "isPromo": false,
     "isPreOwned": false,
     "types": [
       "Embroidery"
@@ -32759,11 +32760,11 @@
     "brand": "Janome",
     "url": "/products/janome-memory-craft-500e-embroidery-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/janome-memory-craft-500e-dedicated-embroidery-machine-sewing-serger-embroidery-machines-911814.webp?v=1762442185",
-    "price": 1899.0,
+    "price": 2099.0,
     "compareAtPrice": 3499.0,
     "isOnSale": true,
     "isQuoteRequest": false,
-    "isPromo": true,
+    "isPromo": false,
     "isPreOwned": false,
     "types": [
       "Embroidery"
@@ -33011,13 +33012,13 @@
     "specs": {
       "Key Specs": [
         "170 Built-in Stitches",
-        "11 Automatic Buttonholes",
+        "9 Automatic Buttonholes",
         "1,000 SPM",
         "Needle Threader: Superior Automatic",
         "Thread Cutter: Automatic",
         "3.6\" Backlit LCD Display",
         "10\" Throat Space to the right of the needle",
-        "Includes 11 Presser Feet",
+        "Includes 12 Presser Feet",
         "25/5/1 Year Limited Warranty"
       ],
       "Sewing Features": [
@@ -33037,7 +33038,7 @@
       "Workspace & Display": [
         "Display: 3.6\" LCD",
         "Speed Control: Speed slider",
-        "Workspace Right of Needle: 10\" to the right of the needle",
+        "Workspace Right of Needle: 10\" W x 4.7\" H",
         "Lighting: 6 LEDs in 3 Locations",
         "Dimensions: 20.3 x 11.8 x 8.6 in. (W x H x D)"
       ],
@@ -33095,7 +33096,7 @@
     "ws": {
       "display": "3.6\" LCD",
       "speedControl": "Speed slider",
-      "workspace": "10\" to the right of the needle",
+      "workspace": "10\" W x 4.7\" H",
       "lighting": "6 LEDs in 3 Locations",
       "dimensions": "20.3 x 11.8 x 8.6 in. (W x H x D)"
     }
@@ -33266,7 +33267,7 @@
       "maxSpeed": 1000,
       "screenSize": null,
       "includedFeet": 12,
-      "throatSpace": "8.3\"",
+      "throatSpace": "8.1\"",
       "threadCount": null
     },
     "specs": {
@@ -33279,7 +33280,7 @@
         "Needle Threader: Automatic (Built-in)",
         "Thread Cutter: Automatic",
         "Touchscreen",
-        "8.3\" Throat Space to the right of the needle",
+        "8.1\" Throat Space to the right of the needle",
         "Includes 12 Presser Feet",
         "25/5/1 Year Limited Warranty"
       ],
@@ -33320,9 +33321,9 @@
         "Display: Touchscreen",
         "Speed Control: Speed slider",
         "Free Arm: Yes",
-        "Workspace Right of Needle: 8.3\" W x 4.7\" H",
+        "Workspace Right of Needle: 8.1\" W x 4.7\" H",
         "Lighting: 5 White LEDs in 3 Locations",
-        "Dimensions: 19.6 x 9.1 x 12.7 in."
+        "Dimensions: 18.7 x 12.4 x 8.8 in."
       ],
       "Smart Features": [
         "Built-in Memory: 3 MB",
@@ -33365,8 +33366,8 @@
         "1-Year Quality Sewing Warranty"
       ]
     },
-    "weightLbs": 26.5,
-    "dimensions": "19.6 x 9.1 x 12.7 in.",
+    "weightLbs": 22.9,
+    "dimensions": "18.7 x 12.4 x 8.8 in.",
     "ks": {
       "stitchCount": "200",
       "maxSpeed": "1,000 SPM",
@@ -33376,7 +33377,7 @@
       "embroideryDesigns": "175",
       "embroideryArea": "170mm x 200mm",
       "display": "Touchscreen",
-      "throatSpace": "8.3\"",
+      "throatSpace": "8.1\"",
       "includedFeet": "12",
       "warranty": "25/5/1 Year Limited Warranty"
     },
@@ -33384,9 +33385,9 @@
       "display": "Touchscreen",
       "speedControl": "Speed slider",
       "freeArm": "Yes",
-      "workspace": "8.3\" W x 4.7\" H",
+      "workspace": "8.1\" W x 4.7\" H",
       "lighting": "5 White LEDs in 3 Locations",
-      "dimensions": "19.6 x 9.1 x 12.7 in."
+      "dimensions": "18.7 x 12.4 x 8.8 in."
     }
   },
   {
@@ -33479,11 +33480,11 @@
     "brand": "Janome",
     "url": "/products/janome-mylock-654d-sailing-line-serger",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/MyLock-654_front-1536x1198.jpg?v=1791221375",
-    "price": 699.0,
+    "price": 799.0,
     "compareAtPrice": 899.0,
     "isOnSale": true,
     "isQuoteRequest": false,
-    "isPromo": true,
+    "isPromo": false,
     "isPreOwned": false,
     "types": [
       "Serger"
@@ -33704,7 +33705,7 @@
         "Needle Threader: Built-in",
         "Thread Cutter: Manual (Side)",
         "6.7\" Throat Space to the right of the needle",
-        "Includes 6 Presser Feet",
+        "Includes 5 Presser Feet",
         "25/5/1 Year Limited Warranty"
       ],
       "Sewing Features": [
@@ -33736,7 +33737,7 @@
       ],
       "Included Accessories": [
         "Hard cover",
-        "5 presser feet (Automatic Buttonhole, Blind Hem, Buttonhole, Overedge, Zipper)",
+        "5 presser feet (Zig-Zag, Automatic Buttonhole, Blind Hem, Overedge, Zipper)",
         "3 plastic bobbins",
         "Quilting guide bar",
         "Needle set",
@@ -33779,11 +33780,11 @@
     "brand": "Janome",
     "url": "/products/janome-sewist-780dc-sewing-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/janome-sewist-780dc-sewing-machine-sewing-serger-embroidery-machines-863586.jpg?v=1762442175",
-    "price": 849.0,
+    "price": 899.0,
     "compareAtPrice": 1399.0,
     "isOnSale": true,
     "isQuoteRequest": false,
-    "isPromo": true,
+    "isPromo": false,
     "isPreOwned": false,
     "types": [
       "Sewing"
@@ -33869,7 +33870,7 @@
       ],
       "Included Accessories": [
         "Hard cover",
-        "6 presser feet (Zigzag, Overedge, Zipper, Satin Stitch, Blind Hemming, Automatic Buttonhole)",
+        "7 presser feet (Zigzag, Overedge, Overcast M, Zipper, Satin Stitch, Blind Hemming, Automatic Buttonhole)",
         "4 Janome plastic bobbins",
         "Needle set",
         "Extra spool pin",
@@ -33912,7 +33913,7 @@
     "title": "Janome SewSwitch 30 Combi Sewing Machine",
     "brand": "Janome",
     "url": "/products/janome-sewswitch-30-combi-sewing-machine",
-    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Janome-SewSwitch30-JASCKIT.jpg?v=1796849514",
+    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/Janome-SewSwitch30-JASCKIT_8a83bce6-66c4-4e7b-8d65-590f61b6471b.jpg?v=1797880809",
     "price": 1199.0,
     "compareAtPrice": 1399.0,
     "isOnSale": true,
@@ -34052,7 +34053,7 @@
         "300 built-in stitches (9mm max width)",
         "Color LCD touchscreen with stylus",
         "AcuFeed Flex dual feed system",
-        "8.5 inch workspace",
+        "8.34\" Throat Space to the right of the needle",
         "11 one-step buttonholes",
         "Up to 1,060 stitches per minute",
         "25/5/1 Year Limited Warranty"
@@ -34164,11 +34165,11 @@
     "brand": "Janome",
     "url": "/products/janome-skyline-s3-anniversary-edition-sewing-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/s3-hero-1536x1536.jpg?v=1791221368",
-    "price": 1099.0,
+    "price": 1199.0,
     "compareAtPrice": 1499.0,
     "isOnSale": true,
     "isQuoteRequest": false,
-    "isPromo": true,
+    "isPromo": false,
     "isPreOwned": false,
     "types": [
       "Sewing",
@@ -34285,11 +34286,11 @@
     "brand": "Janome",
     "url": "/products/janome-skyline-s6-anniversary-edition-computerized-quilting-machine",
     "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/files/janome-skyline-s6-anniversary-edition-computerized-quilting-machine-sewing-serger-embroidery-machines-9063914.webp?v=1762445289",
-    "price": 1999.0,
+    "price": 1899.0,
     "compareAtPrice": 2299.0,
     "isOnSale": true,
     "isQuoteRequest": false,
-    "isPromo": true,
+    "isPromo": false,
     "isPreOwned": false,
     "types": [
       "Sewing",
@@ -34455,7 +34456,7 @@
         "Thread Cutter: Automatic",
         "LCD Display touchscreen with touch panel stylus",
         "8.25\" Throat Space to the right of the needle",
-        "Includes 14 Presser Feet (Sewing & Embroidery)",
+        "Includes 22 Presser Feet (Sewing & Embroidery)",
         "Built-in Wi-Fi for Design Transfer",
         "25/5/1 Year Limited Warranty"
       ],
@@ -34469,8 +34470,7 @@
         "Stitch Tapering Function",
         "Foot Pressure: Automatic adjustment",
         "Presser Feet: Snap-on style",
-        "Shank Type: High",
-        "Included Feet: Zigzag (A), Overedge (M), Satin Stitch (F), Blind Hemming (G), Zipper (E), Automatic Buttonhole (R), Rolled Hem (D), Open Toe Satin Stitch (F2), Darning (PD-H), Free Motion Quilting Closed-Toe (QC), Free Motion Quilting Open-Toe (QO), Free Motion Quilting ZigZag (QV), Button Sewing (T), 1/4\" Seam (O), Dual Feed (AD), Dual Feed (VD), Dual Feed Quilt Piecing (OD), AcuFeed Open Toe (UD), Dual Feed Zipper (ED), Embroidery (P), Couching (PC-1), Couching (PC-2)"
+        "Shank Type: High"
       ],
       "Embroidery Features": [
         "Built-in Embroidery Designs: 250 (including 40 exclusive designs by Anna Maria Horner)",
@@ -34639,7 +34639,7 @@
         "650 SPM",
         "Needle Threader: Built-in",
         "Thread Cutter: Manual (Side)",
-        "6\" Throat Space",
+        "6\" Throat Space to the right of the needle",
         "Includes 2 Presser Feet",
         "25/5/1 Year Limited Warranty"
       ],
@@ -34736,7 +34736,7 @@
         "Needle Threader: Built-in",
         "Thread Cutter: Manual (Side)",
         "Backlit LCD Display",
-        "6.2\" Throat Space",
+        "6.2\" Throat Space to the right of the needle",
         "Includes 4 Presser Feet",
         "25/5/1 Year Limited Warranty"
       ],
@@ -34834,11 +34834,11 @@
         "350 Built-in Stitches",
         "11 One-Step Buttonholes",
         "1,060 SPM",
-        "Needle Threader: Advanced",
+        "Needle Threader: Superior Needle Threader 2",
         "Thread Cutter: Automatic (One-touch button)",
         "5\" Touchscreen",
         "8.3\" Throat Space to the right of the needle",
-        "Includes 16 Presser Feet",
+        "Includes 15 Presser Feet",
         "AcuFeed Flex Layered Fabric Feeding System",
         "Automatic Presser Foot Lift",
         "25/5/1 Year Limited Warranty"
@@ -34847,7 +34847,7 @@
         "Built-in Stitches: 350",
         "Buttonholes: 11 One-Step styles",
         "Built-in Fonts: 10",
-        "Max Sewing Speed: 1,000 stitches per minute",
+        "Max Sewing Speed: 1,060 stitches per minute",
         "Stitch Width: Up to 9 mm",
         "Stitch Length: Up to 5 mm",
         "Needle Positions: 91",
@@ -34867,7 +34867,7 @@
         "Display: 5\" Touchscreen",
         "Speed Control: Speed slider",
         "Knee Lift / Hands-Free Lift: Automatic presser foot lift",
-        "Workspace Right of Needle: 8.3\" to the right of the needle",
+        "Workspace Right of Needle: 8.3\" W x 4.7\" H",
         "Dimensions: 20 x 12.5 x 8.6 in. (W x H x D)"
       ],
       "Included Feet": [
@@ -34935,7 +34935,7 @@
       "display": "5\" Touchscreen",
       "speedControl": "Speed slider",
       "kneeLift": "Automatic presser foot lift",
-      "workspace": "8.3\" to the right of the needle",
+      "workspace": "8.3\" W x 4.7\" H",
       "dimensions": "20 x 12.5 x 8.6 in. (W x H x D)"
     }
   },
