@@ -26826,6 +26826,104 @@
     }
   },
   {
+    "handle": "elna-extend-864-air-overlock-serger-machine",
+    "title": "Elna eXtend 864 Air Overlock Serger Machine",
+    "brand": "Elna",
+    "url": "/products/elna-extend-864-air-overlock-serger-machine",
+    "image": "https://cdn.shopify.com/s/files/1/0667/3042/6603/products/elna_extend_864_air_overlock_serger_machine_bb62d770-221b-4567-ae8e-901ed28fc03f.jpg?v=1762441686",
+    "price": 1599.0,
+    "compareAtPrice": 1799.0,
+    "isOnSale": true,
+    "isQuoteRequest": false,
+    "isPromo": false,
+    "isPreOwned": false,
+    "types": [
+      "Serger"
+    ],
+    "tagline": null,
+    "highlights": [],
+    "cardSpecs": {
+      "stitchCount": 13,
+      "embroideryArea": null,
+      "maxSpeed": 1300,
+      "screenSize": null,
+      "includedFeet": null,
+      "throatSpace": null,
+      "threadCount": "4/3/2 Thread"
+    },
+    "specs": {
+      "Key Specs": [
+        "2/3/4-Thread Overlock Sewing with 1 or 2 Needles",
+        "13 Stitch Programs",
+        "Maximum Sewing Speed: 1,300 SPM",
+        "One-Push Air Threading for Upper and Lower Loopers",
+        "Built-in Needle Threader",
+        "Differential Feed: 0.5 to 2",
+        "25/5/1 Year Limited Warranty"
+      ],
+      "Threading": [
+        "One-push blast air threading system for upper and lower loopers",
+        "Built-in needle threader",
+        "Color-coded threading guides",
+        "Thread guide with telescopic antenna system",
+        "Lower looper pre-tension setting slider",
+        "Manual thread tension control",
+        "Built-in 2-thread converter",
+        "Built-in thread cutter"
+      ],
+      "Workspace & Display": [
+        "Lighting: LED lighting"
+      ],
+      "Included Accessories": [
+        "Accessory box",
+        "Screwdrivers, large and small",
+        "Tweezers",
+        "Needle set",
+        "Needle holder",
+        "Thread nets",
+        "Large spool cap",
+        "Lint brush",
+        "Oil tube",
+        "Spare upper blade",
+        "Double-ended wrench",
+        "Looper threading wire",
+        "Waste tray",
+        "Dust cover",
+        "Foot controller"
+      ],
+      "Warranty": [
+        "25-Year Limited Warranty on Manufacturer Defects",
+        "5-Year Limited Warranty on Electrical Components",
+        "1-Year Quality Sewing Warranty"
+      ],
+      "Smart Features": [
+        "Flat bed with carrying handle",
+        "Stitch length: 1 to 5 mm",
+        "Cutting width: 3.3 to 7.5 mm",
+        "Differential feed: 0.5 to 2",
+        "5-position presser foot pressure dial",
+        "8-piece feed dog",
+        "Clip-on presser foot",
+        "Instant rolled hem device",
+        "Safety devices: looper cover, side cover, presser foot lifter"
+      ]
+    },
+    "weightLbs": 16.5,
+    "dimensions": null,
+    "ks": {
+      "stitchCount": "13",
+      "maxSpeed": "1,300 SPM",
+      "needleThreader": "Built-in",
+      "threadCutter": "Manual",
+      "threadingSystem": "Air Looper Threading",
+      "threadCount": "4/3/2 Thread",
+      "warranty": "25/5/1 Year Limited Warranty"
+    },
+    "ws": {
+      "lighting": "LED lighting"
+    }
+  },
+  {
     "handle": "elna-extend-covermax-coverstitch-machine",
     "title": "Elna eXtend Covermax Coverstitch Machine",
     "brand": "Elna",
