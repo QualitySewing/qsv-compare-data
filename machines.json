@@ -9839,7 +9839,7 @@
     "cardSpecs": {
       "stitchCount": 15,
       "embroideryArea": null,
-      "maxSpeed": 1300,
+      "maxSpeed": 1200,
       "screenSize": null,
       "includedFeet": 1,
       "throatSpace": null,
@@ -9848,7 +9848,7 @@
     "specs": {
       "Key Specs": [
         "15 Built-in Stitches",
-        "1,300 SPM",
+        "1,200 SPM",
         "Needle Threader: Easy Color-Coded Threading",
         "Thread Cutter: Retractable Thread Cutter with Lever",
         "Includes 1 Presser Foot",
@@ -12797,7 +12797,7 @@
       "Free-Hand System (FHS) for hands-free control"
     ],
     "cardSpecs": {
-      "stitchCount": 221,
+      "stitchCount": 625,
       "embroideryArea": null,
       "maxSpeed": 900,
       "screenSize": null,
@@ -12817,16 +12817,16 @@
         "20/5/2 Year Limited Warranty"
       ],
       "Sewing Features": [
-        "Built-in Stitches: 221",
+        "Built-in Stitches: 625 (including alphabets)",
         "Max Sewing Speed: 900 stitches per minute",
         "Stitch Width: Up to 5.5 mm",
         "Stitch Length: Up to 5 mm",
-        "Decorative Stitches: 91",
-        "Practical Stitches: 20",
-        "Quilting Stitches: 12",
-        "Buttonholes/Eyelets: 5",
-        "Alphabets: 2",
-        "Needle Positions: 9",
+        "Decorative Stitches: 125",
+        "Practical Stitches: 29",
+        "Quilting Stitches: 15",
+        "Buttonholes/Eyelets: 8",
+        "Alphabets: 3",
+        "Needle Positions: 11",
         "BERNINA Free Hand System (FHS)",
         "Start/Stop Button",
         "Slide Speed Control",
@@ -22188,7 +22188,7 @@
     "cardSpecs": {
       "stitchCount": 53,
       "embroideryArea": null,
-      "maxSpeed": 850,
+      "maxSpeed": 800,
       "screenSize": null,
       "includedFeet": 6,
       "throatSpace": "6.4\"",
@@ -22198,7 +22198,7 @@
       "Key Specs": [
         "53 Built-in Stitches",
         "1 Automatic Buttonhole",
-        "850 SPM",
+        "800 SPM",
         "Needle Threader: Automatic",
         "Thread Cutter: Manual (Side)",
         "6.4\" Throat Space to the right of the needle",
